@@ -1,0 +1,378 @@
+{
+ "batch": "so-real complete-models batch3",
+ "date": "2026-12-15",
+ "out": {
+  "baigo-complete.glb": {
+   "bytes": 42019132,
+   "sha256": "029f452bb0b8112d7d80e4ba220a3c1cebfce354726175256e14eee2fa434ffe",
+   "meshes": 41,
+   "morph_unique_names": 11,
+   "morph_entries_meshsum": 14,
+   "animation_count": 1,
+   "max_joints": 651,
+   "images": 7,
+   "materials": 33,
+   "black_untextured_materials": [
+    "Material.006",
+    "Material.009",
+    "Material.033"
+   ]
+  },
+  "biofemale-complete.glb": {
+   "bytes": 41461664,
+   "sha256": "4574bcf668f3ad070de93912b0a1d3024a53fb3b1470c30584a4ae5b4f528c68",
+   "meshes": 2,
+   "morph_unique_names": 410,
+   "morph_entries_meshsum": 421,
+   "animation_count": 0,
+   "max_joints": 623,
+   "images": 0,
+   "materials": 18,
+   "black_untextured_materials": [
+    "EyeMoisture-3"
+   ]
+  },
+  "chatur-complete.glb": {
+   "bytes": 56187612,
+   "sha256": "e2141a780b28240bc4005885d387b6dd31d441f90a0c1ab423b48578df7898f3",
+   "meshes": 2,
+   "morph_unique_names": 98,
+   "morph_entries_meshsum": 98,
+   "animation_count": 0,
+   "max_joints": 983,
+   "images": 7,
+   "materials": 4,
+   "black_untextured_materials": []
+  },
+  "jessy-complete.glb": {
+   "bytes": 15697212,
+   "sha256": "77e53e150aac7af6cd11d0dc76d1c3217845cc364eb5fa10e4829dd8a5d59c5c",
+   "meshes": 8,
+   "morph_unique_names": 45,
+   "morph_entries_meshsum": 105,
+   "animation_count": 4,
+   "max_joints": 526,
+   "images": 7,
+   "materials": 8,
+   "black_untextured_materials": [
+    "Oscuro",
+    "Jessy.Eye"
+   ]
+  },
+  "kirillvolkov-complete.glb": {
+   "bytes": 48223348,
+   "sha256": "9696fd3144ceae444867e2f61e6b8eaf1ee56d7e7356558c73e3fbd08355c45a",
+   "meshes": 19,
+   "morph_unique_names": 2,
+   "morph_entries_meshsum": 5,
+   "animation_count": 1,
+   "max_joints": 743,
+   "images": 19,
+   "materials": 16,
+   "black_untextured_materials": [
+    "hair09"
+   ]
+  },
+  "laezel-complete.glb": {
+   "bytes": 12123968,
+   "sha256": "7525a03951404e7592cfd78aabe9feb2933a657ac80b60a36459eee8f993be83",
+   "meshes": 8,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 3,
+   "max_joints": 418,
+   "images": 0,
+   "materials": 12,
+   "black_untextured_materials": []
+  },
+  "lestya-complete.glb": {
+   "bytes": 103028196,
+   "sha256": "306285b88ebbfdcc41b90e1ad997210adec5b417785ae5338ef60c1db5dc5f70",
+   "meshes": 15,
+   "morph_unique_names": 2,
+   "morph_entries_meshsum": 2,
+   "animation_count": 0,
+   "max_joints": 779,
+   "images": 12,
+   "materials": 8,
+   "black_untextured_materials": []
+  },
+  "menajerii-complete.glb": {
+   "bytes": 114293416,
+   "sha256": "07b5428ea31f09c457825e5910f85128420012ec70eaba81c9443b171333bb20",
+   "meshes": 29,
+   "morph_unique_names": 516,
+   "morph_entries_meshsum": 2509,
+   "animation_count": 0,
+   "max_joints": 451,
+   "images": 80,
+   "materials": 69,
+   "black_untextured_materials": [
+    "Heel-6",
+    "Heeltip-3",
+    "Sole-6",
+    "Heel-5",
+    "Heeltip-2",
+    "Sole-5",
+    "Outsole-1",
+    "Sole-4",
+    "Heel-4",
+    "Upper-1",
+    "PANTIES-1"
+   ]
+  },
+  "mrsmith-complete.glb": {
+   "bytes": 150565500,
+   "sha256": "865397347227270d9ed2b72daa3f41a896aa0d52aee1e55bfa1804a9454a2d3c",
+   "meshes": 17,
+   "morph_unique_names": 138,
+   "morph_entries_meshsum": 139,
+   "animation_count": 0,
+   "max_joints": 609,
+   "images": 24,
+   "materials": 28,
+   "black_untextured_materials": []
+  },
+  "spooki-complete.glb": {
+   "bytes": 2718068,
+   "sha256": "9fdb40bac4a575540b23564e0b7547db1da3dbc7eb53b33f1270eda242ed1d65",
+   "meshes": 11,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 0,
+   "max_joints": 284,
+   "images": 1,
+   "materials": 10,
+   "black_untextured_materials": []
+  },
+  "succubus-complete.glb": {
+   "bytes": 210175724,
+   "sha256": "993dccd6f204907e3302b3448b97d147584ba55a95ba01cc124ec2db8d56d9a0",
+   "meshes": 27,
+   "morph_unique_names": 170,
+   "morph_entries_meshsum": 318,
+   "animation_count": 0,
+   "max_joints": 557,
+   "images": 60,
+   "materials": 52,
+   "black_untextured_materials": [
+    "Fingernails",
+    "Toenails",
+    "Strap-1",
+    "Cup-2",
+    "Fastner-2"
+   ]
+  }
+ },
+ "served": {
+  "Baigo.glb": {
+   "bytes": 7338584,
+   "sha256": "f26cae6239567c08d64262a858a92f3a898a91fbcd269fb331c22ddb9d02bdbe",
+   "meshes": 22,
+   "morph_unique_names": 11,
+   "morph_entries_meshsum": 14,
+   "animation_count": 3,
+   "max_joints": 651,
+   "images": 9,
+   "materials": 12
+  },
+  "BioFemale.glb": {
+   "bytes": 11462272,
+   "sha256": "349295b5711be78e9368a9b908c71e5c7f391a0db83b4b79f478b0c9d6c583ae",
+   "meshes": 2,
+   "morph_unique_names": 410,
+   "morph_entries_meshsum": 421,
+   "animation_count": 2,
+   "max_joints": 246,
+   "images": 21,
+   "materials": 7
+  },
+  "Chatur.glb": {
+   "bytes": 2032456,
+   "sha256": "132903dd274db10c805bdda2e458af34559c2107e686f144bac6110e85a1b5c3",
+   "meshes": 1,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 2,
+   "max_joints": 52,
+   "images": 5,
+   "materials": 3
+  },
+  "Jessy.glb": {
+   "bytes": 14802848,
+   "sha256": "b554f29a3a102d9325ffb368940924580c92654639acacf8aaf990681b0d798f",
+   "meshes": 8,
+   "morph_unique_names": 45,
+   "morph_entries_meshsum": 105,
+   "animation_count": 6,
+   "max_joints": 526,
+   "images": 7,
+   "materials": 9
+  },
+  "Kiriko_full.glb": {
+   "bytes": 5286424,
+   "sha256": "69cbf08ed48e0aae081f981817acca0c47f37a54d3b18e3459b5c246f5dcc52b",
+   "meshes": 4,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 2,
+   "max_joints": 246,
+   "images": 14,
+   "materials": 29
+  },
+  "KirillVolkov.glb": {
+   "bytes": 8785480,
+   "sha256": "2d912695a03a18ac77a860889517bf83309845c63b63c4d33bd9aa7a4e8baff6",
+   "meshes": 18,
+   "morph_unique_names": 2,
+   "morph_entries_meshsum": 5,
+   "animation_count": 3,
+   "max_joints": 744,
+   "images": 19,
+   "materials": 15
+  },
+  "Laezel.glb": {
+   "bytes": 4756452,
+   "sha256": "e061313000eb3c2664354b9f4280e990729601e9600cca8c385c8c4eb383243c",
+   "meshes": 2,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 1,
+   "max_joints": 418,
+   "images": 0,
+   "materials": 7
+  },
+  "Lestya.glb": {
+   "bytes": 4624352,
+   "sha256": "de7042f427c638983746fe75e694a5bd9cfe84011a0c21ce05480b612d8db8d4",
+   "meshes": 14,
+   "morph_unique_names": 2,
+   "morph_entries_meshsum": 2,
+   "animation_count": 8,
+   "max_joints": 779,
+   "images": 9,
+   "materials": 9
+  },
+  "Menajerii.glb": {
+   "bytes": 14008816,
+   "sha256": "0c318dfee2cdd2094fe0e9b76a131a43fd0184d8b67dc9b3147966de85ddfbdd",
+   "meshes": 28,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 2,
+   "max_joints": 52,
+   "images": 0,
+   "materials": 69
+  },
+  "MrSmith.glb": {
+   "bytes": 11378720,
+   "sha256": "e8409603a13581ede45631ad705095d504845a718035a60d3a27c5a4bcf67c5f",
+   "meshes": 17,
+   "morph_unique_names": 138,
+   "morph_entries_meshsum": 139,
+   "animation_count": 2,
+   "max_joints": 609,
+   "images": 25,
+   "materials": 27
+  },
+  "Qhala.glb": {
+   "bytes": 4931052,
+   "sha256": "1e11438f269f3909819cde5ac03b09556bb2559fd164e2a1b23726289be6cb63",
+   "meshes": 8,
+   "morph_unique_names": 86,
+   "morph_entries_meshsum": 128,
+   "animation_count": 2,
+   "max_joints": 1463,
+   "images": 10,
+   "materials": 10
+  },
+  "Qhala_complete.glb": {
+   "bytes": 3393316,
+   "sha256": "70fc551778db29c3b05222855443c1e86563383321e72efd83f0baead2cbef24",
+   "meshes": 8,
+   "morph_unique_names": 71,
+   "morph_entries_meshsum": 71,
+   "animation_count": 3,
+   "max_joints": 1463,
+   "images": 9,
+   "materials": 8
+  },
+  "Spooki.glb": {
+   "bytes": 3385620,
+   "sha256": "48b682a0dfb70d94cc440a561e7d3a90155fafd66f84a2b48d310ee200cf17c1",
+   "meshes": 11,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 2,
+   "max_joints": 284,
+   "images": 1,
+   "materials": 10
+  },
+  "StudioFemale.glb": {
+   "bytes": 3531488,
+   "sha256": "2d8edc2b8b07d30e25565addcbcf44f0f26a430120d3def76e8c570ad73a09ac",
+   "meshes": 3,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 1,
+   "max_joints": 706,
+   "images": 0,
+   "materials": 1
+  },
+  "Succubus.glb": {
+   "bytes": 12721744,
+   "sha256": "6846043ee290497e610bd3eb70d1062dd6770f00a50676d473d17109fc03574b",
+   "meshes": 26,
+   "morph_unique_names": 170,
+   "morph_entries_meshsum": 318,
+   "animation_count": 2,
+   "max_joints": 557,
+   "images": 58,
+   "materials": 40
+  },
+  "WolfWerewolf.glb": {
+   "bytes": 6650388,
+   "sha256": "dfbb38a85fcc1389610430738b2eab4cc68882ac4f7993d1e54d6f1e36e26d16",
+   "meshes": 1,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 1,
+   "max_joints": 707,
+   "images": 8,
+   "materials": 15
+  },
+  "WolfWomens.glb": {
+   "bytes": 3342616,
+   "sha256": "8dd7faea6e43b8eb18fa80347042663bf136c8341eb724fec94ce2ebb32c38e4",
+   "meshes": 24,
+   "morph_unique_names": 0,
+   "morph_entries_meshsum": 0,
+   "animation_count": 1,
+   "max_joints": 0,
+   "images": 8,
+   "materials": 15
+  },
+  "YeahBoy.glb": {
+   "bytes": 5439332,
+   "sha256": "1781dbf21b50698b67cfa981257b1a5da307249e842460cc0e8e6804ca7f1e0e",
+   "meshes": 31,
+   "morph_unique_names": 65,
+   "morph_entries_meshsum": 116,
+   "animation_count": 1,
+   "max_joints": 74,
+   "images": 0,
+   "materials": 17
+  },
+  "YeahChan.glb": {
+   "bytes": 4818840,
+   "sha256": "02e35fe7293d43ebb0061eadca89a3992f556a174170693016f08d058f35a609",
+   "meshes": 30,
+   "morph_unique_names": 63,
+   "morph_entries_meshsum": 112,
+   "animation_count": 1,
+   "max_joints": 74,
+   "images": 0,
+   "materials": 16
+  }
+ }
+}
