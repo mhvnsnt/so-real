@@ -1,0 +1,15 @@
+{
+ "blend_bytes": 13859076,
+ "blend_sha256": "677c988b5f8a1ba15e261c6204919388f8dc46e5181282e1bc9de634b3a0a467",
+ "payload": "pond-bikini-library.blend.xz.b64",
+ "parts": [
+  "blend.xz.b64.part0",
+  "blend.xz.b64.part1",
+  "blend.xz.b64.part2",
+  "blend.xz.b64.part3",
+  "blend.xz.b64.part4",
+  "blend.xz.b64.part5",
+  "blend.xz.b64.part6"
+ ],
+ "reassemble": "cat blend.xz.b64.part* | base64 -d > pond-bikini-library.blend.xz && xz -d pond-bikini-library.blend.xz"
+}

@@ -1,0 +1,1441 @@
+{
+ "sets": [
+  {
+   "set": "07-crisscross-wrap",
+   "top_collection": "TOP07-crisscross-wrap",
+   "bottom_collection": "BOT07-crisscross-wrap",
+   "pattern": "twotone",
+   "color1": [
+    0.6,
+    0.02,
+    0.25
+   ],
+   "color2": [
+    0.02,
+    0.02,
+    0.05
+   ],
+   "metallic": 0,
+   "roughness": 0.4,
+   "extra_straps": "crisscross",
+   "panel": [
+    0.06,
+    0.13,
+    2.2,
+    1.0
+   ],
+   "back": [
+    0.03,
+    2.02,
+    2.42
+   ],
+   "hip_style": "string",
+   "clearance": {
+    "TOP07 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 547,
+     "shape_keys": 67
+    },
+    "TOP07 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP07 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 547,
+     "shape_keys": 67
+    },
+    "TOP07 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP07 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP07 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "07-crisscross-wrap xstrap -1": {
+     "med_mm": 4.9,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "07-crisscross-wrap xstrap 1": {
+     "med_mm": 5.0,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "BOT07 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1074,
+     "shape_keys": 67
+    },
+    "BOT07 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 191,
+     "shape_keys": 67
+    },
+    "BOT07 hip strap L": {
+     "med_mm": 6.9,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT07 hip strap R": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT07 under strip": {
+     "med_mm": 6.1,
+     "p90_mm": 8.6,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "08-caged-multistrap",
+   "top_collection": "TOP08-caged-multistrap",
+   "bottom_collection": "BOT08-caged-multistrap",
+   "pattern": "stripes",
+   "color1": [
+    0.75,
+    0.75,
+    0.78
+   ],
+   "color2": [
+    0.03,
+    0.03,
+    0.08
+   ],
+   "metallic": 0.6,
+   "roughness": 0.3,
+   "extra_straps": "cage",
+   "panel": [
+    0.055,
+    0.115,
+    2.18,
+    1.1
+   ],
+   "back": [
+    0.025,
+    2.02,
+    2.42
+   ],
+   "hip_style": "string",
+   "clearance": {
+    "TOP08 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 525,
+     "shape_keys": 67
+    },
+    "TOP08 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP08 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 525,
+     "shape_keys": 67
+    },
+    "TOP08 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP08 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP08 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "08-caged-multistrap cage band 0": {
+     "med_mm": 6.5,
+     "p90_mm": 7.1,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "08-caged-multistrap cage band 1": {
+     "med_mm": 6.5,
+     "p90_mm": 7.1,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "08-caged-multistrap cage band 2": {
+     "med_mm": 6.2,
+     "p90_mm": 7.1,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "BOT08 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1003,
+     "shape_keys": 67
+    },
+    "BOT08 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 165,
+     "shape_keys": 67
+    },
+    "BOT08 hip strap L": {
+     "med_mm": 6.9,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT08 hip strap R": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT08 under strip": {
+     "med_mm": 6.1,
+     "p90_mm": 8.6,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "09-slingshot-monokini",
+   "top_collection": "TOP09-slingshot-monokini",
+   "bottom_collection": "BOT09-slingshot-monokini",
+   "pattern": "iridescent",
+   "color1": [
+    0.05,
+    0.35,
+    0.6
+   ],
+   "color2": [
+    0.6,
+    0.1,
+    0.7
+   ],
+   "metallic": 0.2,
+   "roughness": 0.25,
+   "extra_straps": "slingshot",
+   "panel": [
+    0.05,
+    0.11,
+    2.18,
+    1.15
+   ],
+   "back": [
+    0.02,
+    2.02,
+    2.44
+   ],
+   "hip_style": "string",
+   "clearance": {
+    "TOP09 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 558,
+     "shape_keys": 67
+    },
+    "TOP09 shoulder L": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 380,
+     "shape_keys": 0
+    },
+    "TOP09 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 558,
+     "shape_keys": 67
+    },
+    "TOP09 shoulder R": {
+     "med_mm": 6.4,
+     "p90_mm": 7.1,
+     "verts": 380,
+     "shape_keys": 0
+    },
+    "TOP09 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP09 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "TOP09 sling L": {
+     "med_mm": 5.5,
+     "p90_mm": 7.2,
+     "verts": 380,
+     "shape_keys": 0
+    },
+    "TOP09 sling R": {
+     "med_mm": 5.6,
+     "p90_mm": 7.2,
+     "verts": 380,
+     "shape_keys": 0
+    },
+    "BOT09 front panel": {
+     "med_mm": 3.8,
+     "p90_mm": 3.9,
+     "verts": 971,
+     "shape_keys": 67
+    },
+    "BOT09 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 145,
+     "shape_keys": 67
+    },
+    "BOT09 hip strap L": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT09 hip strap R": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT09 under strip": {
+     "med_mm": 6.1,
+     "p90_mm": 8.6,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "10-harness",
+   "top_collection": "TOP10-harness",
+   "bottom_collection": "BOT10-harness",
+   "pattern": "leopard",
+   "color1": [
+    0.55,
+    0.35,
+    0.12
+   ],
+   "color2": [
+    0.08,
+    0.04,
+    0.02
+   ],
+   "metallic": 0,
+   "roughness": 0.55,
+   "extra_straps": "harness",
+   "panel": [
+    0.065,
+    0.14,
+    2.22,
+    0.95
+   ],
+   "back": [
+    0.035,
+    2.02,
+    2.42
+   ],
+   "hip_style": "v",
+   "clearance": {
+    "TOP10 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 542,
+     "shape_keys": 67
+    },
+    "TOP10 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP10 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 542,
+     "shape_keys": 67
+    },
+    "TOP10 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP10 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP10 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "10-harness waist band": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "10-harness harness v -1": {
+     "med_mm": 6.8,
+     "p90_mm": 7.2,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "10-harness harness v 1": {
+     "med_mm": 6.8,
+     "p90_mm": 7.2,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "BOT10 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1146,
+     "shape_keys": 67
+    },
+    "BOT10 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 213,
+     "shape_keys": 67
+    },
+    "BOT10 hip strap L": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT10 hip strap R": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT10 under strip": {
+     "med_mm": 6.7,
+     "p90_mm": 10.8,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "11-laceup-front",
+   "top_collection": "TOP11-laceup-front",
+   "bottom_collection": "BOT11-laceup-front",
+   "pattern": "dots",
+   "color1": [
+    0.85,
+    0.8,
+    0.75
+   ],
+   "color2": [
+    0.65,
+    0.05,
+    0.15
+   ],
+   "metallic": 0,
+   "roughness": 0.5,
+   "extra_straps": "laceup",
+   "panel": [
+    0.07,
+    0.15,
+    2.24,
+    0.9
+   ],
+   "back": [
+    0.04,
+    2.02,
+    2.42
+   ],
+   "hip_style": "v",
+   "clearance": {
+    "TOP11 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 572,
+     "shape_keys": 67
+    },
+    "TOP11 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP11 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 572,
+     "shape_keys": 67
+    },
+    "TOP11 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP11 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP11 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "11-laceup-front laceup": {
+     "med_mm": 5.0,
+     "p90_mm": 7.1,
+     "verts": 704,
+     "shape_keys": 0
+    },
+    "BOT11 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1193,
+     "shape_keys": 67
+    },
+    "BOT11 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 219,
+     "shape_keys": 67
+    },
+    "BOT11 hip strap L": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT11 hip strap R": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT11 under strip": {
+     "med_mm": 6.7,
+     "p90_mm": 10.8,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "12-wrap-waist-ties",
+   "top_collection": "TOP12-wrap-waist-ties",
+   "bottom_collection": "BOT12-wrap-waist-ties",
+   "pattern": "camo",
+   "color1": [
+    0.15,
+    0.3,
+    0.12
+   ],
+   "color2": [
+    0.45,
+    0.4,
+    0.2
+   ],
+   "metallic": 0,
+   "roughness": 0.6,
+   "extra_straps": "wrap",
+   "panel": [
+    0.07,
+    0.15,
+    2.22,
+    0.9
+   ],
+   "back": [
+    0.04,
+    2.02,
+    2.42
+   ],
+   "hip_style": "tieside",
+   "clearance": {
+    "TOP12 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 567,
+     "shape_keys": 67
+    },
+    "TOP12 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP12 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 567,
+     "shape_keys": 67
+    },
+    "TOP12 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP12 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP12 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "12-wrap-waist-ties wrap band": {
+     "med_mm": 6.6,
+     "p90_mm": 7.3,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "12-wrap-waist-ties wrap band2": {
+     "med_mm": 5.9,
+     "p90_mm": 7.2,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "BOT12 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1182,
+     "shape_keys": 67
+    },
+    "BOT12 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 219,
+     "shape_keys": 67
+    },
+    "BOT12 hip strap L": {
+     "med_mm": 6.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT12 tie bow L": {
+     "med_mm": 6.3,
+     "p90_mm": 7.1,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "BOT12 hip strap R": {
+     "med_mm": 6.6,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT12 tie bow R": {
+     "med_mm": 6.6,
+     "p90_mm": 7.1,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "BOT12 under strip": {
+     "med_mm": 6.7,
+     "p90_mm": 10.8,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "13-keyhole-centre",
+   "top_collection": "TOP13-keyhole-centre",
+   "bottom_collection": "BOT13-keyhole-centre",
+   "pattern": "checker",
+   "color1": [
+    0.8,
+    0.08,
+    0.08
+   ],
+   "color2": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "metallic": 0,
+   "roughness": 0.45,
+   "extra_straps": "keyhole",
+   "panel": [
+    0.065,
+    0.14,
+    2.22,
+    0.95
+   ],
+   "back": [
+    0.035,
+    2.02,
+    2.42
+   ],
+   "hip_style": "v",
+   "clearance": {
+    "TOP13 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 577,
+     "shape_keys": 67
+    },
+    "TOP13 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP13 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 576,
+     "shape_keys": 67
+    },
+    "TOP13 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP13 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP13 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "13-keyhole-centre keyhole ring": {
+     "med_mm": 6.7,
+     "p90_mm": 7.2,
+     "verts": 704,
+     "shape_keys": 0
+    },
+    "BOT13 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1146,
+     "shape_keys": 67
+    },
+    "BOT13 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 213,
+     "shape_keys": 67
+    },
+    "BOT13 hip strap L": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT13 hip strap R": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT13 under strip": {
+     "med_mm": 6.7,
+     "p90_mm": 10.8,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "14-asym-oneshoulder",
+   "top_collection": "TOP14-asym-oneshoulder",
+   "bottom_collection": "BOT14-asym-oneshoulder",
+   "pattern": "twotone",
+   "color1": [
+    0.9,
+    0.45,
+    0.02
+   ],
+   "color2": [
+    0.35,
+    0.05,
+    0.55
+   ],
+   "metallic": 0,
+   "roughness": 0.4,
+   "extra_straps": "asym",
+   "panel": [
+    0.06,
+    0.13,
+    2.2,
+    1.05
+   ],
+   "back": [
+    0.03,
+    2.02,
+    2.42
+   ],
+   "hip_style": "string",
+   "clearance": {
+    "TOP14 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 552,
+     "shape_keys": 67
+    },
+    "TOP14 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 552,
+     "shape_keys": 67
+    },
+    "TOP14 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP14 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP14 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "14-asym-oneshoulder asym strap": {
+     "med_mm": 6.0,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "BOT14 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1078,
+     "shape_keys": 67
+    },
+    "BOT14 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 191,
+     "shape_keys": 67
+    },
+    "BOT14 hip strap L": {
+     "med_mm": 6.9,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT14 hip strap R": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT14 under strip": {
+     "med_mm": 6.1,
+     "p90_mm": 8.6,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "15-double-strap",
+   "top_collection": "TOP15-double-strap",
+   "bottom_collection": "BOT15-double-strap",
+   "pattern": "stripes",
+   "color1": [
+    0.02,
+    0.55,
+    0.5
+   ],
+   "color2": [
+    0.9,
+    0.85,
+    0.1
+   ],
+   "metallic": 0,
+   "roughness": 0.4,
+   "extra_straps": "double",
+   "panel": [
+    0.055,
+    0.12,
+    2.18,
+    1.1
+   ],
+   "back": [
+    0.025,
+    2.02,
+    2.42
+   ],
+   "hip_style": "string",
+   "clearance": {
+    "TOP15 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 525,
+     "shape_keys": 67
+    },
+    "TOP15 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP15 shoulder2 L": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP15 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 525,
+     "shape_keys": 67
+    },
+    "TOP15 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP15 shoulder2 R": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP15 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP15 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "BOT15 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1011,
+     "shape_keys": 67
+    },
+    "BOT15 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 165,
+     "shape_keys": 67
+    },
+    "BOT15 hip strap L": {
+     "med_mm": 6.9,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT15 hip strap2 L": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT15 hip strap R": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT15 hip strap2 R": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT15 under strip": {
+     "med_mm": 6.1,
+     "p90_mm": 8.6,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "16-cutout-bandeau",
+   "top_collection": "TOP16-cutout-bandeau",
+   "bottom_collection": "BOT16-cutout-bandeau",
+   "pattern": "meshnet",
+   "color1": [
+    0.04,
+    0.04,
+    0.06
+   ],
+   "color2": [
+    0.5,
+    0.05,
+    0.3
+   ],
+   "metallic": 0.1,
+   "roughness": 0.5,
+   "extra_straps": "cutout",
+   "panel": [
+    0.06,
+    0.13,
+    2.2,
+    1.0
+   ],
+   "back": [
+    0.03,
+    2.02,
+    2.42
+   ],
+   "hip_style": "string",
+   "clearance": {
+    "TOP16 bandeau": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1591,
+     "shape_keys": 67
+    },
+    "TOP16 underband": {
+     "med_mm": 5.0,
+     "p90_mm": 7.2,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "16-cutout-bandeau cutout strap -1": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 380,
+     "shape_keys": 0
+    },
+    "16-cutout-bandeau cutout strap 1": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 380,
+     "shape_keys": 0
+    },
+    "BOT16 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1074,
+     "shape_keys": 67
+    },
+    "BOT16 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 191,
+     "shape_keys": 67
+    },
+    "BOT16 hip strap L": {
+     "med_mm": 6.9,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT16 hip strap R": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT16 under strip": {
+     "med_mm": 6.1,
+     "p90_mm": 8.6,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "17-metallic-micro",
+   "top_collection": "TOP17-metallic-micro",
+   "bottom_collection": "BOT17-metallic-micro",
+   "pattern": "plain",
+   "color1": [
+    0.85,
+    0.62,
+    0.15
+   ],
+   "color2": [
+    0.85,
+    0.62,
+    0.15
+   ],
+   "metallic": 1.0,
+   "roughness": 0.22,
+   "extra_straps": "double",
+   "panel": [
+    0.045,
+    0.095,
+    2.15,
+    1.25
+   ],
+   "back": [
+    0.018,
+    2.02,
+    2.42
+   ],
+   "hip_style": "string",
+   "clearance": {
+    "TOP17 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 497,
+     "shape_keys": 67
+    },
+    "TOP17 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP17 shoulder2 L": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP17 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 497,
+     "shape_keys": 67
+    },
+    "TOP17 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP17 shoulder2 R": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP17 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP17 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "BOT17 front panel": {
+     "med_mm": 3.8,
+     "p90_mm": 3.9,
+     "verts": 917,
+     "shape_keys": 67
+    },
+    "BOT17 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 141,
+     "shape_keys": 67
+    },
+    "BOT17 hip strap L": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT17 hip strap2 L": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT17 hip strap R": {
+     "med_mm": 6.8,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT17 hip strap2 R": {
+     "med_mm": 6.7,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT17 under strip": {
+     "med_mm": 6.1,
+     "p90_mm": 8.6,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  },
+  {
+   "set": "18-velvet-sheen",
+   "top_collection": "TOP18-velvet-sheen",
+   "bottom_collection": "BOT18-velvet-sheen",
+   "pattern": "plain",
+   "color1": [
+    0.25,
+    0.02,
+    0.35
+   ],
+   "color2": [
+    0.25,
+    0.02,
+    0.35
+   ],
+   "metallic": 0,
+   "roughness": 0.65,
+   "extra_straps": "crisscross",
+   "panel": [
+    0.065,
+    0.14,
+    2.22,
+    0.95
+   ],
+   "back": [
+    0.035,
+    2.02,
+    2.42
+   ],
+   "hip_style": "v",
+   "clearance": {
+    "TOP18 cup L": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 565,
+     "shape_keys": 67
+    },
+    "TOP18 shoulder L": {
+     "med_mm": 6.4,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP18 cup R": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 565,
+     "shape_keys": 67
+    },
+    "TOP18 shoulder R": {
+     "med_mm": 6.5,
+     "p90_mm": 7.2,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "TOP18 centre strap": {
+     "med_mm": 6.8,
+     "p90_mm": 7.3,
+     "verts": 272,
+     "shape_keys": 0
+    },
+    "TOP18 underband": {
+     "med_mm": 5.2,
+     "p90_mm": 7.4,
+     "verts": 1784,
+     "shape_keys": 0
+    },
+    "18-velvet-sheen xstrap -1": {
+     "med_mm": 4.9,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "18-velvet-sheen xstrap 1": {
+     "med_mm": 5.0,
+     "p90_mm": 7.1,
+     "verts": 488,
+     "shape_keys": 0
+    },
+    "BOT18 front panel": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 1146,
+     "shape_keys": 67
+    },
+    "BOT18 back strip": {
+     "med_mm": 3.9,
+     "p90_mm": 3.9,
+     "verts": 213,
+     "shape_keys": 67
+    },
+    "BOT18 hip strap L": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT18 hip strap R": {
+     "med_mm": 5.5,
+     "p90_mm": 7.1,
+     "verts": 596,
+     "shape_keys": 0
+    },
+    "BOT18 under strip": {
+     "med_mm": 6.7,
+     "p90_mm": 10.8,
+     "verts": 596,
+     "shape_keys": 0
+    }
+   }
+  }
+ ],
+ "palette_any_color": {
+  "green": [
+   0.02,
+   0.42,
+   0.07
+  ],
+  "red": [
+   0.6,
+   0.03,
+   0.08
+  ],
+  "hotpink": [
+   0.85,
+   0.08,
+   0.4
+  ],
+  "purple": [
+   0.35,
+   0.05,
+   0.55
+  ],
+  "royal": [
+   0.05,
+   0.1,
+   0.65
+  ],
+  "teal": [
+   0.02,
+   0.5,
+   0.5
+  ],
+  "orange": [
+   0.85,
+   0.4,
+   0.02
+  ],
+  "yellow": [
+   0.9,
+   0.75,
+   0.05
+  ],
+  "white": [
+   0.92,
+   0.92,
+   0.92
+  ],
+  "black": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "gold": [
+   0.85,
+   0.62,
+   0.15
+  ],
+  "silver": [
+   0.75,
+   0.76,
+   0.8
+  ],
+  "nude": [
+   0.76,
+   0.55,
+   0.42
+  ],
+  "sky": [
+   0.35,
+   0.65,
+   0.9
+  ],
+  "mint": [
+   0.45,
+   0.9,
+   0.7
+  ],
+  "coral": [
+   0.95,
+   0.4,
+   0.3
+  ],
+  "burgundy": [
+   0.35,
+   0.03,
+   0.1
+  ],
+  "navy": [
+   0.03,
+   0.06,
+   0.25
+  ],
+  "olive": [
+   0.3,
+   0.38,
+   0.12
+  ],
+  "lilac": [
+   0.7,
+   0.55,
+   0.9
+  ]
+ },
+ "interchange": "TOPnn and BOTnn collections toggle independently; any top with any bottom",
+ "recolor": "recolor.py SET COLOR1 [COLOR2] or edit lib-<set> material MixRGB inputs; palette names or r,g,b",
+ "morph_fit": "shells carry exact body weights + all shape keys copied per-vertex; morphing body morphs garment identically"
+}
