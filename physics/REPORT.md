@@ -1,0 +1,7 @@
+# So Real — full physics stack (2026-12-15)
+Owner verdict on prior proof: too basic. Audit: AUDIT.md.
+Held: Godot Jolt, physics_attach SpringBoneSimulator3D, collision_rig per-bone capsules, self_collision, authored cloth chains, Tekken/WWE hair chains, liquid sim v2, M-Endorphin XPBD active ragdoll+guide IK, OpenDMS/ReEndorphin MIT, PhySim/Phoria GPL-3. DAZ importer bridge, no physics.
+Missing zero-hit: Wiggle2/Bone Physics/Gravity Collider/Molecular+ (free Wiggle Bones/Jiggle Physics forks for bakes), VRM VRMC_springBone interchange (runtime equivalent held), XPBD vertex cloth/Jolt softbody in Godot, volumetric SPH/PBF, indent squish morphs, per-girl mass muscle/fat presets. Ranked pulls in AUDIT.md, nothing paid.
+Wired proof godot-proof/shoot_physics.gd (Jolt): 1 jiggle/muscle/fat spring-damper on Kiriko breast/pectoral + Megami hair/chest bones driven by body acceleration; 2 XPBD cloth towel wind/gravity/sphere collision; 3 soft-body volume-preserving squish; 4 hair verlet chains head/shoulder collision; 5 SPH-lite fluid splash/slosh; 6 Jolt rigid gravity/momentum/friction/restitution balls/ice/pins + set colliders; 7 verlet ragdoll + analytic two-bone IK hand at ball surface; 8 body/prop/set collision.
+Video physics-stack-proof.mp4, 8 labelled segments, frames eye-checked.
+Defects: cast source defects remain other lanes (Megami white strands/goggles, Kiriko tattoos, Adri not in proof due 727-bone load); fluid SPH-lite not PBF; squish deformation model not skinned softbody solver.
