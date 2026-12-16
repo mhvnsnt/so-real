@@ -22,3 +22,16 @@ Fix (top only, shell-of-own-surface law):
 
 Pictures front/side/back + bust closeups eye-checked. Defects plain:
 T-pose bind pose; cup bottom edge squarish in closeup; hair bow behind torso.
+
+## Update: real bikini construction + bob variant
+- Cups gathered/ruched fabric on ONE underband string through bottom channel;
+  string = center connector + side ties around back. Halter straps triangle
+  apex -> around neck -> back tie. Cup side straps outer edge -> around ribs
+  -> back connecting string. Underbust band front center segment.
+  Not pasties, not perfect areola cover: pink areola peeks around triangles.
+- Hair variant: mid-back bob cut at z=2.78 (under breast level), ponytail/bow
+  removed in variant only, original hairstyle preserved in topfix blend/GLB.
+  Bob back picture: thong back fully clear.
+- GLB topfix sha256 48bae3db4dfa830f60330c7d4478094b1f1906c3621b260edef5273622228e0c
+- GLB bob sha256 88e1d44af9884f9d804607c6cc90a0575ace4e99313d89c373d370277d62b05c
+  Both export PASS 19 meshes/66 morphs/224 joints. Bottom hash unchanged.

@@ -65,7 +65,8 @@ def shell(name, face_filter, offset, material):
         loc,n,idx,d=bvh.find_nearest(coords[i]); coords[i]=loc+n*offset
     if 'cup' in name and offset>0:
         apex=Vector((0.25 if ' R' in name else -0.25,-0.639,2.90))
-        coords=[c+Vector((0,-0.004*max(0,1-(c-apex).length/0.04),0)) for c in coords]
+        coords=[c+Vector((0,-0.004*max(0,1-(c-apex).length/0.04)
+            -0.006*abs(__import__('math').sin((c.x-apex.x)*90))*(1-abs(c.z-2.90)/0.14),0)) for c in coords]
     coords=[tuple(c) for c in coords]
     me=bpy.data.meshes.new(name); me.from_pydata(coords,[],faces); me.update()
     ob=bpy.data.objects.new(name,me); bpy.context.scene.collection.objects.link(ob)
@@ -140,24 +141,35 @@ def strap(name, points, width=0.024, material=GREEN):
     for p in me.polygons: p.use_smooth=True
     print(name,'pts',len(pts)); return ob
 
-# CENTER connecting strap: inner cup edge -> across sternum surface -> inner cup edge.
-# Points start outside the front surface so BVH projection lands ON skin, never inside.
-strap('Pond center connecting strap',
-    [(-0.205,-0.62,2.90),(-0.10,-0.62,2.90),(-0.04,-0.62,2.90),(0,-0.62,2.90),
-     (0.04,-0.62,2.90),(0.10,-0.62,2.90),(0.205,-0.62,2.90)],width=0.022)
+# REAL triangle-bikini construction (reference study):
+# - cups slide/gather on ONE underband string through their bottom channel;
+#   that same string is the center connector and continues as side ties to back.
+# - halter straps run from each triangle apex up around the neck, tied at back.
+# No pasty discs, no separate perfect areola cover: sparse gathered triangles.
+strap('Pond underband string center+side ties',
+    [(-0.20,0.19,2.74),(-0.34,0.10,2.76),(-0.40,-0.10,2.78),(-0.36,-0.34,2.80),
+     (-0.30,-0.50,2.815),(-0.25,-0.56,2.82),(-0.19,-0.54,2.83),(-0.10,-0.50,2.845),
+     (0,-0.48,2.85),
+     (0.10,-0.50,2.845),(0.19,-0.54,2.83),(0.25,-0.56,2.82),(0.30,-0.50,2.815),
+     (0.36,-0.34,2.80),(0.40,-0.10,2.78),(0.34,0.10,2.76),(0.20,0.19,2.74)],width=0.016)
 for side in (-1,1):
     lab='L' if side<0 else 'R'
-    strap(f'Pond shoulder strap {lab}',
-        [(side*0.25,-0.60,3.01),(side*0.24,-0.38,3.20),(side*0.23,-0.15,3.34),
-         (side*0.23,0.08,3.30),(side*0.24,0.17,3.05),(side*0.24,0.18,2.78)],width=0.020)
-    strap(f'Pond side strap {lab}',
-        [(side*0.34,-0.48,2.85),(side*0.39,-0.28,2.79),(side*0.40,-0.05,2.74),
-         (side*0.34,0.12,2.72),(side*0.20,0.18,2.72)],width=0.020)
-band=[(0.36*math.sin(a),-0.02-0.34*math.cos(a),2.72) for a in [i*math.pi/8 for i in range(17)]]
-strap('Pond underband strap',band,width=0.026)
+    # halter: triangle apex -> up chest -> around neck -> back tie
+    strap(f'Pond halter strap {lab}',
+        [(side*0.25,-0.58,3.02),(side*0.22,-0.44,3.18),(side*0.18,-0.30,3.32),
+         (side*0.15,-0.12,3.42),(side*0.13,0.06,3.44),(side*0.07,0.15,3.40),
+         (0,0.17,3.38)],width=0.016)
+    # side strap: cup outer edge -> around ribs -> back connecting string
+    strap(f'Pond cup side strap {lab}',
+        [(side*0.33,-0.44,2.90),(side*0.39,-0.24,2.86),(side*0.40,0.0,2.83),
+         (side*0.32,0.15,2.81),(side*0.15,0.20,2.80),(0,0.21,2.80)],width=0.014)
 
+# underbust band, front center segment (visible band under cups, center front)
+strap('Pond underbust band front center',
+    [(-0.30,-0.52,2.795),(-0.18,-0.55,2.79),(-0.08,-0.52,2.785),(0,-0.50,2.785),
+     (0.08,-0.52,2.785),(0.18,-0.55,2.79),(0.30,-0.52,2.795)],width=0.030)
 for o in bpy.context.scene.objects:
-    if o.type=='MESH' and any(k in o.name for k in ('cup','center','shoulder strap','side strap','underband')):
+    if o.type=='MESH' and any(k in o.name for k in ('cup','halter','underband string','underbust')):
         ds=sorted(bvh.find_nearest(o.matrix_world@v.co)[3] for v in o.data.vertices)
         vs=[o.matrix_world@v.co for v in o.data.vertices]
         print('CLEAR',o.name,'med mm',round(ds[len(ds)//2]*394,1),'p90',round(ds[int(len(ds)*.9)]*394,1),
