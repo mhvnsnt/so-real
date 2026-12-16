@@ -1,0 +1,1659 @@
+{
+ "source_census": {
+  "blend": "/home/hatch/workspace/3d-show-casting/pond-bikini-fitfix/work/pond-bikini-fitfix.blend",
+  "blender_version": "5.3.1",
+  "unit_scale_length": 1.0,
+  "objects": [
+   {
+    "name": "boots",
+    "type": "MESH",
+    "collections": [
+     "Hero Outfit"
+    ],
+    "categories": [
+     "outfits"
+    ],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Hair",
+    "type": "MESH",
+    "collections": [
+     "Append stuyu"
+    ],
+    "categories": [
+     "hair"
+    ],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond bikini cup L (shell fit)",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [
+     "outfits"
+    ],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond bikini cup R (shell fit)",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [
+     "outfits"
+    ],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond bikini front panel (shell fit)",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [
+     "outfits"
+    ],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond body-hide cup L",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond body-hide cup R",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond body-hide panel",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond hip V strap L",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond hip V strap R",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond shoulder strap L",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond shoulder strap R",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond thong back strip (shell fit)",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond thong under strip",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "Pond underband strap",
+    "type": "MESH",
+    "collections": [
+     "Scene Collection"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 0,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "tsuyu",
+    "type": "MESH",
+    "collections": [
+     "Append stuyu"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": [
+     "ARMATURE"
+    ],
+    "shape_keys": 66,
+    "muted_shape_keys": []
+   },
+   {
+    "name": "tsuyu rig",
+    "type": "ARMATURE",
+    "collections": [
+     "Append stuyu"
+    ],
+    "categories": [],
+    "hide_viewport": false,
+    "hide_render": false,
+    "excluded_by_denylist": false,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "modifiers": []
+   }
+  ],
+  "mesh_objects": [
+   {
+    "object": "boots",
+    "data": "Cube",
+    "categories": [
+     "outfits"
+    ],
+    "collections": [
+     "Hero Outfit"
+    ],
+    "shape_keys": 0,
+    "verts": 3084,
+    "materials": [
+     "tsuyu-boots"
+    ]
+   },
+   {
+    "object": "Hair",
+    "data": "Tsuyu_Asui\\MHA\\rstar\\Tsuyu_Asui\\Tsuyu_Asui_SFM.mdl_hair_BodyHair.dmx_MESH",
+    "categories": [
+     "hair"
+    ],
+    "collections": [
+     "Append stuyu"
+    ],
+    "shape_keys": 0,
+    "verts": 1224,
+    "materials": [
+     "hair"
+    ]
+   },
+   {
+    "object": "Pond bikini cup L (shell fit)",
+    "data": "Pond bikini cup L (shell fit)",
+    "categories": [
+     "outfits"
+    ],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 66,
+    "verts": 668,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond bikini cup R (shell fit)",
+    "data": "Pond bikini cup R (shell fit)",
+    "categories": [
+     "outfits"
+    ],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 66,
+    "verts": 668,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond bikini front panel (shell fit)",
+    "data": "Pond bikini front panel (shell fit)",
+    "categories": [
+     "outfits"
+    ],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 66,
+    "verts": 1227,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond body-hide cup L",
+    "data": "Pond body-hide cup L",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 66,
+    "verts": 668,
+    "materials": [
+     "body-hide"
+    ]
+   },
+   {
+    "object": "Pond body-hide cup R",
+    "data": "Pond body-hide cup R",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 66,
+    "verts": 668,
+    "materials": [
+     "body-hide"
+    ]
+   },
+   {
+    "object": "Pond body-hide panel",
+    "data": "Pond body-hide panel",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 66,
+    "verts": 1227,
+    "materials": [
+     "body-hide"
+    ]
+   },
+   {
+    "object": "Pond hip V strap L",
+    "data": "Pond hip V strap L",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 0,
+    "verts": 704,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond hip V strap R",
+    "data": "Pond hip V strap R",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 0,
+    "verts": 704,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond shoulder strap L",
+    "data": "Pond shoulder strap L",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 0,
+    "verts": 596,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond shoulder strap R",
+    "data": "Pond shoulder strap R",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 0,
+    "verts": 596,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond thong back strip (shell fit)",
+    "data": "Pond thong back strip (shell fit)",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 66,
+    "verts": 245,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond thong under strip",
+    "data": "Pond thong under strip",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 0,
+    "verts": 596,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "Pond underband strap",
+    "data": "Pond underband strap",
+    "categories": [],
+    "collections": [
+     "Scene Collection"
+    ],
+    "shape_keys": 0,
+    "verts": 1784,
+    "materials": [
+     "pond-bikini-green"
+    ]
+   },
+   {
+    "object": "tsuyu",
+    "data": "Tsuyu",
+    "categories": [],
+    "collections": [
+     "Append stuyu"
+    ],
+    "shape_keys": 66,
+    "verts": 18695,
+    "materials": [
+     "skin_face",
+     "eyes",
+     "Material"
+    ]
+   }
+  ],
+  "mesh_count": 16,
+  "morph_names": [
+   "AnusSpread",
+   "BellyInflate",
+   "Blink",
+   "BreastFlat",
+   "NipplePenetration.L",
+   "NipplePenetration.R",
+   "NipplesErect",
+   "NipplesFlat",
+   "PenisShapeBelly",
+   "PussySpread",
+   "brows-angry",
+   "brows-angry.L",
+   "brows-angry.R",
+   "brows-cheerful",
+   "brows-cheerful.L",
+   "brows-cheerful.R",
+   "brows-doubt-left",
+   "brows-doubt-right",
+   "brows-lower",
+   "brows-lower.L",
+   "brows-lower.R",
+   "brows-sad",
+   "brows-sad.L",
+   "brows-sad.R",
+   "brows-serious",
+   "brows-serious.L",
+   "brows-serious.R",
+   "brows-upper",
+   "brows-upper.L",
+   "brows-upper.R",
+   "eye-blink-happy-left",
+   "eye-blink-happy-right",
+   "eye-blink-left",
+   "eye-blink-right",
+   "eyes-blink-happy",
+   "eyes-look-down",
+   "eyes-look-left",
+   "eyes-look-right",
+   "eyes-look-up",
+   "eyes-shocked",
+   "eyes-slant",
+   "eyes-stare",
+   "eyes-surprised",
+   "eyes-vanish",
+   "mouth-a",
+   "mouth-ch",
+   "mouth-e",
+   "mouth-frown",
+   "mouth-frown.L",
+   "mouth-frown.R",
+   "mouth-grin",
+   "mouth-grin.L",
+   "mouth-grin.R",
+   "mouth-grin2",
+   "mouth-o",
+   "mouth-smile",
+   "mouth-smile.L",
+   "mouth-smile.R",
+   "mouth-u",
+   "mouth-widen",
+   "mouth-widen.L",
+   "mouth-widen.R",
+   "teeth-lower",
+   "teeth-upper",
+   "tongue-out",
+   "tongue-out2"
+  ],
+  "morph_unique": 66,
+  "category_objects": {
+   "wearables": [],
+   "hair": [
+    "Hair"
+   ],
+   "outfits": [
+    "Pond bikini cup L (shell fit)",
+    "Pond bikini cup R (shell fit)",
+    "Pond bikini front panel (shell fit)",
+    "boots"
+   ],
+   "eyes": [],
+   "tattoos": [],
+   "anatomy": []
+  },
+  "muted_shape_keys": [],
+  "muted_shape_key_count": 0,
+  "images": [
+   "bake-Bikini-1-color.001",
+   "bake-top-1-color.001",
+   "boots_Base_color.png",
+   "boots_Roughness.png",
+   "eyes",
+   "googles_mask",
+   "hair",
+   "outfit",
+   "phong_exp",
+   "skin_face.png",
+   "Tsuyu_skin.png"
+  ],
+  "image_count": 11,
+  "image_records": [
+   {
+    "name": "bake-Bikini-1-color.001",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "bake-top-1-color.001",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "boots_Base_color.png",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "//../../pond-boots-fix/work/textures/boots_Base_color.png",
+    "exists_on_disk": false,
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "boots_Roughness.png",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "//../../pond-boots-fix/work/textures/boots_Roughness.png",
+    "exists_on_disk": false,
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "Non-Color"
+   },
+   {
+    "name": "eyes",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     512,
+     256
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "googles_mask",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     512,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "hair",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     1024,
+     512
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "outfit",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "phong_exp",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     128,
+     128
+    ],
+    "colorspace": "Non-Color"
+   },
+   {
+    "name": "Render Result",
+    "source": "VIEWER",
+    "packed": false,
+    "filepath": "",
+    "exists_on_disk": false,
+    "size": [
+     0,
+     0
+    ],
+    "colorspace": ""
+   },
+   {
+    "name": "skin_face.png",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "//../../pond-boots-fix/work/textures/skin_face.png",
+    "exists_on_disk": false,
+    "size": [
+     1024,
+     1024
+    ],
+    "colorspace": "sRGB"
+   },
+   {
+    "name": "Tsuyu_skin.png",
+    "source": "FILE",
+    "packed": true,
+    "filepath": "//../../pond-boots-fix/work/textures/Tsuyu_skin.png",
+    "exists_on_disk": false,
+    "size": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB"
+   }
+  ],
+  "materials": [
+   {
+    "name": "body-hide",
+    "users": 3,
+    "basecolor": "none",
+    "basecolor_images": [],
+    "all_images": []
+   },
+   {
+    "name": "eyes",
+    "users": 2,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "eyes"
+    ],
+    "all_images": [
+     "eyes"
+    ]
+   },
+   {
+    "name": "googles_mask",
+    "users": 1,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "googles_mask"
+    ],
+    "all_images": [
+     "googles_mask"
+    ]
+   },
+   {
+    "name": "hair",
+    "users": 2,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "hair"
+    ],
+    "all_images": [
+     "hair"
+    ]
+   },
+   {
+    "name": "Material",
+    "users": 1,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "Tsuyu_skin.png"
+    ],
+    "all_images": [
+     "Tsuyu_skin.png"
+    ]
+   },
+   {
+    "name": "outfit",
+    "users": 1,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "outfit"
+    ],
+    "all_images": [
+     "outfit"
+    ]
+   },
+   {
+    "name": "outfit_toon",
+    "users": 1,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "outfit"
+    ],
+    "all_images": [
+     "outfit",
+     "phong_exp"
+    ]
+   },
+   {
+    "name": "pond-bikini-green",
+    "users": 10,
+    "basecolor": "none",
+    "basecolor_images": [],
+    "all_images": []
+   },
+   {
+    "name": "skin_face",
+    "users": 2,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "skin_face.png"
+    ],
+    "all_images": [
+     "skin_face.png"
+    ]
+   },
+   {
+    "name": "top-1.002",
+    "users": 0,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "bake-top-1-color.001"
+    ],
+    "all_images": [
+     "bake-top-1-color.001"
+    ]
+   },
+   {
+    "name": "tsuyu-boots",
+    "users": 1,
+    "basecolor": "direct",
+    "basecolor_images": [
+     "boots_Base_color.png"
+    ],
+    "all_images": [
+     "boots_Base_color.png",
+     "boots_Roughness.png"
+    ]
+   },
+   {
+    "name": "undiesgstring_fr1_005_slim_hw_full/shader00_d5ed50f4",
+    "users": 0,
+    "basecolor": "indirect:MIX",
+    "basecolor_images": [],
+    "all_images": []
+   }
+  ],
+  "expected_images": [
+   "Tsuyu_skin.png",
+   "boots_Base_color.png",
+   "boots_Roughness.png",
+   "eyes",
+   "hair",
+   "skin_face.png"
+  ],
+  "expected_image_count": 6,
+  "materials_with_basecolor": [
+   "eyes",
+   "hair",
+   "Material",
+   "skin_face",
+   "tsuyu-boots"
+  ],
+  "expected_joints": {
+   "tsuyu rig": 188
+  },
+  "max_joints": 188,
+  "height_m": 4.3117426335811615,
+  "bbox_min": [
+   -1.9034394025802612,
+   -0.6644494533538818,
+   -0.18688997626304626
+  ],
+  "bbox_max": [
+   1.9034396409988403,
+   0.8475675582885742,
+   4.124852657318115
+  ],
+  "collections": [
+   {
+    "name": "Append stuyu",
+    "hide_viewport": false,
+    "hide_render": false,
+    "objects": 3
+   },
+   {
+    "name": "Collection",
+    "hide_viewport": false,
+    "hide_render": false,
+    "objects": 0
+   },
+   {
+    "name": "custom bones",
+    "hide_viewport": false,
+    "hide_render": false,
+    "objects": 0
+   },
+   {
+    "name": "glTF_not_exported",
+    "hide_viewport": true,
+    "hide_render": true,
+    "objects": 0
+   },
+   {
+    "name": "Hero Outfit",
+    "hide_viewport": false,
+    "hide_render": false,
+    "objects": 1
+   },
+   {
+    "name": "WGTS_tsuyu rig",
+    "hide_viewport": false,
+    "hide_render": false,
+    "objects": 0
+   }
+  ],
+  "actions": [],
+  "defects": [],
+  "nonuniform_scale_nodes": []
+ },
+ "capture_copy": false,
+ "exclude_patterns": [
+  "(^WGT[-_]|^cs_|widget|_coll(ision)?$|physics_coll)"
+ ],
+ "export_kwargs": {
+  "filepath": "work/pond-bikini-fitfix.glb",
+  "export_format": "GLB",
+  "use_selection": "True",
+  "use_visible": "False",
+  "use_renderable": "False",
+  "export_apply": "False",
+  "export_morph": "True",
+  "export_morph_normal": "True",
+  "export_morph_tangent": "False",
+  "export_skins": "True",
+  "export_def_bones": "False",
+  "export_leaf_bone": "False",
+  "export_all_influences": "True",
+  "export_rest_position_armature": "False",
+  "export_yup": "True",
+  "export_image_format": "AUTO",
+  "export_materials": "EXPORT",
+  "export_texcoords": "True",
+  "export_normals": "True",
+  "export_tangents": "False",
+  "export_attributes": "True",
+  "export_extras": "True",
+  "export_cameras": "False",
+  "export_lights": "False",
+  "export_draco_mesh_compression_enable": "False",
+  "export_animations": "True",
+  "export_animation_mode": "NLA_TRACKS",
+  "export_force_sampling": "True",
+  "export_frame_range": "False",
+  "export_anim_single_armature": "False",
+  "export_merge_animation": "ACTION",
+  "export_optimize_animation_size": "False",
+  "export_optimize_animation_keep_anim_armature": "True",
+  "export_optimize_animation_keep_anim_object": "True"
+ },
+ "export_kwargs_unsupported_by_this_blender": [],
+ "repaired_basecolor": [],
+ "unmuted_shape_keys": [],
+ "selected_objects": [
+  "boots",
+  "Hair",
+  "Pond bikini cup L (shell fit)",
+  "Pond bikini cup R (shell fit)",
+  "Pond bikini front panel (shell fit)",
+  "Pond body-hide cup L",
+  "Pond body-hide cup R",
+  "Pond body-hide panel",
+  "Pond hip V strap L",
+  "Pond hip V strap R",
+  "Pond shoulder strap L",
+  "Pond shoulder strap R",
+  "Pond thong back strip (shell fit)",
+  "Pond thong under strip",
+  "Pond underband strap",
+  "tsuyu",
+  "tsuyu rig"
+ ],
+ "out": "work/pond-bikini-fitfix.glb",
+ "glb_census": {
+  "file": "work/pond-bikini-fitfix.glb",
+  "bytes": 17678428,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "extensions_used": [
+   "KHR_materials_specular"
+  ],
+  "meshes": [
+   "Cube",
+   "Tsuyu_Asui\\MHA\\rstar\\Tsuyu_Asui\\Tsuyu_Asui_SFM.mdl_hair_BodyHair.dmx_MESH",
+   "Pond bikini cup L (shell fit)",
+   "Pond bikini cup R (shell fit)",
+   "Pond bikini front panel (shell fit)",
+   "Pond body-hide cup L",
+   "Pond body-hide cup R",
+   "Pond body-hide panel",
+   "Pond hip V strap L",
+   "Pond hip V strap R",
+   "Pond shoulder strap L",
+   "Pond shoulder strap R",
+   "Pond thong back strip (shell fit)",
+   "Pond thong under strip",
+   "Pond underband strap",
+   "Tsuyu"
+  ],
+  "mesh_count": 16,
+  "morph_names": [
+   "AnusSpread",
+   "BellyInflate",
+   "Blink",
+   "BreastFlat",
+   "NipplePenetration.L",
+   "NipplePenetration.R",
+   "NipplesErect",
+   "NipplesFlat",
+   "PenisShapeBelly",
+   "PussySpread",
+   "brows-angry",
+   "brows-angry.L",
+   "brows-angry.R",
+   "brows-cheerful",
+   "brows-cheerful.L",
+   "brows-cheerful.R",
+   "brows-doubt-left",
+   "brows-doubt-right",
+   "brows-lower",
+   "brows-lower.L",
+   "brows-lower.R",
+   "brows-sad",
+   "brows-sad.L",
+   "brows-sad.R",
+   "brows-serious",
+   "brows-serious.L",
+   "brows-serious.R",
+   "brows-upper",
+   "brows-upper.L",
+   "brows-upper.R",
+   "eye-blink-happy-left",
+   "eye-blink-happy-right",
+   "eye-blink-left",
+   "eye-blink-right",
+   "eyes-blink-happy",
+   "eyes-look-down",
+   "eyes-look-left",
+   "eyes-look-right",
+   "eyes-look-up",
+   "eyes-shocked",
+   "eyes-slant",
+   "eyes-stare",
+   "eyes-surprised",
+   "eyes-vanish",
+   "mouth-a",
+   "mouth-ch",
+   "mouth-e",
+   "mouth-frown",
+   "mouth-frown.L",
+   "mouth-frown.R",
+   "mouth-grin",
+   "mouth-grin.L",
+   "mouth-grin.R",
+   "mouth-grin2",
+   "mouth-o",
+   "mouth-smile",
+   "mouth-smile.L",
+   "mouth-smile.R",
+   "mouth-u",
+   "mouth-widen",
+   "mouth-widen.L",
+   "mouth-widen.R",
+   "teeth-lower",
+   "teeth-upper",
+   "tongue-out",
+   "tongue-out2"
+  ],
+  "morph_unique": 66,
+  "morph_per_mesh": {
+   "Cube": 0,
+   "Tsuyu_Asui\\MHA\\rstar\\Tsuyu_Asui\\Tsuyu_Asui_SFM.mdl_hair_BodyHair.dmx_MESH": 0,
+   "Pond bikini cup L (shell fit)": 66,
+   "Pond bikini cup R (shell fit)": 66,
+   "Pond bikini front panel (shell fit)": 66,
+   "Pond body-hide cup L": 66,
+   "Pond body-hide cup R": 66,
+   "Pond body-hide panel": 66,
+   "Pond hip V strap L": 0,
+   "Pond hip V strap R": 0,
+   "Pond shoulder strap L": 0,
+   "Pond shoulder strap R": 0,
+   "Pond thong back strip (shell fit)": 66,
+   "Pond thong under strip": 0,
+   "Pond underband strap": 0,
+   "Tsuyu": 66
+  },
+  "morph_prim_targets": 660,
+  "images": [
+   "boots_Base_color",
+   "boots_Roughness",
+   "hair",
+   "skin_face",
+   "eyes",
+   "Tsuyu_skin"
+  ],
+  "image_count": 6,
+  "materials": [
+   "tsuyu-boots",
+   "hair",
+   "pond-bikini-green",
+   "body-hide",
+   "skin_face",
+   "eyes",
+   "Material"
+  ],
+  "materials_no_basecolor": [
+   "pond-bikini-green",
+   "body-hide"
+  ],
+  "materials_detail": [
+   {
+    "name": "tsuyu-boots",
+    "has_basecolor_texture": true,
+    "basecolor_factor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "white_untextured": false
+   },
+   {
+    "name": "hair",
+    "has_basecolor_texture": true,
+    "basecolor_factor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "white_untextured": false
+   },
+   {
+    "name": "pond-bikini-green",
+    "has_basecolor_texture": false,
+    "basecolor_factor": [
+     0.019999999552965164,
+     0.41999998688697815,
+     0.07000000029802322,
+     1
+    ],
+    "white_untextured": false
+   },
+   {
+    "name": "body-hide",
+    "has_basecolor_texture": false,
+    "basecolor_factor": [
+     0.44999998807907104,
+     0.2800000011920929,
+     0.2199999988079071,
+     1
+    ],
+    "white_untextured": false
+   },
+   {
+    "name": "skin_face",
+    "has_basecolor_texture": true,
+    "basecolor_factor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "white_untextured": false
+   },
+   {
+    "name": "eyes",
+    "has_basecolor_texture": true,
+    "basecolor_factor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "white_untextured": false
+   },
+   {
+    "name": "Material",
+    "has_basecolor_texture": true,
+    "basecolor_factor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "white_untextured": false
+   }
+  ],
+  "white_untextured_materials": [],
+  "external_images": [],
+  "textures": 6,
+  "node_bboxes": {
+   "boots": {
+    "min": [
+     -0.5456639528274536,
+     -0.18688958883285522,
+     -0.27716928720474243
+    ],
+    "max": [
+     0.5456639528274536,
+     1.4397876262664795,
+     0.661324143409729
+    ],
+    "size": [
+     1.0913279056549072,
+     1.6266772150993347,
+     0.9384934306144714
+    ],
+    "mesh": "Cube"
+   },
+   "Hair": {
+    "min": [
+     -0.6159736514091492,
+     1.8990063667297363,
+     -0.8475676774978638
+    ],
+    "max": [
+     0.6159735918045044,
+     4.124852657318115,
+     0.36220642924308777
+    ],
+    "size": [
+     1.2319472432136536,
+     2.225846290588379,
+     1.2097741067409515
+    ],
+    "mesh": "Tsuyu_Asui\\MHA\\rstar\\Tsuyu_Asui\\Tsuyu_Asui_SFM.mdl_hair_BodyHair.dmx_MESH"
+   },
+   "Pond bikini cup L (shell fit)": {
+    "min": [
+     -0.3985912501811981,
+     2.7184696197509766,
+     0.2846689224243164
+    ],
+    "max": [
+     -0.1155221089720726,
+     3.0743792057037354,
+     0.6644494533538818
+    ],
+    "size": [
+     0.2830691412091255,
+     0.3559095859527588,
+     0.37978053092956543
+    ],
+    "mesh": "Pond bikini cup L (shell fit)"
+   },
+   "Pond bikini cup R (shell fit)": {
+    "min": [
+     0.1155272051692009,
+     2.7184665203094482,
+     0.2846676707267761
+    ],
+    "max": [
+     0.398595929145813,
+     3.0743768215179443,
+     0.6644485592842102
+    ],
+    "size": [
+     0.2830687239766121,
+     0.3559103012084961,
+     0.3797808885574341
+    ],
+    "mesh": "Pond bikini cup R (shell fit)"
+   },
+   "Pond bikini front panel (shell fit)": {
+    "min": [
+     -0.14473073184490204,
+     1.9070453643798828,
+     0.07831073552370071
+    ],
+    "max": [
+     0.14471867680549622,
+     2.3421473503112793,
+     0.35310232639312744
+    ],
+    "size": [
+     0.28944940865039825,
+     0.4351019859313965,
+     0.2747915908694267
+    ],
+    "mesh": "Pond bikini front panel (shell fit)"
+   },
+   "Pond body-hide cup L": {
+    "min": [
+     -0.3846253454685211,
+     2.7282702922821045,
+     0.27792617678642273
+    ],
+    "max": [
+     -0.11872303485870361,
+     3.0614960193634033,
+     0.6353673338890076
+    ],
+    "size": [
+     0.2659023106098175,
+     0.33322572708129883,
+     0.35744115710258484
+    ],
+    "mesh": "Pond body-hide cup L"
+   },
+   "Pond body-hide cup R": {
+    "min": [
+     0.11872819066047668,
+     2.728267192840576,
+     0.2779248058795929
+    ],
+    "max": [
+     0.384630024433136,
+     3.0614936351776123,
+     0.6353653073310852
+    ],
+    "size": [
+     0.2659018337726593,
+     0.33322644233703613,
+     0.3574405014514923
+    ],
+    "mesh": "Pond body-hide cup R"
+   },
+   "Pond body-hide panel": {
+    "min": [
+     -0.13585418462753296,
+     1.9250327348709106,
+     0.07788415998220444
+    ],
+    "max": [
+     0.135836660861969,
+     2.3451924324035645,
+     0.33946987986564636
+    ],
+    "size": [
+     0.27169084548950195,
+     0.4201596975326538,
+     0.2615857198834419
+    ],
+    "mesh": "Pond body-hide panel"
+   },
+   "Pond hip V strap L": {
+    "min": [
+     -0.368497371673584,
+     2.303400993347168,
+     -0.18419258296489716
+    ],
+    "max": [
+     -0.04078648239374161,
+     2.442312479019165,
+     0.32286983728408813
+    ],
+    "size": [
+     0.3277108892798424,
+     0.13891148567199707,
+     0.5070624202489853
+    ],
+    "mesh": "Pond hip V strap L"
+   },
+   "Pond hip V strap R": {
+    "min": [
+     -0.056085504591464996,
+     2.3033246994018555,
+     -0.18262137472629547
+    ],
+    "max": [
+     0.3684973120689392,
+     2.4421932697296143,
+     0.32282939553260803
+    ],
+    "size": [
+     0.4245828166604042,
+     0.1388685703277588,
+     0.5054507702589035
+    ],
+    "mesh": "Pond hip V strap R"
+   },
+   "Pond shoulder strap L": {
+    "min": [
+     -0.25858885049819946,
+     2.838461399078369,
+     -0.17135779559612274
+    ],
+    "max": [
+     -0.1834707409143448,
+     3.298515796661377,
+     0.5078597068786621
+    ],
+    "size": [
+     0.07511810958385468,
+     0.4600543975830078,
+     0.6792175024747849
+    ],
+    "mesh": "Pond shoulder strap L"
+   },
+   "Pond shoulder strap R": {
+    "min": [
+     0.18346525728702545,
+     2.838472604751587,
+     -0.17161230742931366
+    ],
+    "max": [
+     0.2596836984157562,
+     3.298396110534668,
+     0.5079551339149475
+    ],
+    "size": [
+     0.07621844112873077,
+     0.45992350578308105,
+     0.6795674413442612
+    ],
+    "mesh": "Pond shoulder strap R"
+   },
+   "Pond thong back strip (shell fit)": {
+    "min": [
+     -0.05088118836283684,
+     2.014390707015991,
+     -0.25156623125076294
+    ],
+    "max": [
+     0.050881173461675644,
+     2.42507004737854,
+     -0.06888840347528458
+    ],
+    "size": [
+     0.10176236182451248,
+     0.41067934036254883,
+     0.18267782777547836
+    ],
+    "mesh": "Pond thong back strip (shell fit)"
+   },
+   "Pond thong under strip": {
+    "min": [
+     -0.04253051057457924,
+     1.8341681957244873,
+     -0.24100981652736664
+    ],
+    "max": [
+     0.04787219688296318,
+     2.0866026878356934,
+     0.2791011333465576
+    ],
+    "size": [
+     0.09040270745754242,
+     0.25243449211120605,
+     0.5201109498739243
+    ],
+    "mesh": "Pond thong under strip"
+   },
+   "Pond underband strap": {
+    "min": [
+     -0.27896848320961,
+     2.6721882820129395,
+     -0.1324385702610016
+    ],
+    "max": [
+     0.2801211178302765,
+     2.8820202350616455,
+     0.39205971360206604
+    ],
+    "size": [
+     0.5590896010398865,
+     0.20983195304870605,
+     0.5244982838630676
+    ],
+    "mesh": "Pond underband strap"
+   },
+   "tsuyu": {
+    "min": [
+     -1.9034395217895508,
+     0.43220627307891846,
+     -0.28142622113227844
+    ],
+    "max": [
+     1.9034395217895508,
+     4.051668643951416,
+     0.6393280029296875
+    ],
+    "size": [
+     3.8068790435791016,
+     3.6194623708724976,
+     0.9207542240619659
+    ],
+    "mesh": "Tsuyu"
+   }
+  },
+  "quantized_skinned_nodes": [],
+  "skeleton_bbox": {
+   "min": [
+    -2.1335609069300743,
+    -0.11322252076947184,
+    -0.902413919094431
+   ],
+   "max": [
+    2.1335609069300743,
+    3.9184995907774893,
+    1.099893855893765
+   ],
+   "size": [
+    4.2671218138601485,
+    4.031722111546961,
+    2.002307774988196
+   ]
+  },
+  "proportions": {
+   "height_m": 4.3117422461509705,
+   "width_height": 0.8829096978089187,
+   "depth_height": 0.350674285366084
+  },
+  "skins_joints": [
+   224
+  ],
+  "max_joints": 224,
+  "animations": [],
+  "nodes": 241,
+  "bbox": {
+   "min": [
+    -1.9034395217895508,
+    -0.18688958883285522,
+    -0.8475676774978638
+   ],
+   "max": [
+    1.9034395217895508,
+    4.124852657318115,
+    0.6644494533538818
+   ],
+   "size": [
+    3.8068790435791016,
+    4.3117422461509705,
+    1.5120171308517456
+   ]
+  },
+  "nonuniform_scale_nodes": []
+ },
+ "fails": [],
+ "warns": [],
+ "verdict": "PASS"
+}
