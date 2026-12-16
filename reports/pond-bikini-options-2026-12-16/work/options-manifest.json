@@ -1,0 +1,455 @@
+[
+ {
+  "set": "1-micro-triangle-perfectV",
+  "color": [
+   0.02,
+   0.42,
+   0.07
+  ],
+  "top": "('cup', 0.105, 0.135, 0.75)",
+  "panel": [
+   0.075,
+   0.16,
+   2.24,
+   0.85
+  ],
+  "back": [
+   0.045,
+   2.02,
+   2.42
+  ],
+  "strap": "v",
+  "clearance": {
+   "1-micro-triangle-perfectV cup L": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 556
+   },
+   "1-micro-triangle-perfectV shoulder L": {
+    "med_mm": 6.1,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "1-micro-triangle-perfectV cup R": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 556
+   },
+   "1-micro-triangle-perfectV shoulder R": {
+    "med_mm": 6.3,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "1-micro-triangle-perfectV centre strap": {
+    "med_mm": 6.8,
+    "p90_mm": 7.3,
+    "verts": 272
+   },
+   "1-micro-triangle-perfectV underband": {
+    "med_mm": 5.3,
+    "p90_mm": 7.3,
+    "verts": 1784
+   },
+   "1-micro-triangle-perfectV front panel": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 1227
+   },
+   "1-micro-triangle-perfectV back strip": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 245
+   },
+   "1-micro-triangle-perfectV hip strap L": {
+    "med_mm": 5.4,
+    "p90_mm": 7.1,
+    "verts": 596
+   },
+   "1-micro-triangle-perfectV hip strap R": {
+    "med_mm": 5.4,
+    "p90_mm": 7.2,
+    "verts": 596
+   },
+   "1-micro-triangle-perfectV under strip": {
+    "med_mm": 6.8,
+    "p90_mm": 11.1,
+    "verts": 596
+   }
+  }
+ },
+ {
+  "set": "2-teardrop-brazilian",
+  "color": [
+   0.55,
+   0.03,
+   0.1
+  ],
+  "top": "('cup', 0.125, 0.2, 0.85)",
+  "panel": [
+   0.09,
+   0.19,
+   2.28,
+   1.0
+  ],
+  "back": [
+   0.085,
+   2.05,
+   2.44
+  ],
+  "strap": "vhigh",
+  "clearance": {
+   "2-teardrop-brazilian cup L": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 634
+   },
+   "2-teardrop-brazilian shoulder L": {
+    "med_mm": 6.1,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "2-teardrop-brazilian cup R": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 634
+   },
+   "2-teardrop-brazilian shoulder R": {
+    "med_mm": 6.3,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "2-teardrop-brazilian centre strap": {
+    "med_mm": 6.8,
+    "p90_mm": 7.3,
+    "verts": 272
+   },
+   "2-teardrop-brazilian underband": {
+    "med_mm": 5.3,
+    "p90_mm": 7.3,
+    "verts": 1784
+   },
+   "2-teardrop-brazilian front panel": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 1360
+   },
+   "2-teardrop-brazilian back strip": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 226
+   },
+   "2-teardrop-brazilian hip strap L": {
+    "med_mm": 5.8,
+    "p90_mm": 7.2,
+    "verts": 596
+   },
+   "2-teardrop-brazilian hip strap R": {
+    "med_mm": 5.8,
+    "p90_mm": 7.2,
+    "verts": 596
+   },
+   "2-teardrop-brazilian under strip": {
+    "med_mm": 6.8,
+    "p90_mm": 11.1,
+    "verts": 596
+   }
+  }
+ },
+ {
+  "set": "3-bandeau-tanga",
+  "color": [
+   0.75,
+   0.35,
+   0.02
+  ],
+  "top": "('bandeau',)",
+  "panel": [
+   0.1,
+   0.2,
+   2.3,
+   0.45
+  ],
+  "back": [
+   0.065,
+   2.02,
+   2.4
+  ],
+  "strap": "side",
+  "clearance": {
+   "3-bandeau-tanga bandeau": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 1934
+   },
+   "3-bandeau-tanga front panel": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 1380
+   },
+   "3-bandeau-tanga back strip": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 264
+   },
+   "3-bandeau-tanga hip strap L": {
+    "med_mm": 6.2,
+    "p90_mm": 7.3,
+    "verts": 596
+   },
+   "3-bandeau-tanga hip strap R": {
+    "med_mm": 6.3,
+    "p90_mm": 7.3,
+    "verts": 596
+   },
+   "3-bandeau-tanga under strip": {
+    "med_mm": 6.8,
+    "p90_mm": 11.1,
+    "verts": 596
+   }
+  }
+ },
+ {
+  "set": "4-halter-deepV-gstring",
+  "color": [
+   0.05,
+   0.05,
+   0.55
+  ],
+  "top": "('cup', 0.09, 0.23, 0.55)",
+  "panel": [
+   0.055,
+   0.115,
+   2.2,
+   1.1
+  ],
+  "back": [
+   0.02,
+   2.02,
+   2.42
+  ],
+  "strap": "string",
+  "clearance": {
+   "4-halter-deepV-gstring cup L": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 634
+   },
+   "4-halter-deepV-gstring halter L": {
+    "med_mm": 5.2,
+    "p90_mm": 7.1,
+    "verts": 380
+   },
+   "4-halter-deepV-gstring cup R": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 634
+   },
+   "4-halter-deepV-gstring halter R": {
+    "med_mm": 5.1,
+    "p90_mm": 7.1,
+    "verts": 380
+   },
+   "4-halter-deepV-gstring centre strap": {
+    "med_mm": 6.8,
+    "p90_mm": 7.3,
+    "verts": 272
+   },
+   "4-halter-deepV-gstring underband": {
+    "med_mm": 5.3,
+    "p90_mm": 7.3,
+    "verts": 1784
+   },
+   "4-halter-deepV-gstring front panel": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 1008
+   },
+   "4-halter-deepV-gstring back strip": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 145
+   },
+   "4-halter-deepV-gstring hip strap L": {
+    "med_mm": 6.8,
+    "p90_mm": 7.1,
+    "verts": 596
+   },
+   "4-halter-deepV-gstring hip strap R": {
+    "med_mm": 6.8,
+    "p90_mm": 7.1,
+    "verts": 596
+   },
+   "4-halter-deepV-gstring under strip": {
+    "med_mm": 6.2,
+    "p90_mm": 8.8,
+    "verts": 596
+   }
+  }
+ },
+ {
+  "set": "5-scoop-tieside-cheeky",
+  "color": [
+   0.65,
+   0.1,
+   0.45
+  ],
+  "top": "('cup', 0.15, 0.11, 0.25, 2.86)",
+  "panel": [
+   0.105,
+   0.21,
+   2.32,
+   0.35
+  ],
+  "back": [
+   0.12,
+   2.08,
+   2.42
+  ],
+  "strap": "tieside",
+  "clearance": {
+   "5-scoop-tieside-cheeky cup L": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 593
+   },
+   "5-scoop-tieside-cheeky shoulder L": {
+    "med_mm": 6.1,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "5-scoop-tieside-cheeky cup R": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 593
+   },
+   "5-scoop-tieside-cheeky shoulder R": {
+    "med_mm": 6.3,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "5-scoop-tieside-cheeky centre strap": {
+    "med_mm": 6.8,
+    "p90_mm": 7.3,
+    "verts": 272
+   },
+   "5-scoop-tieside-cheeky underband": {
+    "med_mm": 5.3,
+    "p90_mm": 7.3,
+    "verts": 1784
+   },
+   "5-scoop-tieside-cheeky front panel": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 1405
+   },
+   "5-scoop-tieside-cheeky back strip": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 195
+   },
+   "5-scoop-tieside-cheeky hip strap L": {
+    "med_mm": 6.5,
+    "p90_mm": 7.1,
+    "verts": 596
+   },
+   "5-scoop-tieside-cheeky tie bow L": {
+    "med_mm": 6.2,
+    "p90_mm": 7.2,
+    "verts": 272
+   },
+   "5-scoop-tieside-cheeky hip strap R": {
+    "med_mm": 6.4,
+    "p90_mm": 7.1,
+    "verts": 596
+   },
+   "5-scoop-tieside-cheeky tie bow R": {
+    "med_mm": 6.6,
+    "p90_mm": 7.1,
+    "verts": 272
+   },
+   "5-scoop-tieside-cheeky under strip": {
+    "med_mm": 6.8,
+    "p90_mm": 11.1,
+    "verts": 596
+   }
+  }
+ },
+ {
+  "set": "6-micro-string-microfront",
+  "color": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "top": "('cup', 0.085, 0.11, 0.8)",
+  "panel": [
+   0.05,
+   0.1,
+   2.16,
+   1.2
+  ],
+  "back": [
+   0.018,
+   2.02,
+   2.42
+  ],
+  "strap": "string",
+  "clearance": {
+   "6-micro-string-microfront cup L": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 511
+   },
+   "6-micro-string-microfront shoulder L": {
+    "med_mm": 6.1,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "6-micro-string-microfront cup R": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 511
+   },
+   "6-micro-string-microfront shoulder R": {
+    "med_mm": 6.3,
+    "p90_mm": 7.3,
+    "verts": 488
+   },
+   "6-micro-string-microfront centre strap": {
+    "med_mm": 6.8,
+    "p90_mm": 7.3,
+    "verts": 272
+   },
+   "6-micro-string-microfront underband": {
+    "med_mm": 5.3,
+    "p90_mm": 7.3,
+    "verts": 1784
+   },
+   "6-micro-string-microfront front panel": {
+    "med_mm": 3.8,
+    "p90_mm": 3.9,
+    "verts": 954
+   },
+   "6-micro-string-microfront back strip": {
+    "med_mm": 3.9,
+    "p90_mm": 3.9,
+    "verts": 141
+   },
+   "6-micro-string-microfront hip strap L": {
+    "med_mm": 6.8,
+    "p90_mm": 7.1,
+    "verts": 596
+   },
+   "6-micro-string-microfront hip strap R": {
+    "med_mm": 6.8,
+    "p90_mm": 7.1,
+    "verts": 596
+   },
+   "6-micro-string-microfront under strip": {
+    "med_mm": 6.2,
+    "p90_mm": 8.8,
+    "verts": 596
+   }
+  }
+ }
+]
