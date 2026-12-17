@@ -1,0 +1,40 @@
+{
+  "report": "pond-cloth-physics-v5-2026-12-17",
+  "files": {
+    "pond-cloth-physics-v5.mp4": {
+      "sha256": "98cf715450dcebeed09aa2a61b39334afc1ffdba2095670e8fb2ffe30e297b91",
+      "bytes": 1169857,
+      "b64": "pond-cloth-physics-v5.mp4.b64"
+    },
+    "pond-materials-presets.mp4": {
+      "sha256": "129697af2b14dd3c134bf257231fa1d799631a74833e36dc020deedd08658828",
+      "bytes": 139274,
+      "b64": "pond-materials-presets.mp4.b64"
+    },
+    "contact-sheet.jpg": {
+      "sha256": "54ecab1c71b575b93cfa0d1bb7d06bf5bce1f0f7354f6d5f5a6ac29bb97b530a",
+      "bytes": 141265,
+      "b64": "contact-sheet.jpg.b64"
+    },
+    "REPORT.md": {
+      "sha256": "88148caf11798dde0d77ad51989e6aaad3befdc6f6b89a5d8dc3910aed501491",
+      "bytes": 3685
+    },
+    "MATERIALS_LIBRARY.md": {
+      "sha256": "897fd81f5d88c795c3600438f5351086478ae4a95644bf8354b8a61f1c586105",
+      "bytes": 1461
+    },
+    "cloth_v5.py": {
+      "sha256": "f66ffd6a00d48b24a5b1c30834b7a6b647ff972867811e07875ec3a97718f39a",
+      "bytes": 39604
+    },
+    "cloth_solver.c": {
+      "sha256": "80865536b83b8602d94fffa2528df3e3ab57e27755dc2c0df9cf62bca3129ca7",
+      "bytes": 11751
+    },
+    "encode.sh": {
+      "sha256": "789dfeb40061cc61399dbbab143e2a0136d354662950b0ff906ca87e11e07cf0",
+      "bytes": 2469
+    }
+  }
+}
