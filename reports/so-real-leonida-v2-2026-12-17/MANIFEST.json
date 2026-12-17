@@ -1,0 +1,12 @@
+{
+ "so-real-leonida-v2.mp4": {
+  "sha256": "dc37b4dd173171caf5edd6e0664a2e2afd8f9c9792a4aaf03f50c12c4f12721b",
+  "bytes": 2677076,
+  "chunks": 6
+ },
+ "contact-sheet.jpg": {
+  "sha256": "58d6811087cd13123d43bd5c45c0370f31f1bd4b7c7aebd119c904127ccdc00e",
+  "bytes": 233924,
+  "chunks": 1
+ }
+}
