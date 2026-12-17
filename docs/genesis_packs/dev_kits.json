@@ -1,0 +1,567 @@
+{
+ "generated": "2026-12-17",
+ "note": "G9 kit: only the 1 UV dsf was extracted to big/; duf inventory is from big/inventory.json zip listing (220 duf, 45 dse scripts, 2 dsa) — duf contents not extracted, so no per-duf channel data for G9. G8F kit fully extracted in small/.",
+ "itf_dev_kit_g8f": {
+  "pack": "renderhub-itf-dev-kit-g8f",
+  "generation": "Genesis 8 Female",
+  "base_vertex_count": 16556,
+  "uv_sets": [
+   {
+    "name": "ITF G8F Single UV Tile Even Density ",
+    "id": "ITF G8F Single UV Tile Even Density ",
+    "vertex_count": 16556,
+    "uv_count": 18332,
+    "polygon_vertex_indices_entries": 3373,
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/data/DAZ 3D/Genesis 8/Female/UV Sets/InTheFlesh/ITF Dev Kit/ITF G8F Single UV Tile Even Density .dsf"
+   },
+   {
+    "name": "ITF G8F Single UV Tile",
+    "id": "ITF G8F Single UV Tile",
+    "vertex_count": 16556,
+    "uv_count": 18332,
+    "polygon_vertex_indices_entries": 3373,
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/data/DAZ 3D/Genesis 8/Female/UV Sets/InTheFlesh/ITF Dev Kit/ITF G8F Single UV Tile.dsf"
+   },
+   {
+    "name": "ITF G8F Skin UDIM UV",
+    "id": "ITF G8F Skin UDIM UV",
+    "vertex_count": 16556,
+    "uv_count": 18332,
+    "polygon_vertex_indices_entries": 3373,
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/data/DAZ 3D/Genesis 8/Female/UV Sets/InTheFlesh/ITF Dev Kit/ITF G8F Skin UDIM UV.dsf"
+   }
+  ],
+  "dformers": [
+   {
+    "name": "14 - G8F Head DFormer",
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/People/Genesis 8 Female/ITF Dev Kit/14 - G8F Head DFormer.duf",
+    "node_library": [
+     "G8F Head DFormer_Base",
+     "G8F Head DFormer",
+     "G8F Head DFormer_Field"
+    ],
+    "modifier_id": "G8F Head DFormer-1",
+    "influenced_vertex_count": 5832,
+    "weight_max": 1,
+    "channel": {
+     "min": -1,
+     "max": 1,
+     "value": 1
+    }
+   },
+   {
+    "name": "15 - G8F Eyes DFormer",
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/People/Genesis 8 Female/ITF Dev Kit/15 - G8F Eyes DFormer.duf",
+    "node_library": [
+     "G8F Eyes DFormer_Base",
+     "G8F Eyes DFormer",
+     "G8F Eyes DFormer_Field"
+    ],
+    "modifier_id": "G8F Eyes DFormer-1",
+    "influenced_vertex_count": 696,
+    "weight_max": 1,
+    "channel": {
+     "min": -1,
+     "max": 1,
+     "value": 1
+    }
+   },
+   {
+    "name": "16 - G8F Ears DFormer",
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/People/Genesis 8 Female/ITF Dev Kit/16 - G8F Ears DFormer.duf",
+    "node_library": [
+     "G8F Ears DFormer_Base",
+     "G8F Ears DFormer",
+     "G8F Ears DFormer_Field"
+    ],
+    "modifier_id": "G8F Ears DFormer-1",
+    "influenced_vertex_count": 586,
+    "weight_max": 1,
+    "channel": {
+     "min": -1,
+     "max": 1,
+     "value": 1
+    }
+   },
+   {
+    "name": "17 - G8F Mouth and Teeth DFormer",
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/People/Genesis 8 Female/ITF Dev Kit/17 - G8F Mouth and Teeth DFormer.duf",
+    "node_library": [
+     "G8F Mouth and Teeth_Base",
+     "G8F Mouth and Teeth",
+     "G8F Mouth and Teeth_Field"
+    ],
+    "modifier_id": "G8F Mouth and Teeth-1",
+    "influenced_vertex_count": 2288,
+    "weight_max": 1,
+    "channel": {
+     "min": -1,
+     "max": 1,
+     "value": 1
+    }
+   }
+  ],
+  "morphs": [
+   {
+    "name": "Explode Eyes and Teeth",
+    "id": "Explode Eyes and Teeth",
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "step_size": 0.01,
+    "pack": "renderhub-itf-dev-kit-g8f",
+    "generation": "Genesis 8 Female",
+    "parent": "/data/DAZ%203D/Genesis%208/Female/Genesis8Female.dsf#geometry",
+    "group": "/InTheFlesh/ITF Dev Kit",
+    "delta_count": 1954,
+    "vertex_count": 16556,
+    "source_file": "small/renderhub-itf-dev-kit-g8f/Content/data/DAZ 3D/Genesis 8/Female/Morphs/InTheFlesh/ITF Dev Kit/Explode Eyes and Teeth.dsf"
+   }
+  ],
+  "duf_inventory": [
+   "!1 - Load G8F Basic.duf",
+   "!2 - Apply G8F Texturing Pose.duf",
+   "!3 - Explode Eyes and Teeth.duf",
+   "!4 - Zero Pose and Morph.duf",
+   "!8 - G8F UV - Single UV Tile.duf",
+   "!9 - G8F UV - Skin UDIM UV.duf",
+   "10 - G8F UV - Single UV Tile Even Density.duf",
+   "11 - G8F UV - Base Female.duf",
+   "14 - G8F Head DFormer.duf",
+   "15 - G8F Eyes DFormer.duf",
+   "16 - G8F Ears DFormer.duf",
+   "17 - G8F Mouth and Teeth DFormer.duf"
+  ],
+  "dsa_scripts": [
+   "!5 - Set SubD 0 - Base Resolution.dsa",
+   "!6 - Set SubD 1 - High Resolution.dsa",
+   "!7 - Set SubD 4 - High Resolution.dsa",
+   "12 - Export OBJ - Base Resolution Level.dsa",
+   "13 - Export OBJ - Current SubD Level.dsa"
+  ],
+  "pipeline_use": {
+   "Load G8F Basic": "clean dev figure (SubD1, grey test shader, lashes removed, max SubD 4) — morph/texture authoring start point",
+   "Texturing Pose / Zero Pose": "spread fingers/toes for painting; zero returns to bind/A-pose for export",
+   "Explode Eyes and Teeth morph": "separates eyes/teeth geometry so head morphs/textures can be authored without overlap",
+   "UV sets": "Single Tile (one 0-1 tile, game-engine friendly), Skin UDIM (multi-tile skin), Single Tile Even Density (uniform texel density), Base Female restore",
+   "SubD scripts": "one-click SubD 0/1/4 for authoring vs export resolution",
+   "OBJ export scripts": "silent OBJ export at base or current SubD — morph sculpting round-trip (ZBrush/Blender)",
+   "DFormers": "weight-mapped region masks (head/eyes/ears/mouth+teeth) to split/filter imported morphs by region"
+  }
+ },
+ "itf_dev_kit_g9": {
+  "pack": "renderhub-itf-dev-kit-g9",
+  "generation": "Genesis 9",
+  "base_vertex_count": 25182,
+  "uv_sets": [
+   {
+    "name": "ITF Even Density Single UDIM",
+    "id": "ITF Even Density Single UDIM-0xa228f2b",
+    "vertex_count": 25182,
+    "uv_count": 27087,
+    "polygon_vertex_indices_entries": 3744,
+    "source_file": "big/renderhub-itf-dev-kit-g9/Content/data/DAZ 3D/Genesis 9/Base/UV Sets/InTheFlesh/ITF Dev Kit for G9/ITF Even Density Single UDIM.dsf"
+   }
+  ],
+  "dformers": {
+   "names_from_duf_listing": [
+    "ITF Ears D-Former.duf",
+    "ITF Eyesocket D-Former.duf",
+    "ITF Head D-Former.duf",
+    "ITF Mouth Cavity D-Former.duf"
+   ],
+   "influenced_vertex_count": null,
+   "note": "duf contents not extracted; counts unknown until pack is unpacked"
+  },
+  "morphs": [],
+  "duf_count": 220,
+  "duf_grouped_by_category": {
+   "(root)": {
+    "count": 5,
+    "names": [
+     "G9 Default with Anatomy.duf",
+     "G9 Default.duf",
+     "G9 Dev Base.duf",
+     "G9 Feminine.duf",
+     "G9 Masculine.duf"
+    ]
+   },
+   "Anatomy": {
+    "count": 6,
+    "names": [
+     "G9 Eyelashes.duf",
+     "G9 Eyes.duf",
+     "G9 Gens Female.duf",
+     "G9 Gens Male.duf",
+     "G9 Mouth.duf",
+     "G9 Tear.duf"
+    ]
+   },
+   "Cameras": {
+    "count": 6,
+    "names": [
+     "ITF Body Part CAMS.duf",
+     "ITF Full Body CAMS.duf",
+     "ITF Head CAMS.duf",
+     "ITF Head Part CAMS.duf",
+     "ITF Lower Body Region CAMS.duf",
+     "ITF Upper Body Region CAMS.duf"
+    ]
+   },
+   "Cameras/Single Cameras/Body Part": {
+    "count": 12,
+    "names": [
+     "Arm Left Back.duf",
+     "Arm Left Front.duf",
+     "Arm Right Back.duf",
+     "Arm Right Front.duf",
+     "Foot Left Bottom.duf",
+     "Foot Left Top.duf",
+     "Foot Right Bottom.duf",
+     "Foot Right Top.duf",
+     "Hand Left Bottom.duf",
+     "Hand Left Top.duf",
+     "Hand Right Bottom.duf",
+     "Hand Right Top.duf"
+    ]
+   },
+   "Cameras/Single Cameras/Full Body": {
+    "count": 8,
+    "names": [
+     "Full Body Back.duf",
+     "Full Body Bottom.duf",
+     "Full Body Front.duf",
+     "Full Body Left Quarter.duf",
+     "Full Body Left.duf",
+     "Full Body Right Quarter.duf",
+     "Full Body Right.duf",
+     "Full Body Top.duf"
+    ]
+   },
+   "Cameras/Single Cameras/Head": {
+    "count": 13,
+    "names": [
+     "Head Back Left Quarter.duf",
+     "Head Back Lower.duf",
+     "Head Back Right Quarter.duf",
+     "Head Back Upper.duf",
+     "Head Back.duf",
+     "Head Front Left Quarter.duf",
+     "Head Front Lower.duf",
+     "Head Front Right Quarter.duf",
+     "Head Front Upper.duf",
+     "Head Front.duf",
+     "Head Left.duf",
+     "Head Right.duf",
+     "Head Top.duf"
+    ]
+   },
+   "Cameras/Single Cameras/Head Parts": {
+    "count": 10,
+    "names": [
+     "Head Part Ear Left.duf",
+     "Head Part Ear Right.duf",
+     "Head Part Eye Left Quarter.duf",
+     "Head Part Eye Left.duf",
+     "Head Part Eye Right Quarter.duf",
+     "Head Part Eye Right.duf",
+     "Head Part Eyelashes Left.duf",
+     "Head Part Eyelashes Right.duf",
+     "Head Part Lip.duf",
+     "Head Part Nose.duf"
+    ]
+   },
+   "Cameras/Single Cameras/Lower Body Region": {
+    "count": 14,
+    "names": [
+     "Lower Legs Back Left Quarter.duf",
+     "Lower Legs Back Right Quarter.duf",
+     "Lower Legs Back.duf",
+     "Lower Legs Front Left Quarter.duf",
+     "Lower Legs Front Right Quarter.duf",
+     "Lower Legs Front.duf",
+     "Upper Legs Back Left Quarter.duf",
+     "Upper Legs Back Right Quarter.duf",
+     "Upper Legs Back.duf",
+     "Upper Legs Front Left Quarter.duf",
+     "Upper Legs Front Right Quarter.duf",
+     "Upper Legs Front.duf",
+     "Upper Legs Left.duf",
+     "Upper Legs Right.duf"
+    ]
+   },
+   "Cameras/Single Cameras/Upper Body Region": {
+    "count": 18,
+    "names": [
+     "Head Shoulders Back.duf",
+     "Head Shoulders Front Left Quarter.duf",
+     "Head Shoulders Front Right Quarter.duf",
+     "Head Shoulders Front.duf",
+     "Head Shoulders Left.duf",
+     "Head Shoulders Right.duf",
+     "Lower Body Back Left Quarter.duf",
+     "Lower Body Back Right Quarter.duf",
+     "Lower Body Back.duf",
+     "Lower Body Front Left Quarter.duf",
+     "Lower Body Front Right Quarter.duf",
+     "Lower Body Front.duf",
+     "Upper Body Back Left Quarter.duf",
+     "Upper Body Back Right Quarter.duf",
+     "Upper Body Back.duf",
+     "Upper Body Front Left Quarter.duf",
+     "Upper Body Front Right Quarter.duf",
+     "Upper Body Front.duf"
+    ]
+   },
+   "D-Formers": {
+    "count": 4,
+    "names": [
+     "ITF Ears D-Former.duf",
+     "ITF Eyesocket D-Former.duf",
+     "ITF Head D-Former.duf",
+     "ITF Mouth Cavity D-Former.duf"
+    ]
+   },
+   "Materials": {
+    "count": 2,
+    "names": [
+     "Apply Iray PBRSkin.duf",
+     "Apply Iray Uber Base.duf"
+    ]
+   },
+   "Materials/Base Shaders": {
+    "count": 5,
+    "names": [
+     "Base Grey.duf",
+     "SSS Dark Grey.duf",
+     "SSS Light Grey.duf",
+     "SSS Mid Grey.duf",
+     "SSS White.duf"
+    ]
+   },
+   "Materials/Details": {
+    "count": 7,
+    "names": [
+     "Detail Normals - Female Gens.duf",
+     "Detail Normals - Feminine.duf",
+     "Detail Normals - Male Gens 01.duf",
+     "Detail Normals - Male Gens 02.duf",
+     "Detail Normals - Masculine.duf",
+     "Detail OFF.duf",
+     "Detail ON.duf"
+    ]
+   },
+   "Materials/Map Utilities": {
+    "count": 30,
+    "names": [
+     "Bump Map Strength - 0.duf",
+     "Bump Map Strength - 1.duf",
+     "Bump OFF.duf",
+     "Bump ON.duf",
+     "Detail OFF.duf",
+     "Detail ON.duf",
+     "Diffuse OFF.duf",
+     "Diffuse ON.duf",
+     "Displacement Strength - 0.duf",
+     "Displacement Strength - 1.duf",
+     "Dual Lobe Specular OFF.duf",
+     "Dual Lobe Specular ON.duf",
+     "Makeup OFF.duf",
+     "Makeup ON.duf",
+     "Metallic Flakes OFF.duf",
+     "Metallic Flakes ON.duf",
+     "Metallicity OFF.duf",
+     "Metallicity ON.duf",
+     "Normal Map Strength - 0.duf",
+     "Normal Map Strength - 1.duf",
+     "Specular Occlusion OFF.duf",
+     "Specular Occlusion ON.duf",
+     "Sub Surface OFF.duf",
+     "Sub Surface ON.duf",
+     "Top Coat OFF.duf",
+     "Top Coat ON.duf",
+     "Translucency OFF.duf",
+     "Translucency ON.duf",
+     "Transmission OFF.duf",
+     "Transmission ON.duf"
+    ]
+   },
+   "Materials/Map Utilities/Iray Uber Shader": {
+    "count": 24,
+    "names": [
+     "Bump Map Strength - 0.duf",
+     "Bump Map Strength - 1.duf",
+     "Cutout Opacity - 0.duf",
+     "Cutout Opacity - 1.duf",
+     "Diffuse Overlay Weight - 0.duf",
+     "Diffuse Overlay Weight - 1.duf",
+     "Diffuse Weight - 0.duf",
+     "Diffuse Weight - 1.duf",
+     "Displacement Strength - 0.duf",
+     "Displacement Strength - 1.duf",
+     "Dual Lobe Specular Weight - 0.duf",
+     "Dual Lobe Specular Weight - 1.duf",
+     "Glossy Weight - 0.duf",
+     "Glossy Weight - 1.duf",
+     "Metalicity - 0.duf",
+     "Metalicity - 1.duf",
+     "Metallic Flake Weight - 0.duf",
+     "Metallic Flake Weight - 1.duf",
+     "Normal Map Strength - 0.duf",
+     "Normal Map Strength - 1.duf",
+     "Top Coat Weight - 0.duf",
+     "Top Coat Weight - 1.duf",
+     "Translucency Weight - 0.duf",
+     "Translucency Weight - 1.duf"
+    ]
+   },
+   "Materials/Utility Shaders": {
+    "count": 2,
+    "names": [
+     "Daz Landmarks - Feminine.duf",
+     "Daz Landmarks - Masculine.duf"
+    ]
+   },
+   "Materials/Utility Shaders/UV Tiles": {
+    "count": 6,
+    "names": [
+     "ITF UV Checker - 01.duf",
+     "ITF UV Checker - 02.duf",
+     "ITF UV Checker - 03.duf",
+     "ITF UV Checker - 04.duf",
+     "ITF UV Checker - 05.duf",
+     "ITF UV Checker - 06.duf"
+    ]
+   },
+   "Posing": {
+    "count": 14,
+    "names": [
+     "Base Joint Correctives OFF.duf",
+     "Base Joint Correctives ON.duf",
+     "Body Pose Detail Strength - 0.duf",
+     "Body Pose Detail Strength - 100.duf",
+     "Eye Look Automatic - 0.duf",
+     "Eye Look Automatic - 100.duf",
+     "Eye Resting Focal Point - 0.duf",
+     "Eye Resting Focal Point - 100.duf",
+     "FACS Detail Strength - 0.duf",
+     "FACS Detail Strength - 100.duf",
+     "Flexion Automatic Strength OFF.duf",
+     "Flexion Automatic Strength ON.duf",
+     "Restore Default Expression.duf",
+     "Restore Default Pose.duf"
+    ]
+   },
+   "Posing/Base Poses": {
+    "count": 6,
+    "names": [
+     "A Pose Relaxed.duf",
+     "A Pose.duf",
+     "Default Pose.duf",
+     "I Pose.duf",
+     "T Pose.duf",
+     "Texture Pose.duf"
+    ]
+   },
+   "Posing/Partial Poses": {
+    "count": 18,
+    "names": [
+     "Arms Default.duf",
+     "Arms Down.duf",
+     "Arms Relaxed.duf",
+     "Arms Straight.duf",
+     "Face Default.duf",
+     "Face Relaxed.duf",
+     "Feet Default.duf",
+     "Feet Spread.duf",
+     "Feet Straight.duf",
+     "Fingers Default.duf",
+     "Fingers Relaxed.duf",
+     "Fingers Spread.duf",
+     "Fingers Tight.duf",
+     "Legs Default.duf",
+     "Legs Spread.duf",
+     "Legs Together.duf",
+     "Toes Default.duf",
+     "Toes Spread.duf"
+    ]
+   },
+   "Shape Presets": {
+    "count": 10,
+    "names": [
+     "Base Feminine APPLY.duf",
+     "Base Feminine REMOVE.duf",
+     "Base Masculine APPLY.duf",
+     "Base Masculine REMOVE.duf",
+     "Default Navel APPLY.duf",
+     "Default Navel REMOVE.duf",
+     "Nipples Feminine APPLY.duf",
+     "Nipples Feminine REMOVE.duf",
+     "Nipples Masculine APPLY.duf",
+     "Nipples Masculine REMOVE.duf"
+    ]
+   }
+  },
+  "scripts_and_docs_in_zip": [
+   "Content/data/DAZ 3D/Genesis 9/Base/Tools/Script Loads/InTheFlesh/ITF G9 Default Anatomy.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/! HELP.dsa",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 01x01.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 02x02.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 03x03.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 04x04.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 05x05.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 06x06.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 07x07.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 08x08.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 09x09.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 10x10.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 20x20.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 30x30.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 40x40.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 50x50.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 60x60.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 70x70.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 80x80.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling 90x90.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/Map Utilities/Tiling Presets/UV Tiling _100x100.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/G9 Base Multi UDIM.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/G9 Base Single UDIM.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/G9 Genital Map Bake.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/ITF Even Density Single UDIM.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Eyelashes Default UVs.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Eyelashes UDIM 1008.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Eyes Default UVs.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Eyes UDIM 1006.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Gens Female Default UVs.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Gens Female UDIM 1012.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Gens Male Default UVs.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Gens Male UDIM 1011.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Mouth Default UVs.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Mouth UDIM 1007.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Tear Default UVs.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Materials/UV Sets/Anatomy UV Sets/G9 Tear UDIM 1009.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Export OBJ - Base Resolution Level.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Export OBJ - Current Subd Level.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Set To Base Resolution.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Set To Subd 1.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Set To Subd 2.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Set To Subd 3.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Set To Subd 4.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Smoothing Modifier - Disable.dse",
+   "Content/People/Genesis 9/ITF Dev Kit/Utilities/Smoothing Modifier - Enable.dse",
+   "Content/ReadMe's/InTheFlesh/ITF Dev Kit G9/ITF Dev Kit for Genesis 9 - Help File.pdf",
+   "Content/ReadMe's/InTheFlesh/ITF Dev Kit G9/ITF Dev Kit for Genesis 9 - Volume 1 README.txt",
+   "Content/Runtime/Support/InTheFlesh_00000017_ITF_Dev_Kit_for_Genesis_9_-_Volume_1.dsa"
+  ],
+  "pipeline_use": {
+   "(root) Default/Dev Base/Feminine/Masculine": "clean G9 dev figures incl. anatomy variant — character creation start point",
+   "Anatomy": "geograft add-ons (eyes, eyelashes, mouth, tear, gens F/M)",
+   "Cameras": "preset single/group cameras per body region — consistent closeup proof renders",
+   "D-Formers": "region masks (head/eyesocket/ears/mouth cavity) for morph splitting/filtering",
+   "Materials": "base/utility/detail shaders, map utilities, UV checker tiles — texturing QA",
+   "Posing": "A/I/T/texture/base + partial poses, joint correctives on/off — authoring and fitting poses",
+   "Shape Presets": "base feminine/masculine + navel apply/remove shape starts",
+   "UV set (extracted)": "ITF Even Density Single UDIM — uniform-density single-tile UV for game export/texturing"
+  }
+ }
+}

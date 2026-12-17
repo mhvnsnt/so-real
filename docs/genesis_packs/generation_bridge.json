@@ -1,0 +1,920 @@
+{
+ "generated": "2026-12-17",
+ "pack": "renderhub-generation-bridge-daz-tool",
+ "tool": "Generation Bridge v2.0 (BloodyBooger, free, Daz Script; needs Daz Studio 6 + base figures of generations involved)",
+ "supported": [
+  {
+   "tag": "G9",
+   "label": "Genesis 9",
+   "sex": "unisex base (Feminine/Masculine shapes)",
+   "face_family": "G9",
+   "base_file": "People/Genesis 9/Genesis 9.duf",
+   "figure_name": "Genesis9"
+  },
+  {
+   "tag": "G8F",
+   "label": "Genesis 8 Female",
+   "sex": "female",
+   "face_family": "F8",
+   "base_file": "People/Genesis 8 Female/Genesis 8 Basic Female.duf",
+   "figure_name": "Genesis8Female"
+  },
+  {
+   "tag": "G81F",
+   "label": "Genesis 8.1 Female",
+   "sex": "female",
+   "face_family": "F8",
+   "base_file": "People/Genesis 8 Female/Genesis 8.1 Basic Female.duf",
+   "figure_name": "Genesis8_1Female"
+  },
+  {
+   "tag": "G3F",
+   "label": "Genesis 3 Female",
+   "sex": "female",
+   "face_family": "F8",
+   "base_file": "People/Genesis 3 Female/Genesis 3 Female.duf",
+   "figure_name": "Genesis3Female"
+  },
+  {
+   "tag": "G8M",
+   "label": "Genesis 8 Male",
+   "sex": "male",
+   "face_family": "M8",
+   "base_file": "People/Genesis 8 Male/Genesis 8 Basic Male.duf",
+   "figure_name": "Genesis8Male"
+  },
+  {
+   "tag": "G81M",
+   "label": "Genesis 8.1 Male",
+   "sex": "male",
+   "face_family": "M8",
+   "base_file": "People/Genesis 8 Male/Genesis 8.1 Basic Male.duf",
+   "figure_name": "Genesis8_1Male"
+  },
+  {
+   "tag": "G3M",
+   "label": "Genesis 3 Male",
+   "sex": "male",
+   "face_family": "M8",
+   "base_file": "People/Genesis 3 Male/Genesis 3 Male.duf",
+   "figure_name": "Genesis3Male"
+  }
+ ],
+ "converts": "expressions, still poses, animated pose presets — every direction between the 7 figures above. NOT morphs/shapes (vertex deltas do not convert with this tool).",
+ "bone_role_table": [
+  {
+   "role": "hip",
+   "genesis3_8_81_bones": [
+    "hip"
+   ],
+   "genesis9_bone": "hip",
+   "points_at_role": null
+  },
+  {
+   "role": "pelvis",
+   "genesis3_8_81_bones": [
+    "pelvis"
+   ],
+   "genesis9_bone": "pelvis",
+   "points_at_role": null
+  },
+  {
+   "role": "sp1",
+   "genesis3_8_81_bones": [
+    "abdomenLower"
+   ],
+   "genesis9_bone": "spine1",
+   "points_at_role": "sp2"
+  },
+  {
+   "role": "sp2",
+   "genesis3_8_81_bones": [
+    "abdomenUpper"
+   ],
+   "genesis9_bone": "spine2",
+   "points_at_role": "sp3"
+  },
+  {
+   "role": "sp3",
+   "genesis3_8_81_bones": [
+    "chestLower"
+   ],
+   "genesis9_bone": "spine3",
+   "points_at_role": "sp4"
+  },
+  {
+   "role": "sp4",
+   "genesis3_8_81_bones": [
+    "chestUpper"
+   ],
+   "genesis9_bone": "spine4",
+   "points_at_role": "nk1"
+  },
+  {
+   "role": "nk1",
+   "genesis3_8_81_bones": [
+    "neckLower"
+   ],
+   "genesis9_bone": "neck1",
+   "points_at_role": "nk2"
+  },
+  {
+   "role": "nk2",
+   "genesis3_8_81_bones": [
+    "neckUpper"
+   ],
+   "genesis9_bone": "neck2",
+   "points_at_role": "head"
+  },
+  {
+   "role": "head",
+   "genesis3_8_81_bones": [
+    "head"
+   ],
+   "genesis9_bone": "head",
+   "points_at_role": null
+  },
+  {
+   "role": "leye",
+   "genesis3_8_81_bones": [
+    "lEye"
+   ],
+   "genesis9_bone": "l_eye",
+   "points_at_role": null
+  },
+  {
+   "role": "lpec",
+   "genesis3_8_81_bones": [
+    "lPectoral"
+   ],
+   "genesis9_bone": "l_pectoral",
+   "points_at_role": null
+  },
+  {
+   "role": "lcol",
+   "genesis3_8_81_bones": [
+    "lCollar"
+   ],
+   "genesis9_bone": "l_shoulder",
+   "points_at_role": "larm"
+  },
+  {
+   "role": "larm",
+   "genesis3_8_81_bones": [
+    "lShldrBend",
+    "lShldrTwist"
+   ],
+   "genesis9_bone": "l_upperarm",
+   "points_at_role": "lfore"
+  },
+  {
+   "role": "lfore",
+   "genesis3_8_81_bones": [
+    "lForearmBend",
+    "lForearmTwist"
+   ],
+   "genesis9_bone": "l_forearm",
+   "points_at_role": "lhand"
+  },
+  {
+   "role": "lhand",
+   "genesis3_8_81_bones": [
+    "lHand"
+   ],
+   "genesis9_bone": "l_hand",
+   "points_at_role": "lmid1"
+  },
+  {
+   "role": "lthumb1",
+   "genesis3_8_81_bones": [
+    "lThumb1"
+   ],
+   "genesis9_bone": "l_thumb1",
+   "points_at_role": "lthumb2"
+  },
+  {
+   "role": "lthumb2",
+   "genesis3_8_81_bones": [
+    "lThumb2"
+   ],
+   "genesis9_bone": "l_thumb2",
+   "points_at_role": "lthumb3"
+  },
+  {
+   "role": "lthumb3",
+   "genesis3_8_81_bones": [
+    "lThumb3"
+   ],
+   "genesis9_bone": "l_thumb3",
+   "points_at_role": null
+  },
+  {
+   "role": "lindex0",
+   "genesis3_8_81_bones": [
+    "lCarpal1"
+   ],
+   "genesis9_bone": "l_indexmetacarpal",
+   "points_at_role": "lindex1"
+  },
+  {
+   "role": "lindex1",
+   "genesis3_8_81_bones": [
+    "lIndex1"
+   ],
+   "genesis9_bone": "l_index1",
+   "points_at_role": "lindex2"
+  },
+  {
+   "role": "lindex2",
+   "genesis3_8_81_bones": [
+    "lIndex2"
+   ],
+   "genesis9_bone": "l_index2",
+   "points_at_role": "lindex3"
+  },
+  {
+   "role": "lindex3",
+   "genesis3_8_81_bones": [
+    "lIndex3"
+   ],
+   "genesis9_bone": "l_index3",
+   "points_at_role": null
+  },
+  {
+   "role": "lmid0",
+   "genesis3_8_81_bones": [
+    "lCarpal2"
+   ],
+   "genesis9_bone": "l_midmetacarpal",
+   "points_at_role": "lmid1"
+  },
+  {
+   "role": "lmid1",
+   "genesis3_8_81_bones": [
+    "lMid1"
+   ],
+   "genesis9_bone": "l_mid1",
+   "points_at_role": "lmid2"
+  },
+  {
+   "role": "lmid2",
+   "genesis3_8_81_bones": [
+    "lMid2"
+   ],
+   "genesis9_bone": "l_mid2",
+   "points_at_role": "lmid3"
+  },
+  {
+   "role": "lmid3",
+   "genesis3_8_81_bones": [
+    "lMid3"
+   ],
+   "genesis9_bone": "l_mid3",
+   "points_at_role": null
+  },
+  {
+   "role": "lring0",
+   "genesis3_8_81_bones": [
+    "lCarpal3"
+   ],
+   "genesis9_bone": "l_ringmetacarpal",
+   "points_at_role": "lring1"
+  },
+  {
+   "role": "lring1",
+   "genesis3_8_81_bones": [
+    "lRing1"
+   ],
+   "genesis9_bone": "l_ring1",
+   "points_at_role": "lring2"
+  },
+  {
+   "role": "lring2",
+   "genesis3_8_81_bones": [
+    "lRing2"
+   ],
+   "genesis9_bone": "l_ring2",
+   "points_at_role": "lring3"
+  },
+  {
+   "role": "lring3",
+   "genesis3_8_81_bones": [
+    "lRing3"
+   ],
+   "genesis9_bone": "l_ring3",
+   "points_at_role": null
+  },
+  {
+   "role": "lpinky0",
+   "genesis3_8_81_bones": [
+    "lCarpal4"
+   ],
+   "genesis9_bone": "l_pinkymetacarpal",
+   "points_at_role": "lpinky1"
+  },
+  {
+   "role": "lpinky1",
+   "genesis3_8_81_bones": [
+    "lPinky1"
+   ],
+   "genesis9_bone": "l_pinky1",
+   "points_at_role": "lpinky2"
+  },
+  {
+   "role": "lpinky2",
+   "genesis3_8_81_bones": [
+    "lPinky2"
+   ],
+   "genesis9_bone": "l_pinky2",
+   "points_at_role": "lpinky3"
+  },
+  {
+   "role": "lpinky3",
+   "genesis3_8_81_bones": [
+    "lPinky3"
+   ],
+   "genesis9_bone": "l_pinky3",
+   "points_at_role": null
+  },
+  {
+   "role": "lthigh",
+   "genesis3_8_81_bones": [
+    "lThighBend",
+    "lThighTwist"
+   ],
+   "genesis9_bone": "l_thigh",
+   "points_at_role": "lshin"
+  },
+  {
+   "role": "lshin",
+   "genesis3_8_81_bones": [
+    "lShin"
+   ],
+   "genesis9_bone": "l_shin",
+   "points_at_role": "lfoot"
+  },
+  {
+   "role": "lfoot",
+   "genesis3_8_81_bones": [
+    "lFoot"
+   ],
+   "genesis9_bone": "l_foot",
+   "points_at_role": "ltoes"
+  },
+  {
+   "role": "lmeta",
+   "genesis3_8_81_bones": [
+    "lMetatarsals"
+   ],
+   "genesis9_bone": "l_metatarsal",
+   "points_at_role": null
+  },
+  {
+   "role": "ltoes",
+   "genesis3_8_81_bones": [
+    "lToe"
+   ],
+   "genesis9_bone": "l_toes",
+   "points_at_role": "lmidtoe1"
+  },
+  {
+   "role": "lbigtoe1",
+   "genesis3_8_81_bones": [
+    "lBigToe"
+   ],
+   "genesis9_bone": "l_bigtoe1",
+   "points_at_role": "lbigtoe2"
+  },
+  {
+   "role": "lbigtoe2",
+   "genesis3_8_81_bones": [
+    "lBigToe_2"
+   ],
+   "genesis9_bone": "l_bigtoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "lindextoe1",
+   "genesis3_8_81_bones": [
+    "lSmallToe1"
+   ],
+   "genesis9_bone": "l_indextoe1",
+   "points_at_role": "lindextoe2"
+  },
+  {
+   "role": "lindextoe2",
+   "genesis3_8_81_bones": [
+    "lSmallToe1_2"
+   ],
+   "genesis9_bone": "l_indextoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "lmidtoe1",
+   "genesis3_8_81_bones": [
+    "lSmallToe2"
+   ],
+   "genesis9_bone": "l_midtoe1",
+   "points_at_role": "lmidtoe2"
+  },
+  {
+   "role": "lmidtoe2",
+   "genesis3_8_81_bones": [
+    "lSmallToe2_2"
+   ],
+   "genesis9_bone": "l_midtoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "lringtoe1",
+   "genesis3_8_81_bones": [
+    "lSmallToe3"
+   ],
+   "genesis9_bone": "l_ringtoe1",
+   "points_at_role": "lringtoe2"
+  },
+  {
+   "role": "lringtoe2",
+   "genesis3_8_81_bones": [
+    "lSmallToe3_2"
+   ],
+   "genesis9_bone": "l_ringtoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "lpinkytoe1",
+   "genesis3_8_81_bones": [
+    "lSmallToe4"
+   ],
+   "genesis9_bone": "l_pinkytoe1",
+   "points_at_role": "lpinkytoe2"
+  },
+  {
+   "role": "lpinkytoe2",
+   "genesis3_8_81_bones": [
+    "lSmallToe4_2"
+   ],
+   "genesis9_bone": "l_pinkytoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "reye",
+   "genesis3_8_81_bones": [
+    "rEye"
+   ],
+   "genesis9_bone": "r_eye",
+   "points_at_role": null
+  },
+  {
+   "role": "rpec",
+   "genesis3_8_81_bones": [
+    "rPectoral"
+   ],
+   "genesis9_bone": "r_pectoral",
+   "points_at_role": null
+  },
+  {
+   "role": "rcol",
+   "genesis3_8_81_bones": [
+    "rCollar"
+   ],
+   "genesis9_bone": "r_shoulder",
+   "points_at_role": "rarm"
+  },
+  {
+   "role": "rarm",
+   "genesis3_8_81_bones": [
+    "rShldrBend",
+    "rShldrTwist"
+   ],
+   "genesis9_bone": "r_upperarm",
+   "points_at_role": "rfore"
+  },
+  {
+   "role": "rfore",
+   "genesis3_8_81_bones": [
+    "rForearmBend",
+    "rForearmTwist"
+   ],
+   "genesis9_bone": "r_forearm",
+   "points_at_role": "rhand"
+  },
+  {
+   "role": "rhand",
+   "genesis3_8_81_bones": [
+    "rHand"
+   ],
+   "genesis9_bone": "r_hand",
+   "points_at_role": "rmid1"
+  },
+  {
+   "role": "rthumb1",
+   "genesis3_8_81_bones": [
+    "rThumb1"
+   ],
+   "genesis9_bone": "r_thumb1",
+   "points_at_role": "rthumb2"
+  },
+  {
+   "role": "rthumb2",
+   "genesis3_8_81_bones": [
+    "rThumb2"
+   ],
+   "genesis9_bone": "r_thumb2",
+   "points_at_role": "rthumb3"
+  },
+  {
+   "role": "rthumb3",
+   "genesis3_8_81_bones": [
+    "rThumb3"
+   ],
+   "genesis9_bone": "r_thumb3",
+   "points_at_role": null
+  },
+  {
+   "role": "rindex0",
+   "genesis3_8_81_bones": [
+    "rCarpal1"
+   ],
+   "genesis9_bone": "r_indexmetacarpal",
+   "points_at_role": "rindex1"
+  },
+  {
+   "role": "rindex1",
+   "genesis3_8_81_bones": [
+    "rIndex1"
+   ],
+   "genesis9_bone": "r_index1",
+   "points_at_role": "rindex2"
+  },
+  {
+   "role": "rindex2",
+   "genesis3_8_81_bones": [
+    "rIndex2"
+   ],
+   "genesis9_bone": "r_index2",
+   "points_at_role": "rindex3"
+  },
+  {
+   "role": "rindex3",
+   "genesis3_8_81_bones": [
+    "rIndex3"
+   ],
+   "genesis9_bone": "r_index3",
+   "points_at_role": null
+  },
+  {
+   "role": "rmid0",
+   "genesis3_8_81_bones": [
+    "rCarpal2"
+   ],
+   "genesis9_bone": "r_midmetacarpal",
+   "points_at_role": "rmid1"
+  },
+  {
+   "role": "rmid1",
+   "genesis3_8_81_bones": [
+    "rMid1"
+   ],
+   "genesis9_bone": "r_mid1",
+   "points_at_role": "rmid2"
+  },
+  {
+   "role": "rmid2",
+   "genesis3_8_81_bones": [
+    "rMid2"
+   ],
+   "genesis9_bone": "r_mid2",
+   "points_at_role": "rmid3"
+  },
+  {
+   "role": "rmid3",
+   "genesis3_8_81_bones": [
+    "rMid3"
+   ],
+   "genesis9_bone": "r_mid3",
+   "points_at_role": null
+  },
+  {
+   "role": "rring0",
+   "genesis3_8_81_bones": [
+    "rCarpal3"
+   ],
+   "genesis9_bone": "r_ringmetacarpal",
+   "points_at_role": "rring1"
+  },
+  {
+   "role": "rring1",
+   "genesis3_8_81_bones": [
+    "rRing1"
+   ],
+   "genesis9_bone": "r_ring1",
+   "points_at_role": "rring2"
+  },
+  {
+   "role": "rring2",
+   "genesis3_8_81_bones": [
+    "rRing2"
+   ],
+   "genesis9_bone": "r_ring2",
+   "points_at_role": "rring3"
+  },
+  {
+   "role": "rring3",
+   "genesis3_8_81_bones": [
+    "rRing3"
+   ],
+   "genesis9_bone": "r_ring3",
+   "points_at_role": null
+  },
+  {
+   "role": "rpinky0",
+   "genesis3_8_81_bones": [
+    "rCarpal4"
+   ],
+   "genesis9_bone": "r_pinkymetacarpal",
+   "points_at_role": "rpinky1"
+  },
+  {
+   "role": "rpinky1",
+   "genesis3_8_81_bones": [
+    "rPinky1"
+   ],
+   "genesis9_bone": "r_pinky1",
+   "points_at_role": "rpinky2"
+  },
+  {
+   "role": "rpinky2",
+   "genesis3_8_81_bones": [
+    "rPinky2"
+   ],
+   "genesis9_bone": "r_pinky2",
+   "points_at_role": "rpinky3"
+  },
+  {
+   "role": "rpinky3",
+   "genesis3_8_81_bones": [
+    "rPinky3"
+   ],
+   "genesis9_bone": "r_pinky3",
+   "points_at_role": null
+  },
+  {
+   "role": "rthigh",
+   "genesis3_8_81_bones": [
+    "rThighBend",
+    "rThighTwist"
+   ],
+   "genesis9_bone": "r_thigh",
+   "points_at_role": "rshin"
+  },
+  {
+   "role": "rshin",
+   "genesis3_8_81_bones": [
+    "rShin"
+   ],
+   "genesis9_bone": "r_shin",
+   "points_at_role": "rfoot"
+  },
+  {
+   "role": "rfoot",
+   "genesis3_8_81_bones": [
+    "rFoot"
+   ],
+   "genesis9_bone": "r_foot",
+   "points_at_role": "rtoes"
+  },
+  {
+   "role": "rmeta",
+   "genesis3_8_81_bones": [
+    "rMetatarsals"
+   ],
+   "genesis9_bone": "r_metatarsal",
+   "points_at_role": null
+  },
+  {
+   "role": "rtoes",
+   "genesis3_8_81_bones": [
+    "rToe"
+   ],
+   "genesis9_bone": "r_toes",
+   "points_at_role": "rmidtoe1"
+  },
+  {
+   "role": "rbigtoe1",
+   "genesis3_8_81_bones": [
+    "rBigToe"
+   ],
+   "genesis9_bone": "r_bigtoe1",
+   "points_at_role": "rbigtoe2"
+  },
+  {
+   "role": "rbigtoe2",
+   "genesis3_8_81_bones": [
+    "rBigToe_2"
+   ],
+   "genesis9_bone": "r_bigtoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "rindextoe1",
+   "genesis3_8_81_bones": [
+    "rSmallToe1"
+   ],
+   "genesis9_bone": "r_indextoe1",
+   "points_at_role": "rindextoe2"
+  },
+  {
+   "role": "rindextoe2",
+   "genesis3_8_81_bones": [
+    "rSmallToe1_2"
+   ],
+   "genesis9_bone": "r_indextoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "rmidtoe1",
+   "genesis3_8_81_bones": [
+    "rSmallToe2"
+   ],
+   "genesis9_bone": "r_midtoe1",
+   "points_at_role": "rmidtoe2"
+  },
+  {
+   "role": "rmidtoe2",
+   "genesis3_8_81_bones": [
+    "rSmallToe2_2"
+   ],
+   "genesis9_bone": "r_midtoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "rringtoe1",
+   "genesis3_8_81_bones": [
+    "rSmallToe3"
+   ],
+   "genesis9_bone": "r_ringtoe1",
+   "points_at_role": "rringtoe2"
+  },
+  {
+   "role": "rringtoe2",
+   "genesis3_8_81_bones": [
+    "rSmallToe3_2"
+   ],
+   "genesis9_bone": "r_ringtoe2",
+   "points_at_role": null
+  },
+  {
+   "role": "rpinkytoe1",
+   "genesis3_8_81_bones": [
+    "rSmallToe4"
+   ],
+   "genesis9_bone": "r_pinkytoe1",
+   "points_at_role": "rpinkytoe2"
+  },
+  {
+   "role": "rpinkytoe2",
+   "genesis3_8_81_bones": [
+    "rSmallToe4_2"
+   ],
+   "genesis9_bone": "r_pinkytoe2",
+   "points_at_role": null
+  }
+ ],
+ "bone_role_count": 89,
+ "bone_role_notes": "From bodyRoles() in Generation Bridge.dsa: G3/G8/8.1 share bone names (bend+twist pairs for upper arm/forearm/thigh; twist bone carries the role world turn, twist axis x for arms, y for thigh); G9 has one bone per role. points_at_role = child role used for rest-direction alignment.",
+ "face_bone_roles": {
+  "genesis3_8_81": {
+   "neck": [
+    "neckLower",
+    "neckUpper"
+   ],
+   "head": "head",
+   "jaw": "lowerJaw",
+   "eyes": [
+    "lEye",
+    "rEye"
+   ],
+   "lids": [
+    "lEyelidUpper",
+    "rEyelidUpper",
+    "lEyelidLower",
+    "rEyelidLower"
+   ],
+   "lip_corners": [
+    "lLipCorner",
+    "rLipCorner"
+   ],
+   "brow_inner": [
+    "lBrowInner",
+    "rBrowInner"
+   ],
+   "brow_outer": [
+    "lBrowOuter",
+    "rBrowOuter"
+   ],
+   "nostrils": [
+    "lNostril",
+    "rNostril"
+   ]
+  },
+  "genesis9": {
+   "neck": [
+    "neck1",
+    "neck2"
+   ],
+   "head": "head",
+   "jaw": "lowerjaw",
+   "eyes": [
+    "l_eye",
+    "r_eye"
+   ],
+   "lids": [
+    "l_eyelidupper",
+    "r_eyelidupper",
+    "l_eyelidlower",
+    "r_eyelidlower"
+   ],
+   "lip_corners": [
+    "l_lipcorner",
+    "r_lipcorner"
+   ],
+   "brow_inner": [
+    "l_browinner",
+    "r_browinner"
+   ],
+   "brow_outer": [
+    "l_browouter",
+    "r_browouter"
+   ],
+   "nostrils": [
+    "l_nostril",
+    "r_nostril"
+   ]
+  }
+ },
+ "expression_controls": {
+  "note": "No fixed expression name list is embedded; controls are discovered on the loaded figure at runtime and classified by pattern. Patterns extracted exactly:",
+  "target_dial_patterns": {
+   "G9": "^facs_bs_",
+   "G81F/G81M": "^facs_bs_",
+   "G8F/G8M/G3F/G3M": null
+  },
+  "controller_patterns": {
+   "G9": "^facs_ctrl_",
+   "G8.1": "^(facs_ctrl_|facs_jnt_|eCTRL)",
+   "G8/G3": "^eCTRL"
+  },
+  "controller_skip_pattern": "Auto|Strength|Power|Detail|Tongue|Teeth|Toon|Anime|Viseme|Phoneme (plus ^(facs_ctrl_|eCTRL)v[A-Z])",
+  "face_morph_pattern": "eCTRL|facs_|PHM|Expression|Emotion|Brow|Eye|Lid|Mouth|Lip|Jaw|Cheek|Nose|Nostril|Smile|Frown|Squint|Tongue|Teeth|Face",
+  "label_controls": {
+   "jaw": [
+    "eCTRLMouthOpen",
+    "facs_jnt_JawOpen",
+    "facs_bs_JawOpen"
+   ],
+   "blink_left": [
+    "eCTRLEyesClosedL",
+    "facs_jnt_EyeBlinkLeft",
+    "facs_bs_EyeBlinkLeft"
+   ],
+   "blink_right": [
+    "eCTRLEyesClosedR",
+    "facs_jnt_EyeBlinkRight",
+    "facs_bs_EyeBlinkRight"
+   ]
+  },
+  "eyelid_bounds_g9_deg": [
+   [
+    "^[lr]_eyelidupper.XRotate$",
+    -15,
+    2
+   ],
+   [
+    "^[lr]_eyelid(upper|lower).[YZ]Rotate$",
+    -1,
+    1
+   ],
+   [
+    "^[lr]_eyelidlower.XRotate$",
+    -8,
+    3
+   ]
+  ],
+  "vendor_expression_morphs": "carried over when the target figure has them (per README); face re-solved with target's own controls otherwise",
+  "expression_strength_dial": "live dial 0-200% (Pose Controls > Generation Bridge > Expression Strength) scaling the converted expression"
+ },
+ "conversion_method": [
+  "Body: original preset plays on its own hidden base figure; at each key time every target-generation body bone (hidden base) takes the original role's world turn, aligned once at rest; hip translation scaled by hip-height ratio; floor contact rebuilt. Result written as a new pose/animated pose preset for the target generation.",
+  "Face: EB2 math core (plain ECMAScript, no Daz calls; world cm, +X figure left, +Y up, +Z facing) measures head-skin displacement and re-solves it with the target figure's own expression controls (bounded Gauss-Newton/TPS, feature-weighted: brows 3, eyes 3, mouth 2, cheeks 1).",
+  "Modes: main window convert, double-click auto-convert (On/Off/Startup scripts, cached converted presets), whole-folder batch with report.",
+  "Limits in code: MOVE_CAP 1.0, TURN_CAP 50 deg, penalties dial 0.02 / move 0.05 / turn 0.004."
+ ],
+ "files": [
+  "Generation Bridge.dsa (main+engine, 4247 lines)",
+  "Generation Bridge - On.dsa (double-click mode, embedded engine copy)",
+  "Generation Bridge - Off.dsa",
+  "Support/Generation Bridge - Startup.dsa",
+  "README.txt"
+ ]
+}

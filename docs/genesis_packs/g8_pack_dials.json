@@ -1,0 +1,65 @@
+[
+ {
+  "id": "Fitness Fake Boobs Morph",
+  "label": "Fitness Fake Boobs Morph",
+  "min": 0,
+  "max": 1,
+  "deltas": 16548
+ },
+ {
+  "id": "Fitness Fake Butts Morph",
+  "label": "Fitness Fake Butts Morph",
+  "min": 0,
+  "max": 1,
+  "deltas": 16548
+ },
+ {
+  "id": "Fitness base body HD addon",
+  "label": "Fitness base body HD addon",
+  "min": 0,
+  "max": 1,
+  "deltas": 16548
+ },
+ {
+  "id": "Fitness base body morph-0xa615922",
+  "label": "Fitness base body morph",
+  "min": 0,
+  "max": 1,
+  "deltas": 16556
+ },
+ {
+  "id": "Ginzyu Body-0xaa96ac9",
+  "label": "Ginzyu Body",
+  "min": 0,
+  "max": 1,
+  "deltas": 16556
+ },
+ {
+  "id": "Ginzyu Head-0xaa96a82",
+  "label": "Ginzyu Head",
+  "min": 0,
+  "max": 1,
+  "deltas": 5942
+ },
+ {
+  "id": "Samantha Body Morph-0xa9a7b45",
+  "label": "Samantha Body Morph",
+  "min": 0,
+  "max": 1,
+  "deltas": 11016
+ },
+ {
+  "id": "Samantha Head Morph-0xa9a7b45",
+  "label": "Samantha Head Morph",
+  "min": 0,
+  "max": 1,
+  "deltas": 5757
+ },
+ {
+  "id": "Explode Eyes and Teeth",
+  "label": "Explode Eyes and Teeth",
+  "min": 0,
+  "max": 1,
+  "deltas": 1954
+ }
+]
