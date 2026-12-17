@@ -1,0 +1,43 @@
+{
+ "report": "pond-personality-2026-12-17",
+ "files": {
+  "POND_IDENTITY.json": {
+   "sha256": "93342e9d507c17632178c469030679e5446292f7d547751ce8d7fb6e91e35d7c",
+   "bytes": 4264
+  },
+  "REPORT.md": {
+   "sha256": "162d29e5355adfccac5fea2371a8e2431a1fcc29c437a28a0f735871c69ea045",
+   "bytes": 3309
+  },
+  "cloth_personality.py": {
+   "sha256": "e65c46ad9f2c0c963af7e1761fd9e2d4b6f2ddd49e2b3b6a1fd9848a76d383b0",
+   "bytes": 48728
+  },
+  "cloth_solver.c": {
+   "sha256": "80865536b83b8602d94fffa2528df3e3ab57e27755dc2c0df9cf62bca3129ca7",
+   "bytes": 11751
+  },
+  "contact-sheet.jpg.b64": {
+   "sha256": "da154ea17a784f9e56755afea3c2229a87eff8d1d358c572391c5484915e6141",
+   "bytes": 249828
+  },
+  "encode.sh": {
+   "sha256": "6120be5184606efefc6b7cbd7e38853dbce66b26b281233ca5c132cd0b441232",
+   "bytes": 1869
+  },
+  "pond-personality.mp4.b64": {
+   "sha256": "2ea3d5256eac918c0e2dff865a6fc5fd1477ed83f0b19f74cb204e57a1955460",
+   "bytes": 1352208
+  },
+  "pond-personality.mp4": {
+   "sha256": "f1a61f076d4fb7ebf85f677779afffa7405e224c55e92742385c98df43eca080",
+   "bytes": 1014156,
+   "b64": "pond-personality.mp4.b64"
+  },
+  "contact-sheet.jpg": {
+   "sha256": "a60110580afc03ed7fccfb17588621b56e9ff269f6acb67dc12ca34869e82f86",
+   "bytes": 187370,
+   "b64": "contact-sheet.jpg.b64"
+  }
+ }
+}

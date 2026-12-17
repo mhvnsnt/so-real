@@ -1,0 +1,132 @@
+{
+ "animation_choreography_15s_12fps": [
+  {
+   "beat": "sexy idle, hands on hips, weight shift, look around, blink, smile",
+   "t": "0.0-3.8"
+  },
+  {
+   "beat": "right hand pulls bikini front panel out+down, hip strings elongate/slide, look down then up",
+   "t": "3.8-7.2"
+  },
+  {
+   "beat": "release, snap back, jiggle",
+   "t": "7.2"
+  },
+  {
+   "beat": "hands on hips idle sway, gaze sweep",
+   "t": "7.6-10.4"
+  },
+  {
+   "beat": "left hand pulls hip string out sideways, stretch, snap at 13.0",
+   "t": "10.4-13.0"
+  },
+  {
+   "beat": "final hands-on-hips pose, grin, blink, look at camera",
+   "t": "13.0-15.0"
+  }
+ ],
+ "character": "Pond",
+ "cloth": {
+  "solver": "XPBD-style colored Gauss-Seidel PBD, 9474 particles, 13 pieces, exact body-mesh + SDF + CCD + self-collision on every piece/string",
+  "material": "swim knit: friction_keep 0.90 (low adhesion, was 0.85), shell stretch_limit 1.75, strap strain limit 1.35, strap stiffness 0.98, shell compress 0.78 bend 0.68, pretension shell 1.00 strap 0.90, rest_hug 0, memory 0",
+  "anchors": "slack long-range tethers (LRA), anisotropic: strong vs gravity sag, weak outward; per-piece release under hand pull (scale 0.12) so tension propagates panel->stitches->hip strings elongate/slide->knots. Broad hard anchors at 0.50/substep were the sticking cause.",
+  "measured_panel_pull": "final render t3.17->5.83: panel disp 0.087->0.145, panel skin med 28->81mm, hip strain mean 1.27->1.41 p90 1.73->2.06, hip disp 0.046->0.092; collision mesh 439855 self 79474 ccd 15138"
+ },
+ "date": "2026-12-17",
+ "default_hair": "mid-back bob (owner default 2026-12-16); original long ponytail+bow preserved as option",
+ "identity_version": 1,
+ "morphs_available_67": [
+  "AnusSpread",
+  "BellyInflate",
+  "Blink",
+  "BreastFlat",
+  "NipplePenetration.L",
+  "NipplePenetration.R",
+  "NipplesErect",
+  "NipplesFlat",
+  "PenisShapeBelly",
+  "PussySpread",
+  "brows-angry",
+  "brows-angry.L",
+  "brows-angry.R",
+  "brows-cheerful",
+  "brows-cheerful.L",
+  "brows-cheerful.R",
+  "brows-doubt-left",
+  "brows-doubt-right",
+  "brows-lower",
+  "brows-lower.L",
+  "brows-lower.R",
+  "brows-sad",
+  "brows-sad.L",
+  "brows-sad.R",
+  "brows-serious",
+  "brows-serious.L",
+  "brows-serious.R",
+  "brows-upper",
+  "brows-upper.L",
+  "brows-upper.R",
+  "eye-blink-happy-left",
+  "eye-blink-happy-right",
+  "eye-blink-left",
+  "eye-blink-right",
+  "eyes-blink-happy",
+  "eyes-look-down",
+  "eyes-look-left",
+  "eyes-look-right",
+  "eyes-look-up",
+  "eyes-shocked",
+  "eyes-slant",
+  "eyes-stare",
+  "eyes-surprised",
+  "eyes-vanish",
+  "mouth-a",
+  "mouth-ch",
+  "mouth-e",
+  "mouth-frown",
+  "mouth-frown.L",
+  "mouth-frown.R",
+  "mouth-grin",
+  "mouth-grin.L",
+  "mouth-grin.R",
+  "mouth-grin2",
+  "mouth-o",
+  "mouth-smile",
+  "mouth-smile.L",
+  "mouth-smile.R",
+  "mouth-u",
+  "mouth-widen",
+  "mouth-widen.L",
+  "mouth-widen.R",
+  "teeth-lower",
+  "teeth-upper",
+  "tongue-out",
+  "tongue-out2"
+ ],
+ "morphs_driven_this_clip": [
+  "Blink",
+  "eyes-look-left",
+  "eyes-look-right",
+  "eyes-look-down",
+  "eyes-look-up",
+  "mouth-smile",
+  "mouth-grin",
+  "brows-upper",
+  "brows-cheerful"
+ ],
+ "personality": {
+  "facial_defaults": {
+   "brows-cheerful": 0.3,
+   "mouth-smile": 0.45
+  },
+  "gaze": "looks around left/right, down at her own clothing when she pulls it, back up to camera with smile; blink every ~3.1s",
+  "home_pose": "hands on hips, weight shifted to one hip, chin up, confident sexy idle",
+  "interaction_style": "grabs her own bikini front/strings, pulls, watches stretch, releases snap, grins",
+  "movement_signature": "slow hip sway (1.35 rad/s), shoulders counter-sway, slight spine twist, breathing chest, small bounce on snap beats, breast/butt jiggle oscillators"
+ },
+ "render": {
+  "blur_cause_fixed": "previous clip rendered 2.5fps real frames, ffmpeg minterpolate to 15fps + hqdn3d denoise + 270x480 upscale to 540x960 + 1-sample Cycles = motion blur/ghosting",
+  "now": "native 12fps, every frame rendered, 288x512 native, Eevee TAA1 shadows off, no interpolation, no denoise filter, no upscale"
+ },
+ "rig": "her own shipped rig weights; two-bone IK arms (law-of-cosines elbow, pole hints), linear-blend skinning; spine/hip procedural layer on top; full Rigify/mocap retarget is next, not claimed"
+}
