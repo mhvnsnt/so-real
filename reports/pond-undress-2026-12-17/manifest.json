@@ -1,0 +1,39 @@
+{
+ "report": "pond-undress-2026-12-17",
+ "files": {
+  "REPORT.md": {
+   "sha256": "010fc68e512aba6c74907565e5c048125483555adda4603157e882d73579b46e",
+   "bytes": 4774
+  },
+  "cloth_solver.c": {
+   "sha256": "80865536b83b8602d94fffa2528df3e3ab57e27755dc2c0df9cf62bca3129ca7",
+   "bytes": 11751
+  },
+  "cloth_undress.py": {
+   "sha256": "836dd446e47402d79ce254afe2f87ffe342c92562dabca28dd71d0b432ec8973",
+   "bytes": 58710
+  },
+  "contact-sheet.jpg.b64": {
+   "sha256": "9260b117c38c84a26ebfc193daeeb1568818f7d4bdbabb38067acd9ae43b607f",
+   "bytes": 239620
+  },
+  "encode.sh": {
+   "sha256": "096061d3bcf09defce016e6891af1dfcefb8f5ef360bb23617ff5a082e86364b",
+   "bytes": 1987
+  },
+  "pond-undress.mp4.b64": {
+   "sha256": "7afa1ac3ee6af5c9a740f5e8f5ec07371f47956f307bc08fa6f3402ad8317b55",
+   "bytes": 1570836
+  },
+  "pond-undress.mp4": {
+   "sha256": "5887b99fee0349487aeb2034b78e753f7d20060b583ef27bc794646ae0b6bd52",
+   "bytes": 1178126,
+   "b64": "pond-undress.mp4.b64"
+  },
+  "contact-sheet.jpg": {
+   "sha256": "5a0e1398534c8d4cff44070a91b080348cd5b7c9a849156fe6b67a994c225bb1",
+   "bytes": 179715,
+   "b64": "contact-sheet.jpg.b64"
+  }
+ }
+}
