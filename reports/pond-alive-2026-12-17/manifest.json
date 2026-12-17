@@ -1,0 +1,31 @@
+{
+  "report": "pond-alive-2026-12-17",
+  "files": {
+    "REPORT.md": {
+      "sha256": "42ef45c24a4ce8c07ec6163cff9f86f4a022723673a9c773845ec1fd32416226",
+      "bytes": 2993
+    },
+    "cloth_alive.py": {
+      "sha256": "b5ad57706e1f5b34e75ce3d43a90efcd7a9a9e21b8fae5dc3e2ee6f1523439ca",
+      "bytes": 47113
+    },
+    "cloth_solver.c": {
+      "sha256": "80865536b83b8602d94fffa2528df3e3ab57e27755dc2c0df9cf62bca3129ca7",
+      "bytes": 11751
+    },
+    "encode.sh": {
+      "sha256": "a5e0e0d1578b79af0239c3cae3eb8522cde10c50188d807bbe5ead98667d4d91",
+      "bytes": 1919
+    },
+    "pond-alive.mp4": {
+      "sha256": "cb1541476a85cacb1ee6f5bd717bb086fb7eef020ccf0798b620f437fb288c27",
+      "bytes": 2550876,
+      "b64": "pond-alive.mp4.b64"
+    },
+    "contact-sheet.jpg": {
+      "sha256": "019d0d2c070761e6d3be42d7d7c8351801b54147b4ef245c1b459cd52bb89004",
+      "bytes": 165824,
+      "b64": "contact-sheet.jpg.b64"
+    }
+  }
+}
