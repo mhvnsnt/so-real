@@ -1,0 +1,77 @@
+{
+ "task": "pond-deeper hands/feet/extracurricular",
+ "date": "2026-12-17",
+ "video": "17s 24fps native 408 frames 270x480 no interpolation",
+ "files": [
+  {
+   "file": "pond-deeper.mp4.b64",
+   "source": "pond-deeper.mp4",
+   "bytes": 5910455,
+   "sha256": "2276f50f6a6a92fe2111c52e231eea8d1142cd5fed84a532f8aea652162baadd",
+   "b64": true
+  },
+  {
+   "file": "contact-sheet.jpg.b64",
+   "source": "contact-sheet.jpg",
+   "bytes": 716610,
+   "sha256": "e26b4b8e9802a5197ec24e4e6df1f4e7c8a476b4ac07adbb14daaa75710e46cc",
+   "b64": true
+  },
+  {
+   "file": "stills-sheet.jpg.b64",
+   "source": "stills-sheet.jpg",
+   "bytes": 267126,
+   "sha256": "aa2fdcc36b8be02cf058e13df99fc545feb61f1ef5da271de42ec9b98dbb4f62",
+   "b64": true
+  },
+  {
+   "file": "REPORT.md",
+   "source": "REPORT.md",
+   "bytes": 3967,
+   "sha256": "e94d95e2317d0bea423f1a80eaeb302d286255b5fd1c7cf26da6b5a820df5e70",
+   "b64": false
+  },
+  {
+   "file": "POND_IDENTITY.json",
+   "source": "POND_IDENTITY.json",
+   "bytes": 6288,
+   "sha256": "fe9ac153351bae07d5a145f1d632c1577d81619dadecd9ba9656963691c600c1",
+   "b64": false
+  },
+  {
+   "file": "cloth_deeper.py",
+   "source": "work/cloth_deeper.py",
+   "bytes": 74131,
+   "sha256": "a8f40e0c62c1788ad0a4fd24a59b17a2f8826984dc1402d10a67ff6bd6aaa483",
+   "b64": false
+  },
+  {
+   "file": "cloth_solver.c",
+   "source": "work/cloth_solver.c",
+   "bytes": 11751,
+   "sha256": "80865536b83b8602d94fffa2528df3e3ab57e27755dc2c0df9cf62bca3129ca7",
+   "b64": false
+  },
+  {
+   "file": "encode.sh",
+   "source": "work/encode.sh",
+   "bytes": 2658,
+   "sha256": "245eaa7e618e8a431e9d2327b18761969ac6b28eb8af5c296e80a97d053a08fd",
+   "b64": false
+  },
+  {
+   "file": "probe_pond.py",
+   "source": "work/probe_pond.py",
+   "bytes": 945,
+   "sha256": "39cacaff9944d0c26a4062924b8b7279246d93498b08f28cefb6b47382ee2419",
+   "b64": false
+  },
+  {
+   "file": "run_render.sh",
+   "source": "work/run_render.sh",
+   "bytes": 586,
+   "sha256": "779385c1836387aaea9703311d6714e80ca2e5dcd959d892fac662340fc5a831",
+   "b64": false
+  }
+ ]
+}

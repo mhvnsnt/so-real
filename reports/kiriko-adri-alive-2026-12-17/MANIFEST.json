@@ -1,0 +1,46 @@
+{
+ "report": "kiriko-adri-alive-2026-12-17",
+ "video": "16.0s 640x426 native 12fps 192 frames, no interpolation",
+ "originals_sha256": {
+  "kiriko-adri-alive.mp4": "55fbac1044eec184d394b8371184255af84192e73ab4d1c4fbdffff79c16dbc0",
+  "contact-sheet.jpg": "aec92a44b0dabd14fd2f6e21e44aae9970fcfd86529524de4ff79989bdf29e18"
+ },
+ "staged_files": {
+  "ADRI_IDENTITY.json": {
+   "bytes": 27373,
+   "sha256": "eb0872f1147f3a1e83b4ddcd0205b57cbdefc31cf711118d657bbfcf7d97acc6"
+  },
+  "KIRIKO_IDENTITY.json": {
+   "bytes": 13925,
+   "sha256": "60a1cccf60dd6a605c84a0ddbc3aeb1ea41bf2fc69deda9efe578cc6a62442e0"
+  },
+  "REPORT.md": {
+   "bytes": 4192,
+   "sha256": "ddbe5bcffcc0fc3fb13c00f8da47a79c867c86aa2b4d1d32a975a9649ddbda94"
+  },
+  "census.py": {
+   "bytes": 2857,
+   "sha256": "1f95ce40344eaafdcaf9c7871b3216426f351d5a3b6a92bfb888cfdff3858987"
+  },
+  "contact-sheet.jpg.b64": {
+   "bytes": 132896,
+   "sha256": "7bd985abe93c8eb0985735acfe42044ea13bb5c4f5341e84ea351a5f30c54beb"
+  },
+  "encode.sh": {
+   "bytes": 1906,
+   "sha256": "2e9cf20583a1604df2792d9f9aa254adcd829802d6e7197a2e1d26f2c3fc164c"
+  },
+  "kiriko-adri-alive.mp4.b64": {
+   "bytes": 1851371,
+   "sha256": "2278f5b212081d05d225c84258e7e92870ac1b6a4a3f8f830f25367c280d9c7a"
+  },
+  "make_identity.py": {
+   "bytes": 7047,
+   "sha256": "25e875b85c83d2de9044478f8320bac15c28f228d9bafe52694cf1f9b01e7688"
+  },
+  "scene.py": {
+   "bytes": 21702,
+   "sha256": "383a8d47698bbdb7423170dcbf4db5c6f77f8a3e1d212608072460c298a968c2"
+  }
+ }
+}

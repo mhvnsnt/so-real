@@ -1,0 +1,196 @@
+{
+ "animation_choreography_15s_12fps": [
+  {
+   "beat": "sexy idle, hands on hips, weight shift, look around, blink, smile",
+   "t": "0.0-3.8"
+  },
+  {
+   "beat": "right hand pulls bikini front panel out+down, hip strings elongate/slide, look down then up",
+   "t": "3.8-7.2"
+  },
+  {
+   "beat": "release, snap back, jiggle",
+   "t": "7.2"
+  },
+  {
+   "beat": "hands on hips idle sway, gaze sweep",
+   "t": "7.6-10.4"
+  },
+  {
+   "beat": "left hand pulls hip string out sideways, stretch, snap at 13.0",
+   "t": "10.4-13.0"
+  },
+  {
+   "beat": "final hands-on-hips pose, grin, blink, look at camera",
+   "t": "13.0-15.0"
+  }
+ ],
+ "animation_choreography_17s_24fps_native": [
+  {
+   "beat": "idle talk to camera, blink, gaze sweep, hands on hips, breathing/sway",
+   "t": "0.0-1.8"
+  },
+  {
+   "beat": "left hand up, fist then count fingers 1-5 thumb-to-pinky, mouth counts, eyes watch hand",
+   "t": "1.8-4.1"
+  },
+  {
+   "beat": "pinch thumb+index rub, other fingers folded",
+   "t": "4.1-4.9"
+  },
+  {
+   "beat": "grip squeeze x2",
+   "t": "4.9-5.7"
+  },
+  {
+   "beat": "finger ripple wave",
+   "t": "5.6-6.2"
+  },
+  {
+   "beat": "hair tuck comb + flip, head tilt, grin, hair lag/overshoot",
+   "t": "6.0-6.9"
+  },
+  {
+   "beat": "heel raises x2, toe flex, look down at feet",
+   "t": "6.6-7.7"
+  },
+  {
+   "beat": "right toe point front, toe flex/curl, foot roll + weight shift",
+   "t": "7.9-9.0"
+  },
+  {
+   "beat": "step forward right, plant, step back",
+   "t": "9.5-10.5"
+  },
+  {
+   "beat": "pivot turn on toe ball and back, glance back",
+   "t": "10.6-11.6"
+  },
+  {
+   "beat": "overhead stretch, arch, side bends, spine twist, look up",
+   "t": "11.6-13.3"
+  },
+  {
+   "beat": "hip sway dance beat, side steps, shoulder counter, hair bounce, grin",
+   "t": "13.4-14.9"
+  },
+  {
+   "beat": "crouch and rise, knees bend, arms forward open fingers, brows up",
+   "t": "14.9-15.9"
+  },
+  {
+   "beat": "blow kiss pucker, wink left eye, finger wave, talk, smile",
+   "t": "16.0-17.0"
+  }
+ ],
+ "character": "Pond",
+ "cloth": {
+  "anchors": "slack long-range tethers (LRA), anisotropic: strong vs gravity sag, weak outward; per-piece release under hand pull (scale 0.12) so tension propagates panel->stitches->hip strings elongate/slide->knots. Broad hard anchors at 0.50/substep were the sticking cause.",
+  "material": "swim knit: friction_keep 0.90 (low adhesion, was 0.85), shell stretch_limit 1.75, strap strain limit 1.35, strap stiffness 0.98, shell compress 0.78 bend 0.68, pretension shell 1.00 strap 0.90, rest_hug 0, memory 0",
+  "measured_deeper": "strain p99 ~1.53-1.54, skin_min about -3.4mm, below-thickness 6-8 of 9474 verts mid-clip; collision mesh/self/ccd cumulative in REPORT",
+  "measured_panel_pull": "final render t3.17->5.83: panel disp 0.087->0.145, panel skin med 28->81mm, hip strain mean 1.27->1.41 p90 1.73->2.06, hip disp 0.046->0.092; collision mesh 439855 self 79474 ccd 15138",
+  "solver": "XPBD-style colored Gauss-Seidel PBD, 9474 particles, 13 pieces, exact body-mesh + SDF + CCD + self-collision on every piece/string"
+ },
+ "date": "2026-12-17",
+ "default_hair": "mid-back bob (owner default 2026-12-16); original long ponytail+bow preserved as option",
+ "hands_feet": {
+  "extracurricular": "overhead stretch+arch+side bend+twist, hip-sway dance, crouch/rise, wink, blow kiss",
+  "feet": "two-bone leg IK on thigh/shin weights; boot-transferred foot/toe weights (body foot/toe skin weights ~0, feet inside boots) drive heel raise, toe point/flex, foot roll/yaw, ground toe-ball pivot, step fwd/back, dance side steps, crouch knee bend",
+  "fingers": "her own rig chains thumb/index/middle/ring/pinky x3 joints, per-segment weights; count/pinch/grip/ripple/hair-comb/crouch-open/kiss-open poses, human curl ranges"
+ },
+ "identity_version": 2,
+ "morphs_available_67": [
+  "AnusSpread",
+  "BellyInflate",
+  "Blink",
+  "BreastFlat",
+  "NipplePenetration.L",
+  "NipplePenetration.R",
+  "NipplesErect",
+  "NipplesFlat",
+  "PenisShapeBelly",
+  "PussySpread",
+  "brows-angry",
+  "brows-angry.L",
+  "brows-angry.R",
+  "brows-cheerful",
+  "brows-cheerful.L",
+  "brows-cheerful.R",
+  "brows-doubt-left",
+  "brows-doubt-right",
+  "brows-lower",
+  "brows-lower.L",
+  "brows-lower.R",
+  "brows-sad",
+  "brows-sad.L",
+  "brows-sad.R",
+  "brows-serious",
+  "brows-serious.L",
+  "brows-serious.R",
+  "brows-upper",
+  "brows-upper.L",
+  "brows-upper.R",
+  "eye-blink-happy-left",
+  "eye-blink-happy-right",
+  "eye-blink-left",
+  "eye-blink-right",
+  "eyes-blink-happy",
+  "eyes-look-down",
+  "eyes-look-left",
+  "eyes-look-right",
+  "eyes-look-up",
+  "eyes-shocked",
+  "eyes-slant",
+  "eyes-stare",
+  "eyes-surprised",
+  "eyes-vanish",
+  "mouth-a",
+  "mouth-ch",
+  "mouth-e",
+  "mouth-frown",
+  "mouth-frown.L",
+  "mouth-frown.R",
+  "mouth-grin",
+  "mouth-grin.L",
+  "mouth-grin.R",
+  "mouth-grin2",
+  "mouth-o",
+  "mouth-smile",
+  "mouth-smile.L",
+  "mouth-smile.R",
+  "mouth-u",
+  "mouth-widen",
+  "mouth-widen.L",
+  "mouth-widen.R",
+  "teeth-lower",
+  "teeth-upper",
+  "tongue-out",
+  "tongue-out2"
+ ],
+ "morphs_driven_this_clip": [
+  "Blink",
+  "eyes-look-left",
+  "eyes-look-right",
+  "eyes-look-down",
+  "eyes-look-up",
+  "mouth-smile",
+  "mouth-grin",
+  "brows-upper",
+  "brows-cheerful"
+ ],
+ "personality": {
+  "facial_defaults": {
+   "brows-cheerful": 0.3,
+   "mouth-smile": 0.45
+  },
+  "gaze": "looks around left/right, down at her own clothing when she pulls it, back up to camera with smile; blink every ~3.1s",
+  "home_pose": "hands on hips, weight shifted to one hip, chin up, confident sexy idle",
+  "interaction_style": "grabs her own bikini front/strings, pulls, watches stretch, releases snap, grins",
+  "movement_signature": "slow hip sway (1.35 rad/s), shoulders counter-sway, slight spine twist, breathing chest, small bounce on snap beats, breast/butt jiggle oscillators"
+ },
+ "render": {
+  "blender": "5.3.1 (blend saved by 5.3; 4.2.3 cannot read it)",
+  "now": "native 24fps, 408 frames all rendered, 270x480 native, Cycles 2 samples no denoise (Workbench/EGL broken after VM restart: libEGL missing, segfault), NO interpolation/upscale"
+ },
+ "rig": "her own shipped rig weights; two-bone IK arms (law-of-cosines elbow, pole hints), linear-blend skinning; spine/hip procedural layer on top; full Rigify/mocap retarget is next, not claimed"
+}
