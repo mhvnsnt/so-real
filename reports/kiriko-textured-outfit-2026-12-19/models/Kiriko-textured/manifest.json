@@ -1,0 +1,23 @@
+{
+ "file": "Kiriko-textured.glb",
+ "bytes": 58383256,
+ "sha256": "61350ac11f0f8789484c6bd20666dcd6b9e830ed22b5ec76b849d1b2400ffd48",
+ "chunk_raw_bytes": 25165824,
+ "parts": [
+  {
+   "file": "part000.b64",
+   "raw_bytes": 25165824,
+   "sha256": "17b95830fd528a90c7e878c15d45455764bf1a46de54b23c5ea2702d1628e45c"
+  },
+  {
+   "file": "part001.b64",
+   "raw_bytes": 25165824,
+   "sha256": "49170cd3e2fb7f0db285b6f0e82a1f7b4cda3553fedb0ca06575c2489906512f"
+  },
+  {
+   "file": "part002.b64",
+   "raw_bytes": 8051608,
+   "sha256": "a062f5a462e88f4991ed20cc5ed79edf54642d766ab33ea53effd6e303dab02c"
+  }
+ ]
+}
