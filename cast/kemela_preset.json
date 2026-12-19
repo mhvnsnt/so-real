@@ -1,0 +1,40 @@
+{
+ "approval": {
+  "date": "2026-12-19",
+  "order": "Genesis 9 base female becomes Kemela; Kemel fem/thick booty morph is her body/default shape",
+  "owner_words": "Name her Kemela",
+  "status": "APPROVED"
+ },
+ "base": "Genesis 9 base female (G9 morphlib v2, 195 live dials, Base Feminine baked)",
+ "character": "KEMELA",
+ "creator_spawn_entry": {
+  "base_generation": "Genesis 9",
+  "glb": "Kemela_Genesis9.glb",
+  "name": "Kemela",
+  "note": "Spawn/creator entry data; in-engine spawn proof owed (board moves only on play proof)",
+  "preset_file": "kemela_preset.json"
+ },
+ "default_dials": {
+  "fem saria": 1.0,
+  "g9 femenine boobs": 1.0,
+  "g9 femenine thick booty": 1.0
+ },
+ "default_dials_note": "Kemel trio at 1.0 = the exact shown value in g9_kemel_on_front/side proof (shoot_genesis_packs.gd). Baked as GLB node weights; all 195 dials remain live and adjustable on top, universal dial system applies. Blender reads weights 1.0; Godot 4.7 import zeroes them (verified Dec 19), so creator/spawn MUST apply kemela_preset.json default_dials on load \u2014 proof script does exactly this.",
+ "defects": [
+  "0 animations in GLB; alive/turntable proof is camera move + breathing dial check owed in engine",
+  "Bald, no hair piece fitted yet",
+  "Eyelashes/eyes/mouth meshes carry no morph targets; face dials move body mesh only",
+  "ERC joint-adjust formulas from Kemel source (1,243) not in GLB; joint fit at extremes unproven"
+ ],
+ "glb": "Kemela_Genesis9.glb",
+ "glb_sha256": "902260df84f4f95b2fcb69c74ac47ac163be3d5d7101cac969804eae9d0c7d5d",
+ "hair_default": "Bald as shown (Genesis 9 base ships no hair in morphlib GLB)",
+ "hair_options_held_labelled": [
+  "No G9 hair piece in morphlib GLB; held G9 hair/outfit pieces (TopA2 fitted piece) registry-only until fitted to Kemela shape and proofed worn"
+ ],
+ "skin_default": "G9 base skin as shown (brown skin, G9Skin Head/Body/Legs/Arms, Captivating Gaze Emerald eyes)",
+ "skin_options_held_labelled": [
+  "G9 morphlib v2 skin (default, shown)",
+  "Creator skin tints/sets are G8 Eirie-authored; G9 skin-set apply owed in universal dial lane, not claimed for Kemela yet"
+ ]
+}
