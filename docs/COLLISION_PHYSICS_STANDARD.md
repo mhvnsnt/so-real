@@ -36,3 +36,28 @@ limit, labelled). The retail METHOD is wired instead:
 - Strand-vs-strand self-collision not in this lane (retail games skip it
   for guide hair; cloth self-collision exists in Pond cloth lane).
 - No GTA VI meshes/engine held; authored street/car labelled stand-ins.
+
+## v7 additions (2026-12-19, owner: hair collides with face/shoulders/body/scalp + all objects, all girls)
+7. **Face colliders:** forehead, cheek L/R, jaw, nose ellipsoids fitted by
+   partitioning head-weighted skin verts, anchored to head bone, 4-6mm
+   strand thickness so hair rests/slides ON the face, never through it.
+   Enforced from guide-chain segment 1 (roots pinned at source seat).
+8. **Scalp collider:** skull ellipsoid (top/back partition), enforced from
+   segment 2 so the approved source seat/root zone is never moved; no scalp
+   shell/illusion, no manual offsets, ever.
+9. **Shoulders:** clavicle capsules (neck->shoulder) + shoulder caps + neck
+   capsule, so strands drape over the shoulder line instead of cutting it.
+10. **Segment sampling:** joint head/midpoint/tail all projected (cards cut
+    fewer corners), 7 solver passes, chest/pelvis ellipsoids tightened to
+    measured torso (no min-radius inflation), clothes offset +7mm.
+11. **Kiriko (no hair bones):** measured vertex push-out vs the same
+    colliders in evaluated pose via shape key, capped 30mm, neighbour
+    smoothed, scalp-root zone pinned, source hair never reseated. Plainly
+    not a strand sim; full strand rig is the upgrade path.
+12. **All girls:** this standard applies to Adri, Kiriko, Pond and Megami.
+    Pond hair/cloth lane and Megami carry the same face/scalp/shoulder/
+    body/object colliders when their scenes are next built; not faked here.
+13. **Region gate:** penetration count + max depth before vs after solve,
+    split face/scalp/shoulder/body/object, for Adri guide joints and
+    Kiriko hair vertices, plus BVH hair-vs-skin sampling. Nonzero residual
+    is named plainly.
