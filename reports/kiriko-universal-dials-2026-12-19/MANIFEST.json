@@ -1,0 +1,99 @@
+{
+ "Kiriko-universal-dials.glb": {
+  "bytes": 84594132,
+  "sha256": "7ca8e2f84bf0b41b1b32239f2dffbfac805eefedb2ee262ef698b44a41f2b7a8",
+  "chunks": [
+   {
+    "file": "Kiriko-universal-dials.glb.part000.b64",
+    "bytes": 6000000,
+    "sha256": "24feacdabcf382cc9e510963260000fcab18d7a30fd3f2b79916f91865767ec9"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part001.b64",
+    "bytes": 6000000,
+    "sha256": "166927b78a46c98b242458f1faa33336bd1ae3f47d4541a94085d15f4877f80d"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part002.b64",
+    "bytes": 6000000,
+    "sha256": "4e377aa2e5668af57b802b4aa5a59f26bddbf9e8db9d1892b51ec9426060cdfd"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part003.b64",
+    "bytes": 6000000,
+    "sha256": "496d70201971be0087e784638c1ebdfd4c0c96ad563bfd95a656a1e041629046"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part004.b64",
+    "bytes": 6000000,
+    "sha256": "8e39250d82673f5191413e6cbbf3c3cbf8b49d28e95e953dfb36cea7f9b12aa3"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part005.b64",
+    "bytes": 6000000,
+    "sha256": "fdbc99520a1d484a15e44babc418457ec956aace503c6e750752d143a39d052a"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part006.b64",
+    "bytes": 6000000,
+    "sha256": "634c0625b400b5a853246012ddf8d44cb95d50996ca2ffd3b9ca7bcd9cb75f5d"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part007.b64",
+    "bytes": 6000000,
+    "sha256": "3f2f213660d660230b2d567bd1c396e3693ef6c9bb89e2e163556fc9245c2337"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part008.b64",
+    "bytes": 6000000,
+    "sha256": "18c135bc5e9e00a7c3db189b615e137c33945dd9fb5103793a18f34a5e7a12a5"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part009.b64",
+    "bytes": 6000000,
+    "sha256": "3703fdcb202f383ae34137078c19ee73ea2d8e43ecbb0471360757c1a97ef50c"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part010.b64",
+    "bytes": 6000000,
+    "sha256": "ac24608a1d24faf72ad329a90e337094b03f6065f3a5b9ffb538d97ed277e7c6"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part011.b64",
+    "bytes": 6000000,
+    "sha256": "e5596f9fa9f11b76bf7ff2b90fd04a21ac2c4bb2494671241e6a7ef8104f1d10"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part012.b64",
+    "bytes": 6000000,
+    "sha256": "facecdb64500af451560dc707c7b38ce61ec9f27b3b304a65e2385e8310387fb"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part013.b64",
+    "bytes": 6000000,
+    "sha256": "0e04751bbc0fa7d3b4b6d5b652ce3de5c10246aac343f49f58a1fd1582f25fd8"
+   },
+   {
+    "file": "Kiriko-universal-dials.glb.part014.b64",
+    "bytes": 594132,
+    "sha256": "6abf75bedf52ed9adbf1fec972154cc9d5944c11f40106a9c5d24b2a79a727ad"
+   }
+  ]
+ },
+ "SpiritedGirl-G9-universal-dials.glb": {
+  "bytes": 9611476,
+  "sha256": "57da390cebfec07a827e5b183b58c8262530aec2af91330da2576854ec0195e5",
+  "chunks": [
+   {
+    "file": "SpiritedGirl-G9-universal-dials.glb.part000.b64",
+    "bytes": 6000000,
+    "sha256": "7bad024ef87416aaf1dd807e3cd3eed40df9bc763dfc7b800218a663ae8c2a3d"
+   },
+   {
+    "file": "SpiritedGirl-G9-universal-dials.glb.part001.b64",
+    "bytes": 3611476,
+    "sha256": "8c91b57fac9ec034800a775a77ce4bbadfa4bed229cca060c81bf421ef9fcf24"
+   }
+  ]
+ }
+}

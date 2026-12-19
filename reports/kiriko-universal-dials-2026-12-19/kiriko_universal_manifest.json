@@ -1,0 +1,3940 @@
+{
+ "source": "Kiriko-complete.glb",
+ "source_sha256": "4f6b5143566dbe906c38caf4fbdfb4bab362e1ab344be3c809111617d64e2525",
+ "method": "closest-triangle barycentric transfer from neutral G8F surface (Eirie pilot body, exact DSF vertex mapping)",
+ "meshes": {
+  "body": {
+   "mesh_index": 3,
+   "verts": 22913,
+   "targets_before": 414,
+   "targets_after": 865,
+   "transfer_dist_cm": {
+    "median": 1.257234318309015,
+    "p95": 16.749529142760217,
+    "max": 21.690128260444045
+   }
+  },
+  "panty": {
+   "mesh_index": 4,
+   "verts": 946,
+   "targets_before": 267,
+   "targets_after": 521,
+   "transfer_dist_cm": {
+    "median": 4.67564853476978,
+    "p95": 11.242687017470601,
+    "max": 12.75903901405531
+   }
+  },
+  "brows": {
+   "mesh_index": 1,
+   "verts": 18680,
+   "targets_before": 11,
+   "targets_after": 265,
+   "transfer_dist_cm": {
+    "median": 0.22870401947484487,
+    "p95": 0.3720728801936639,
+    "max": 0.4540540883313399
+   }
+  },
+  "lashes": {
+   "mesh_index": 0,
+   "verts": 490,
+   "targets_before": 11,
+   "targets_after": 265,
+   "transfer_dist_cm": {
+    "median": 0.15390871551442828,
+    "p95": 0.5527666551776088,
+    "max": 0.9534830166931785
+   }
+  },
+  "mask": {
+   "mesh_index": 5,
+   "verts": 1017,
+   "targets_before": 0,
+   "targets_after": 254,
+   "transfer_dist_cm": {
+    "median": 2.109416999564772,
+    "p95": 5.881335671878853,
+    "max": 7.154509486723795
+   },
+   "note": "recomputed with full head-bone-chain world transform (fix_mask.py)"
+  }
+ },
+ "dials": [
+  {
+   "target_name": "pack80_FBMSY200BodyThicker",
+   "queue_item": 80,
+   "id": "FBMSY200BodyThicker",
+   "label": "SY 200 Body Thicker",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 11740
+  },
+  {
+   "target_name": "pack80_PBMSY200AbdominalMuscles01",
+   "queue_item": 80,
+   "id": "PBMSY200AbdominalMuscles01",
+   "label": "SY 200 Abdominal Muscles 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 551
+  },
+  {
+   "target_name": "pack80_PBMSY200AbdominalMuscles02",
+   "queue_item": 80,
+   "id": "PBMSY200AbdominalMuscles02",
+   "label": "SY 200 Abdominal Muscles 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 577
+  },
+  {
+   "target_name": "pack80_PBMSY200AbsBig",
+   "queue_item": 80,
+   "id": "PBMSY200AbsBig",
+   "label": "SY 200 Abs Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 791
+  },
+  {
+   "target_name": "pack80_PBMSY200AnklesBony",
+   "queue_item": 80,
+   "id": "PBMSY200AnklesBony",
+   "label": "SY 200 Ankles Bony",
+   "min": 0,
+   "max": 1,
+   "delta_count": 194
+  },
+  {
+   "target_name": "pack80_PBMSY200AnklesThickness",
+   "queue_item": 80,
+   "id": "PBMSY200AnklesThickness",
+   "label": "SY 200 Ankles Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 534
+  },
+  {
+   "target_name": "pack80_PBMSY200Areolas",
+   "queue_item": 80,
+   "id": "PBMSY200Areolas",
+   "label": "SY 200 Areolas",
+   "min": 0,
+   "max": 1,
+   "delta_count": 654
+  },
+  {
+   "target_name": "pack80_PBMSY200ArmHeightL",
+   "queue_item": 80,
+   "id": "PBMSY200ArmHeightL",
+   "label": "SY 200 Arm Height Left",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2979
+  },
+  {
+   "target_name": "pack80_PBMSY200ArmHeightR",
+   "queue_item": 80,
+   "id": "PBMSY200ArmHeightR",
+   "label": "SY 200 Arm Height Right",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2976
+  },
+  {
+   "target_name": "pack80_PBMSY200ArmsFlabby",
+   "queue_item": 80,
+   "id": "PBMSY200ArmsFlabby",
+   "label": "SY 200 Arms Flabby",
+   "min": 0,
+   "max": 1,
+   "delta_count": 670
+  },
+  {
+   "target_name": "pack80_PBMSY200ArmsLength",
+   "queue_item": 80,
+   "id": "PBMSY200ArmsLength",
+   "label": "SY 200 Arms Length",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 4422
+  },
+  {
+   "target_name": "pack80_PBMSY200ArmsLowerBig",
+   "queue_item": 80,
+   "id": "PBMSY200ArmsLowerBig",
+   "label": "SY 200 Arms Lower Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1262
+  },
+  {
+   "target_name": "pack80_PBMSY200ArmsLowerSize",
+   "queue_item": 80,
+   "id": "PBMSY200ArmsLowerSize",
+   "label": "SY 200 Arms Lower Size",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1136
+  },
+  {
+   "target_name": "pack80_PBMSY200ArmsUpperSize",
+   "queue_item": 80,
+   "id": "PBMSY200ArmsUpperSize",
+   "label": "SY 200 Arms Upper Size",
+   "min": -1,
+   "max": 1,
+   "delta_count": 830
+  },
+  {
+   "target_name": "pack80_PBMSY200BackCurveLower",
+   "queue_item": 80,
+   "id": "PBMSY200BackCurveLower",
+   "label": "SY 200 Back Curve Lower",
+   "min": -1,
+   "max": 1,
+   "delta_count": 360
+  },
+  {
+   "target_name": "pack80_PBMSY200BackCurveUpper",
+   "queue_item": 80,
+   "id": "PBMSY200BackCurveUpper",
+   "label": "SY 200 Back Curve Upper",
+   "min": -1,
+   "max": 1,
+   "delta_count": 579
+  },
+  {
+   "target_name": "pack80_PBMSY200BackGrooveDeeper",
+   "queue_item": 80,
+   "id": "PBMSY200BackGrooveDeeper",
+   "label": "SY 200 Back Groove Deeper",
+   "min": 0,
+   "max": 1,
+   "delta_count": 683
+  },
+  {
+   "target_name": "pack80_PBMSY200BackLumpUpper",
+   "queue_item": 80,
+   "id": "PBMSY200BackLumpUpper",
+   "label": "SY 200 Back Lump Upper",
+   "min": 0,
+   "max": 1,
+   "delta_count": 582
+  },
+  {
+   "target_name": "pack80_PBMSY200BackMuscles",
+   "queue_item": 80,
+   "id": "PBMSY200BackMuscles",
+   "label": "SY 200 Back Muscles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 966
+  },
+  {
+   "target_name": "pack80_PBMSY200BackMuscles",
+   "queue_item": 80,
+   "id": "PBMSY200BackMuscles",
+   "label": "SY 200 Back Muscles Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 655
+  },
+  {
+   "target_name": "pack80_PBMSY200BackRolls",
+   "queue_item": 80,
+   "id": "PBMSY200BackRolls",
+   "label": "SY 200 Back Rolls",
+   "min": 0,
+   "max": 1,
+   "delta_count": 608
+  },
+  {
+   "target_name": "pack80_PBMSY200BellyCurve",
+   "queue_item": 80,
+   "id": "PBMSY200BellyCurve",
+   "label": "SY 200 Belly Curve",
+   "min": -1,
+   "max": 1,
+   "delta_count": 398
+  },
+  {
+   "target_name": "pack80_PBMSY200BellyRelax01",
+   "queue_item": 80,
+   "id": "PBMSY200BellyRelax01",
+   "label": "SY 200 Belly Relax 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 615
+  },
+  {
+   "target_name": "pack80_PBMSY200BellyRelax02",
+   "queue_item": 80,
+   "id": "PBMSY200BellyRelax02",
+   "label": "SY 200 Belly Relax 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 359
+  },
+  {
+   "target_name": "pack80_PBMSY200Biceps",
+   "queue_item": 80,
+   "id": "PBMSY200Biceps",
+   "label": "SY 200 Biceps",
+   "min": 0,
+   "max": 1,
+   "delta_count": 312
+  },
+  {
+   "target_name": "pack80_PBMSY200BreastSize",
+   "queue_item": 80,
+   "id": "PBMSY200BreastSize",
+   "label": "SY 200 Breast Size",
+   "min": -0.6,
+   "max": 1,
+   "delta_count": 1044
+  },
+  {
+   "target_name": "pack80_PBMSY200BreastsGone",
+   "queue_item": 80,
+   "id": "PBMSY200BreastsGone",
+   "label": "SY 200 Breasts Gone",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1077
+  },
+  {
+   "target_name": "pack80_PBMSY200BreastsHang",
+   "queue_item": 80,
+   "id": "PBMSY200BreastsHang",
+   "label": "SY 200 Breasts Hang",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1016
+  },
+  {
+   "target_name": "pack80_PBMSY200BreastsHangLarge",
+   "queue_item": 80,
+   "id": "PBMSY200BreastsHangLarge",
+   "label": "SY 200 Breasts Hang Large",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1121
+  },
+  {
+   "target_name": "pack80_PBMSY200BreastsHuge",
+   "queue_item": 80,
+   "id": "PBMSY200BreastsHuge",
+   "label": "SY 200 Breasts Huge",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1196
+  },
+  {
+   "target_name": "pack80_PBMSY200BreastsPerk",
+   "queue_item": 80,
+   "id": "PBMSY200BreastsPerk",
+   "label": "SY 200 Breasts Perk",
+   "min": 0,
+   "max": 1,
+   "delta_count": 950
+  },
+  {
+   "target_name": "pack80_PBMSY200BreastsTiny",
+   "queue_item": 80,
+   "id": "PBMSY200BreastsTiny",
+   "label": "SY 200 Breasts Tiny",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1101
+  },
+  {
+   "target_name": "pack80_PBMSY200ButtockHigherLeft",
+   "queue_item": 80,
+   "id": "PBMSY200ButtockHigherLeft",
+   "label": "SY 200 Buttock Higher Left",
+   "min": -1,
+   "max": 1,
+   "delta_count": 451
+  },
+  {
+   "target_name": "pack80_PBMSY200ButtockHigherRight",
+   "queue_item": 80,
+   "id": "PBMSY200ButtockHigherRight",
+   "label": "SY 200 Buttock Higher Right",
+   "min": -1,
+   "max": 1,
+   "delta_count": 451
+  },
+  {
+   "target_name": "pack80_PBMSY200CalfMuscles",
+   "queue_item": 80,
+   "id": "PBMSY200CalfMuscles",
+   "label": "SY 200 Calf Muscles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 756
+  },
+  {
+   "target_name": "pack80_PBMSY200LowerLegMuscles",
+   "queue_item": 80,
+   "id": "PBMSY200LowerLegMuscles",
+   "label": "SY 200 Calf Muscles Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 508
+  },
+  {
+   "target_name": "pack80_PBMSY200Cankles",
+   "queue_item": 80,
+   "id": "PBMSY200Cankles",
+   "label": "SY 200 Cankles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1030
+  },
+  {
+   "target_name": "pack80_PBMSY200ChestDepth",
+   "queue_item": 80,
+   "id": "PBMSY200ChestDepth",
+   "label": "SY 200 Chest Depth",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1946
+  },
+  {
+   "target_name": "pack80_PBMSY200ChestHollow",
+   "queue_item": 80,
+   "id": "PBMSY200ChestHollow",
+   "label": "SY 200 Chest Hollow",
+   "min": 0,
+   "max": 1,
+   "delta_count": 214
+  },
+  {
+   "target_name": "pack80_PBMSY200ChestWidth",
+   "queue_item": 80,
+   "id": "PBMSY200ChestWidth",
+   "label": "SY 200 Chest Width",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 1485
+  },
+  {
+   "target_name": "pack80_PBMSY200CollarbonesDefine",
+   "queue_item": 80,
+   "id": "PBMSY200CollarbonesDefine",
+   "label": "SY 200 Collarbones Define",
+   "min": 0,
+   "max": 1,
+   "delta_count": 585
+  },
+  {
+   "target_name": "pack80_PBMSY200CollarbonesProminent",
+   "queue_item": 80,
+   "id": "PBMSY200CollarbonesProminent",
+   "label": "SY 200 Collarbones Prominent",
+   "min": 0,
+   "max": 1,
+   "delta_count": 570
+  },
+  {
+   "target_name": "pack80_PBMSY200DefineRibs",
+   "queue_item": 80,
+   "id": "PBMSY200DefineRibs",
+   "label": "SY 200 Define Ribs",
+   "min": 0,
+   "max": 1,
+   "delta_count": 387
+  },
+  {
+   "target_name": "pack80_PBMSY200DefineSpine",
+   "queue_item": 80,
+   "id": "PBMSY200DefineSpine",
+   "label": "SY 200 Define Spine",
+   "min": 0,
+   "max": 1,
+   "delta_count": 112
+  },
+  {
+   "target_name": "pack80_PBMSY200Deltoids",
+   "queue_item": 80,
+   "id": "PBMSY200Deltoids",
+   "label": "SY 200 Deltoids",
+   "min": 0,
+   "max": 1,
+   "delta_count": 218
+  },
+  {
+   "target_name": "pack80_PBMSY200DoritoBody",
+   "queue_item": 80,
+   "id": "PBMSY200DoritoBody",
+   "label": "SY 200 Dorito Body",
+   "min": 0,
+   "max": 1,
+   "delta_count": 6427
+  },
+  {
+   "target_name": "pack80_PBMSY200ElbowsDefined",
+   "queue_item": 80,
+   "id": "PBMSY200ElbowsDefined",
+   "label": "SY 200 Elbows Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 118
+  },
+  {
+   "target_name": "pack80_PBMSY200ElbowsThickness",
+   "queue_item": 80,
+   "id": "PBMSY200ElbowsThickness",
+   "label": "SY 200 Elbows Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 456
+  },
+  {
+   "target_name": "pack80_PBMSY200FeetAthletic",
+   "queue_item": 80,
+   "id": "PBMSY200FeetAthletic",
+   "label": "SY 200 Feet Athletic",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1908
+  },
+  {
+   "target_name": "pack80_PBMSY200FeetLength",
+   "queue_item": 80,
+   "id": "PBMSY200FeetLength",
+   "label": "SY 200 Feet Length",
+   "min": -0.35,
+   "max": 1,
+   "delta_count": 1918
+  },
+  {
+   "target_name": "pack80_PBMSY200FeetWidth",
+   "queue_item": 80,
+   "id": "PBMSY200FeetWidth",
+   "label": "SY 200 Feet Width",
+   "min": -0.4,
+   "max": 1,
+   "delta_count": 1610
+  },
+  {
+   "target_name": "pack80_PBMSY200FingersLength",
+   "queue_item": 80,
+   "id": "PBMSY200FingersLength",
+   "label": "SY 200 Fingers Length",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2526
+  },
+  {
+   "target_name": "pack80_PBMSY200FingersThickness",
+   "queue_item": 80,
+   "id": "PBMSY200FingersThickness",
+   "label": "SY 200 Fingers Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2778
+  },
+  {
+   "target_name": "pack80_PBMSY200FootSizeL",
+   "queue_item": 80,
+   "id": "PBMSY200FootSizeL",
+   "label": "SY 200 Foot Size Left",
+   "min": -0.6,
+   "max": 1,
+   "delta_count": 1666
+  },
+  {
+   "target_name": "pack80_PBMSY200FootSizeR",
+   "queue_item": 80,
+   "id": "PBMSY200FootSizeR",
+   "label": "SY 200 Foot Size Right",
+   "min": -0.6,
+   "max": 1,
+   "delta_count": 1666
+  },
+  {
+   "target_name": "pack80_PBMSY200ForearmMuscles",
+   "queue_item": 80,
+   "id": "PBMSY200ForearmMuscles",
+   "label": "SY 200 Forearm Muscles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 348
+  },
+  {
+   "target_name": "pack80_PBMSY200Genitalia01",
+   "queue_item": 80,
+   "id": "PBMSY200Genitalia01",
+   "label": "SY 200 Genitalia 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 494
+  },
+  {
+   "target_name": "pack80_PBMSY200Genitalia02",
+   "queue_item": 80,
+   "id": "PBMSY200Genitalia02",
+   "label": "SY 200 Genitalia 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 527
+  },
+  {
+   "target_name": "pack80_PBMSY200GlutesApart",
+   "queue_item": 80,
+   "id": "PBMSY200GlutesApart",
+   "label": "SY 200 Glutes Apart",
+   "min": 0,
+   "max": 1,
+   "delta_count": 356
+  },
+  {
+   "target_name": "pack80_PBMSY200GlutesDefined",
+   "queue_item": 80,
+   "id": "PBMSY200GlutesDefined",
+   "label": "SY 200 Glutes Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 246
+  },
+  {
+   "target_name": "pack80_PBMSY200GlutesFat",
+   "queue_item": 80,
+   "id": "PBMSY200GlutesFat",
+   "label": "SY 200 Glutes Fat",
+   "min": 0,
+   "max": 1,
+   "delta_count": 616
+  },
+  {
+   "target_name": "pack80_PBMSY200GlutesRelax",
+   "queue_item": 80,
+   "id": "PBMSY200GlutesRelax",
+   "label": "SY 200 Glutes Relax",
+   "min": 0,
+   "max": 1,
+   "delta_count": 351
+  },
+  {
+   "target_name": "pack80_PBMSY200GlutesSize",
+   "queue_item": 80,
+   "id": "PBMSY200GlutesSize",
+   "label": "SY 200 Glutes Size",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 765
+  },
+  {
+   "target_name": "pack80_PBMSY200HandSizeL",
+   "queue_item": 80,
+   "id": "PBMSY200HandSizeL",
+   "label": "SY 200 Hand Size Left",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1767
+  },
+  {
+   "target_name": "pack80_PBMSY200HandSizeR",
+   "queue_item": 80,
+   "id": "PBMSY200HandSizeR",
+   "label": "SY 200 Hand Size Right",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1767
+  },
+  {
+   "target_name": "pack80_PBMSY200HandsTendons",
+   "queue_item": 80,
+   "id": "PBMSY200HandsTendons",
+   "label": "SY 200 Hands Tendons",
+   "min": 0,
+   "max": 1,
+   "delta_count": 212
+  },
+  {
+   "target_name": "pack80_PBMSY200HipMuscle",
+   "queue_item": 80,
+   "id": "PBMSY200HipMuscle",
+   "label": "SY 200 Hip Muscle",
+   "min": 0,
+   "max": 1,
+   "delta_count": 88
+  },
+  {
+   "target_name": "pack80_PBMSY200Hipbones",
+   "queue_item": 80,
+   "id": "PBMSY200Hipbones",
+   "label": "SY 200 Hipbones",
+   "min": 0,
+   "max": 1,
+   "delta_count": 94
+  },
+  {
+   "target_name": "pack80_PBMSY200HipsSize",
+   "queue_item": 80,
+   "id": "PBMSY200HipsSize",
+   "label": "SY 200 Hips Size",
+   "min": -2,
+   "max": 1,
+   "delta_count": 1474
+  },
+  {
+   "target_name": "pack80_PBMSY200IliacCrest",
+   "queue_item": 80,
+   "id": "PBMSY200IliacCrest",
+   "label": "SY 200 Iliac Crest",
+   "min": 0,
+   "max": 1,
+   "delta_count": 134
+  },
+  {
+   "target_name": "pack80_PBMSY200KneesBony",
+   "queue_item": 80,
+   "id": "PBMSY200KneesBony",
+   "label": "SY 200 Knees Bony",
+   "min": 0,
+   "max": 1,
+   "delta_count": 270
+  },
+  {
+   "target_name": "pack80_PBMSY200KneesThickness",
+   "queue_item": 80,
+   "id": "PBMSY200KneesThickness",
+   "label": "SY 200 Knees Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 800
+  },
+  {
+   "target_name": "pack80_PBMSY200LegShortLeft",
+   "queue_item": 80,
+   "id": "PBMSY200LegShortLeft",
+   "label": "SY 200 Leg Short Left",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2104
+  },
+  {
+   "target_name": "pack80_PBMSY200LegShortRight",
+   "queue_item": 80,
+   "id": "PBMSY200LegShortRight",
+   "label": "SY 200 Leg Short Right",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2104
+  },
+  {
+   "target_name": "pack80_PBMSY200LegsLength",
+   "queue_item": 80,
+   "id": "PBMSY200LegsLength",
+   "label": "SY 200 Legs Length",
+   "min": -0.45,
+   "max": 1,
+   "delta_count": 14170
+  },
+  {
+   "target_name": "pack80_PBMSY200LegsStraight",
+   "queue_item": 80,
+   "id": "PBMSY200LegsStraight",
+   "label": "SY 200 Legs Straight",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1856
+  },
+  {
+   "target_name": "pack80_PBMSY200LoveHandles",
+   "queue_item": 80,
+   "id": "PBMSY200LoveHandles",
+   "label": "SY 200 Love Handles",
+   "min": 0,
+   "max": 2,
+   "delta_count": 212
+  },
+  {
+   "target_name": "pack80_PBMSY200LowerLegMuscles",
+   "queue_item": 80,
+   "id": "PBMSY200LowerLegMuscles",
+   "label": "SY 200 Lower Leg Muscles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 508
+  },
+  {
+   "target_name": "pack80_PBMSY200NailsLength",
+   "queue_item": 80,
+   "id": "PBMSY200NailsLength",
+   "label": "SY 200 Nails Length",
+   "min": -0.2,
+   "max": 1,
+   "delta_count": 896
+  },
+  {
+   "target_name": "pack80_PBMSY200NailsManicured",
+   "queue_item": 80,
+   "id": "PBMSY200NailsManicured",
+   "label": "SY 200 Nails Manicured",
+   "min": 0,
+   "max": 1,
+   "delta_count": 916
+  },
+  {
+   "target_name": "pack80_PBMSY200NailsSharp",
+   "queue_item": 80,
+   "id": "PBMSY200NailsSharp",
+   "label": "SY 200 Nails Sharp",
+   "min": 0,
+   "max": 1,
+   "delta_count": 398
+  },
+  {
+   "target_name": "pack80_PBMSY200NavelBasic",
+   "queue_item": 80,
+   "id": "PBMSY200NavelBasic",
+   "label": "SY 200 Navel Basic",
+   "min": 0,
+   "max": 1,
+   "delta_count": 29
+  },
+  {
+   "target_name": "pack80_PBMSY200NavelOutie",
+   "queue_item": 80,
+   "id": "PBMSY200NavelOutie",
+   "label": "SY 200 Navel Outie",
+   "min": 0,
+   "max": 1,
+   "delta_count": 31
+  },
+  {
+   "target_name": "pack80_PBMSY200NavelPinched",
+   "queue_item": 80,
+   "id": "PBMSY200NavelPinched",
+   "label": "SY 200 Navel Pinched",
+   "min": 0,
+   "max": 1,
+   "delta_count": 29
+  },
+  {
+   "target_name": "pack80_PBMSY200NavelSlitHorizontal",
+   "queue_item": 80,
+   "id": "PBMSY200NavelSlitHorizontal",
+   "label": "SY 200 Navel Slit Horizontal",
+   "min": 0,
+   "max": 1,
+   "delta_count": 32
+  },
+  {
+   "target_name": "pack80_PBMSY200NavelSlitVertical",
+   "queue_item": 80,
+   "id": "PBMSY200NavelSlitVertical",
+   "label": "SY 200 Navel Slit Vertical",
+   "min": 0,
+   "max": 1,
+   "delta_count": 34
+  },
+  {
+   "target_name": "pack80_PBMSY200Nipples01",
+   "queue_item": 80,
+   "id": "PBMSY200Nipples01",
+   "label": "SY 200 Nipples 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 546
+  },
+  {
+   "target_name": "pack80_PBMSY200Nipples02",
+   "queue_item": 80,
+   "id": "PBMSY200Nipples02",
+   "label": "SY 200 Nipples 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 592
+  },
+  {
+   "target_name": "pack80_PBMSY200Nipples03",
+   "queue_item": 80,
+   "id": "PBMSY200Nipples03",
+   "label": "SY 200 Nipples 03",
+   "min": 0,
+   "max": 1,
+   "delta_count": 582
+  },
+  {
+   "target_name": "pack80_PBMSY200PelvicFatFront",
+   "queue_item": 80,
+   "id": "PBMSY200PelvicFatFront",
+   "label": "SY 200 Pelvic Fat Front",
+   "min": 0,
+   "max": 1,
+   "delta_count": 141
+  },
+  {
+   "target_name": "pack80_PBMSY200Ribcage",
+   "queue_item": 80,
+   "id": "PBMSY200Ribcage",
+   "label": "SY 200 Ribcage",
+   "min": 0,
+   "max": 1,
+   "delta_count": 443
+  },
+  {
+   "target_name": "pack80_PBMSY200SharpShoulderblades",
+   "queue_item": 80,
+   "id": "PBMSY200SharpShoulderblades",
+   "label": "SY 200 Sharp Shoulderblades",
+   "min": 0,
+   "max": 1,
+   "delta_count": 245
+  },
+  {
+   "target_name": "pack80_PBMSY200ShinsThickness",
+   "queue_item": 80,
+   "id": "PBMSY200ShinsThickness",
+   "label": "SY 200 Shins Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1142
+  },
+  {
+   "target_name": "pack80_PBMSY200ShouldersWidth",
+   "queue_item": 80,
+   "id": "PBMSY200ShouldersWidth",
+   "label": "SY 200 Shoulders Width",
+   "min": -0.6,
+   "max": 1,
+   "delta_count": 5416
+  },
+  {
+   "target_name": "pack80_PBMSY200SpareTire",
+   "queue_item": 80,
+   "id": "PBMSY200SpareTire",
+   "label": "SY 200 Spare Tire",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1098
+  },
+  {
+   "target_name": "pack80_PBMSY200SpineScoliosisL",
+   "queue_item": 80,
+   "id": "PBMSY200SpineScoliosisL",
+   "label": "SY 200 Spine Scoliosis Left",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1271
+  },
+  {
+   "target_name": "pack80_PBMSY200SpineScoliosisR",
+   "queue_item": 80,
+   "id": "PBMSY200SpineScoliosisR",
+   "label": "SY 200 Spine Scoliosis Right",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1270
+  },
+  {
+   "target_name": "pack80_PBMSY200ThighMuscles",
+   "queue_item": 80,
+   "id": "PBMSY200ThighMuscles",
+   "label": "SY 200 Thigh Muscles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 696
+  },
+  {
+   "target_name": "pack80_PBMSY200ThighMusclesBig",
+   "queue_item": 80,
+   "id": "PBMSY200ThighMusclesBig",
+   "label": "SY 200 Thigh Muscles Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 810
+  },
+  {
+   "target_name": "pack80_PBMSY200ThighsFat",
+   "queue_item": 80,
+   "id": "PBMSY200ThighsFat",
+   "label": "SY 200 Thighs Fat",
+   "min": 0,
+   "max": 1,
+   "delta_count": 764
+  },
+  {
+   "target_name": "pack80_PBMSY200ThighsThickness",
+   "queue_item": 80,
+   "id": "PBMSY200ThighsThickness",
+   "label": "SY 200 Thighs Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1291
+  },
+  {
+   "target_name": "pack80_PBMSY200TorsoLength",
+   "queue_item": 80,
+   "id": "PBMSY200TorsoLength",
+   "label": "SY 200 Torso Length",
+   "min": -1,
+   "max": 1,
+   "delta_count": 12368
+  },
+  {
+   "target_name": "pack80_PBMSY200Trapezius",
+   "queue_item": 80,
+   "id": "PBMSY200Trapezius",
+   "label": "SY 200 Trapezius",
+   "min": 0,
+   "max": 1,
+   "delta_count": 692
+  },
+  {
+   "target_name": "pack80_PBMSY200TrapsBig",
+   "queue_item": 80,
+   "id": "PBMSY200TrapsBig",
+   "label": "SY 200 Traps Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 817
+  },
+  {
+   "target_name": "pack80_PBMSY200Triceps",
+   "queue_item": 80,
+   "id": "PBMSY200Triceps",
+   "label": "SY 200 Triceps",
+   "min": 0,
+   "max": 1,
+   "delta_count": 516
+  },
+  {
+   "target_name": "pack80_PBMSY200UpperArmsBig",
+   "queue_item": 80,
+   "id": "PBMSY200UpperArmsBig",
+   "label": "SY 200 Upper Arms Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1138
+  },
+  {
+   "target_name": "pack80_PBMSY200WaistWidthFrontBack",
+   "queue_item": 80,
+   "id": "PBMSY200WaistWidthFrontBack",
+   "label": "SY 200 Waist Width Front Back",
+   "min": -1,
+   "max": 1.5,
+   "delta_count": 1128
+  },
+  {
+   "target_name": "pack80_PBMSY200WaistWidthSides",
+   "queue_item": 80,
+   "id": "PBMSY200WaistWidthSides",
+   "label": "SY 200 Waist Width Sides",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1004
+  },
+  {
+   "target_name": "pack80_PBMSY200WristsThickness",
+   "queue_item": 80,
+   "id": "PBMSY200WristsThickness",
+   "label": "SY 200 Wrists Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 744
+  },
+  {
+   "target_name": "pack80_PHMSY200AdamsApple",
+   "queue_item": 80,
+   "id": "PHMSY200AdamsApple",
+   "label": "SY 200 Adams Apple",
+   "min": 0,
+   "max": 1,
+   "delta_count": 35
+  },
+  {
+   "target_name": "pack80_PHMSY200BrowHeavy",
+   "queue_item": 80,
+   "id": "PHMSY200BrowHeavy",
+   "label": "SY 200 Brow Heavy",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 248
+  },
+  {
+   "target_name": "pack80_PHMSY200BrowLines",
+   "queue_item": 80,
+   "id": "PHMSY200BrowLines",
+   "label": "SY 200 Brow Lines",
+   "min": 0,
+   "max": 1,
+   "delta_count": 72
+  },
+  {
+   "target_name": "pack80_PHMSY200BrowLower",
+   "queue_item": 80,
+   "id": "PHMSY200BrowLower",
+   "label": "SY 200 Brow Lower",
+   "min": -1,
+   "max": 1,
+   "delta_count": 238
+  },
+  {
+   "target_name": "pack80_PHMSY200CaulflowerEars",
+   "queue_item": 80,
+   "id": "PHMSY200CaulflowerEars",
+   "label": "SY 200 Cauliflower Ears",
+   "min": 0,
+   "max": 1,
+   "delta_count": 165
+  },
+  {
+   "target_name": "pack80_PHMSY200CheekbonesHigh",
+   "queue_item": 80,
+   "id": "PHMSY200CheekbonesHigh",
+   "label": "SY 200 Cheekbones High",
+   "min": -0.25,
+   "max": 1,
+   "delta_count": 346
+  },
+  {
+   "target_name": "pack80_PHMSY200CheeksHollow",
+   "queue_item": 80,
+   "id": "PHMSY200CheeksHollow",
+   "label": "SY 200 Cheeks Hollow",
+   "min": 0,
+   "max": 1,
+   "delta_count": 104
+  },
+  {
+   "target_name": "pack80_PHMSY200CheeksJowls",
+   "queue_item": 80,
+   "id": "PHMSY200CheeksJowls",
+   "label": "SY 200 Cheeks Jowls",
+   "min": 0,
+   "max": 1,
+   "delta_count": 90
+  },
+  {
+   "target_name": "pack80_PHMSY200CheeksRound",
+   "queue_item": 80,
+   "id": "PHMSY200CheeksRound",
+   "label": "SY 200 Cheeks Round",
+   "min": -1,
+   "max": 1,
+   "delta_count": 258
+  },
+  {
+   "target_name": "pack80_PHMSY200ChinCleft",
+   "queue_item": 80,
+   "id": "PHMSY200ChinCleft",
+   "label": "SY 200 Chin Cleft",
+   "min": 0,
+   "max": 1,
+   "delta_count": 22
+  },
+  {
+   "target_name": "pack80_PHMSY200ChinForward",
+   "queue_item": 80,
+   "id": "PHMSY200ChinForward",
+   "label": "SY 200 Chin Forward",
+   "min": 0,
+   "max": 1,
+   "delta_count": 134
+  },
+  {
+   "target_name": "pack80_PHMSY200ChinLengthVertical",
+   "queue_item": 80,
+   "id": "PHMSY200ChinLengthVertical",
+   "label": "SY 200 Chin Length Vertical",
+   "min": 0,
+   "max": 1,
+   "delta_count": 134
+  },
+  {
+   "target_name": "pack80_PHMSY200ChinSoften01",
+   "queue_item": 80,
+   "id": "PHMSY200ChinSoften01",
+   "label": "SY 200 Chin Soften 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 89
+  },
+  {
+   "target_name": "pack80_PHMSY200ChinSoften02",
+   "queue_item": 80,
+   "id": "PHMSY200ChinSoften02",
+   "label": "SY 200 Chin Soften 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 159
+  },
+  {
+   "target_name": "pack80_PHMSY200ChinWidth",
+   "queue_item": 80,
+   "id": "PHMSY200ChinWidth",
+   "label": "SY 200 Chin Width",
+   "min": -1,
+   "max": 1,
+   "delta_count": 126
+  },
+  {
+   "target_name": "pack80_PHMSY200EarHigherL",
+   "queue_item": 80,
+   "id": "PHMSY200EarHigherL",
+   "label": "SY 200 Ear Higher Left",
+   "min": -1,
+   "max": 1,
+   "delta_count": 360
+  },
+  {
+   "target_name": "pack80_PHMSY200EarHigherR",
+   "queue_item": 80,
+   "id": "PHMSY200EarHigherR",
+   "label": "SY 200 Ear Higher Right",
+   "min": -1,
+   "max": 1,
+   "delta_count": 465
+  },
+  {
+   "target_name": "pack80_PHMSY200EarlobesLong",
+   "queue_item": 80,
+   "id": "PHMSY200EarlobesLong",
+   "label": "SY 200 Earlobes Long",
+   "min": -1,
+   "max": 1,
+   "delta_count": 60
+  },
+  {
+   "target_name": "pack80_PHMSY200EarsElf",
+   "queue_item": 80,
+   "id": "PHMSY200EarsElf",
+   "label": "SY 200 Ears Elf",
+   "min": 0,
+   "max": 1,
+   "delta_count": 140
+  },
+  {
+   "target_name": "pack80_PHMSY200EarsForward",
+   "queue_item": 80,
+   "id": "PHMSY200EarsForward",
+   "label": "SY 200 Ears Forward",
+   "min": -1,
+   "max": 1,
+   "delta_count": 456
+  },
+  {
+   "target_name": "pack80_PHMSY200EarsGone",
+   "queue_item": 80,
+   "id": "PHMSY200EarsGone",
+   "label": "SY 200 Ears Gone",
+   "min": 0,
+   "max": 1,
+   "delta_count": 512
+  },
+  {
+   "target_name": "pack80_PHMSY200EarsSize",
+   "queue_item": 80,
+   "id": "PHMSY200EarsSize",
+   "label": "SY 200 Ears Size",
+   "min": -1,
+   "max": 1,
+   "delta_count": 578
+  },
+  {
+   "target_name": "pack80_PHMSY200EyeInnerFold",
+   "queue_item": 80,
+   "id": "PHMSY200EyeInnerFold",
+   "label": "SY 200 Eye Inner Fold",
+   "min": 0,
+   "max": 1,
+   "delta_count": 286
+  },
+  {
+   "target_name": "pack80_PHMSY200EyeLines",
+   "queue_item": 80,
+   "id": "PHMSY200EyeLines",
+   "label": "SY 200 Eye Lines",
+   "min": 0,
+   "max": 1,
+   "delta_count": 106
+  },
+  {
+   "target_name": "pack80_PHMSY200EyeSize",
+   "queue_item": 80,
+   "id": "PHMSY200EyeSize",
+   "label": "SY 200 Eye Size",
+   "min": -0.7,
+   "max": 1,
+   "delta_count": 1460
+  },
+  {
+   "target_name": "pack80_PHMSY200EyeTilt",
+   "queue_item": 80,
+   "id": "PHMSY200EyeTilt",
+   "label": "SY 200 Eye Tilt",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1384
+  },
+  {
+   "target_name": "pack80_PHMSY200EyesDepth",
+   "queue_item": 80,
+   "id": "PHMSY200EyesDepth",
+   "label": "SY 200 Eyes Depth",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 1322
+  },
+  {
+   "target_name": "pack80_PHMSY200EyesInnerUpDown",
+   "queue_item": 80,
+   "id": "PHMSY200EyesInnerUpDown",
+   "label": "SY 200 Eyes Inner Up Down",
+   "min": -1,
+   "max": 1,
+   "delta_count": 232
+  },
+  {
+   "target_name": "pack80_PHMSY200EyesLength",
+   "queue_item": 80,
+   "id": "PHMSY200EyesLength",
+   "label": "SY 200 Eyes Length",
+   "min": -0.45,
+   "max": 1,
+   "delta_count": 1339
+  },
+  {
+   "target_name": "pack80_PHMSY200EyesOuterUpDown",
+   "queue_item": 80,
+   "id": "PHMSY200EyesOuterUpDown",
+   "label": "SY 200 Eyes Outer Up Down",
+   "min": -1,
+   "max": 1,
+   "delta_count": 172
+  },
+  {
+   "target_name": "pack80_PHMSY200EyesTired",
+   "queue_item": 80,
+   "id": "PHMSY200EyesTired",
+   "label": "SY 200 Eyes Tired",
+   "min": 0,
+   "max": 1,
+   "delta_count": 82
+  },
+  {
+   "target_name": "pack80_PHMSY200FaceConcave",
+   "queue_item": 80,
+   "id": "PHMSY200FaceConcave",
+   "label": "SY 200 Face Concave",
+   "min": 0,
+   "max": 1,
+   "delta_count": 882
+  },
+  {
+   "target_name": "pack80_PHMSY200FaceConvex",
+   "queue_item": 80,
+   "id": "PHMSY200FaceConvex",
+   "label": "SY 200 Face Convex",
+   "min": 0,
+   "max": 1,
+   "delta_count": 793
+  },
+  {
+   "target_name": "pack80_PHMSY200FacialAsymmetryLeft",
+   "queue_item": 80,
+   "id": "PHMSY200FacialAsymmetryLeft",
+   "label": "SY 200 Facial Asymmetry Left",
+   "min": -1,
+   "max": 1,
+   "delta_count": 771
+  },
+  {
+   "target_name": "pack80_PHMSY200FacialAsymmetryRight",
+   "queue_item": 80,
+   "id": "PHMSY200FacialAsymmetryRight",
+   "label": "SY 200 Facial Asymmetry Right",
+   "min": -1,
+   "max": 1,
+   "delta_count": 771
+  },
+  {
+   "target_name": "pack80_PHMSY200ForeheadRounded",
+   "queue_item": 80,
+   "id": "PHMSY200ForeheadRounded",
+   "label": "SY 200 Forehead Rounded",
+   "min": -1,
+   "max": 1,
+   "delta_count": 402
+  },
+  {
+   "target_name": "pack80_PHMSY200FullFaceShape01",
+   "queue_item": 80,
+   "id": "PHMSY200FullFaceShape01",
+   "label": "SY 200 Full Face Shape 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 515
+  },
+  {
+   "target_name": "pack80_PHMSY200FullFaceShape02",
+   "queue_item": 80,
+   "id": "PHMSY200FullFaceShape02",
+   "label": "SY 200 Full Face Shape 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 845
+  },
+  {
+   "target_name": "pack80_PHMSY200FullFaceShape03",
+   "queue_item": 80,
+   "id": "PHMSY200FullFaceShape03",
+   "label": "SY 200 Full Face Shape 03",
+   "min": 0,
+   "max": 1,
+   "delta_count": 248
+  },
+  {
+   "target_name": "pack80_PHMSY200FullFaceShape04",
+   "queue_item": 80,
+   "id": "PHMSY200FullFaceShape04",
+   "label": "SY 200 Full Face Shape 04",
+   "min": 0,
+   "max": 1,
+   "delta_count": 644
+  },
+  {
+   "target_name": "pack80_PHMSY200FullFaceShape05",
+   "queue_item": 80,
+   "id": "PHMSY200FullFaceShape05",
+   "label": "SY 200 Full Face Shape 05",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2479
+  },
+  {
+   "target_name": "pack80_PHMSY200HeadSize",
+   "queue_item": 80,
+   "id": "PHMSY200HeadSize",
+   "label": "SY 200 Head Size",
+   "min": -0.6,
+   "max": 1,
+   "delta_count": 5624
+  },
+  {
+   "target_name": "pack80_PHMSY200HeadWidth",
+   "queue_item": 80,
+   "id": "PHMSY200HeadWidth",
+   "label": "SY 200 Head Width",
+   "min": -1,
+   "max": 1,
+   "delta_count": 5489
+  },
+  {
+   "target_name": "pack80_PHMSY200JawNarrow",
+   "queue_item": 80,
+   "id": "PHMSY200JawNarrow",
+   "label": "SY 200 Jaw Narrow",
+   "min": -1,
+   "max": 1,
+   "delta_count": 613
+  },
+  {
+   "target_name": "pack80_PHMSY200JawSharpness",
+   "queue_item": 80,
+   "id": "PHMSY200JawSharpness",
+   "label": "SY 200 Jaw Sharpness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 126
+  },
+  {
+   "target_name": "pack80_PHMSY200JawUnderneath",
+   "queue_item": 80,
+   "id": "PHMSY200JawUnderneath",
+   "label": "SY 200 Jaw Underneath",
+   "min": -1,
+   "max": 1,
+   "delta_count": 96
+  },
+  {
+   "target_name": "pack80_PHMSY200JawWidthAll",
+   "queue_item": 80,
+   "id": "PHMSY200JawWidthAll",
+   "label": "SY 200 Jaw Width All",
+   "min": -1,
+   "max": 1,
+   "delta_count": 296
+  },
+  {
+   "target_name": "pack80_PHMSY200JawWidthCorners",
+   "queue_item": 80,
+   "id": "PHMSY200JawWidthCorners",
+   "label": "SY 200 Jaw Width Corners",
+   "min": 0,
+   "max": 1,
+   "delta_count": 196
+  },
+  {
+   "target_name": "pack80_PHMSY200LaughLines",
+   "queue_item": 80,
+   "id": "PHMSY200LaughLines",
+   "label": "SY 200 Laugh Lines",
+   "min": 0,
+   "max": 1,
+   "delta_count": 62
+  },
+  {
+   "target_name": "pack80_PHMSY200LipLowerArch",
+   "queue_item": 80,
+   "id": "PHMSY200LipLowerArch",
+   "label": "SY 200 Lip Lower Arch",
+   "min": -1,
+   "max": 1,
+   "delta_count": 100
+  },
+  {
+   "target_name": "pack80_PHMSY200LipLowerCenter",
+   "queue_item": 80,
+   "id": "PHMSY200LipLowerCenter",
+   "label": "SY 200 Lip Lower Center",
+   "min": 0,
+   "max": 1,
+   "delta_count": 14
+  },
+  {
+   "target_name": "pack80_PHMSY200LipLowerCleft",
+   "queue_item": 80,
+   "id": "PHMSY200LipLowerCleft",
+   "label": "SY 200 Lip Lower Cleft",
+   "min": 0,
+   "max": 1,
+   "delta_count": 13
+  },
+  {
+   "target_name": "pack80_PHMSY200LipPeaks",
+   "queue_item": 80,
+   "id": "PHMSY200LipPeaks",
+   "label": "SY 200 Lip Peaks",
+   "min": 0,
+   "max": 1,
+   "delta_count": 27
+  },
+  {
+   "target_name": "pack80_PHMSY200LipSizeLower",
+   "queue_item": 80,
+   "id": "PHMSY200LipSizeLower",
+   "label": "SY 200 Lip Size Lower",
+   "min": -1,
+   "max": 1,
+   "delta_count": 149
+  },
+  {
+   "target_name": "pack80_PHMSY200LipSizeUpper",
+   "queue_item": 80,
+   "id": "PHMSY200LipSizeUpper",
+   "label": "SY 200 Lip Size Upper",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 117
+  },
+  {
+   "target_name": "pack80_PHMSY200LipUpperArch",
+   "queue_item": 80,
+   "id": "PHMSY200LipUpperArch",
+   "label": "SY 200 Lip Upper Arch",
+   "min": -1,
+   "max": 1,
+   "delta_count": 62
+  },
+  {
+   "target_name": "pack80_PHMSY200LipUpperSmooth",
+   "queue_item": 80,
+   "id": "PHMSY200LipUpperSmooth",
+   "label": "SY 200 Lip Upper Smooth",
+   "min": 0,
+   "max": 1,
+   "delta_count": 32
+  },
+  {
+   "target_name": "pack80_PHMSY200MouthHeightLeft",
+   "queue_item": 80,
+   "id": "PHMSY200MouthHeightLeft",
+   "label": "SY 200 Mouth Height Left",
+   "min": -1,
+   "max": 1,
+   "delta_count": 231
+  },
+  {
+   "target_name": "pack80_PHMSY200MouthHeightRight",
+   "queue_item": 80,
+   "id": "PHMSY200MouthHeightRight",
+   "label": "SY 200 Mouth Height Right",
+   "min": -1,
+   "max": 1,
+   "delta_count": 237
+  },
+  {
+   "target_name": "pack80_PHMSY200MouthSize",
+   "queue_item": 80,
+   "id": "PHMSY200MouthSize",
+   "label": "SY 200 Mouth Size",
+   "min": -1,
+   "max": 1,
+   "delta_count": 315
+  },
+  {
+   "target_name": "pack80_PHMSY200NeckWattles",
+   "queue_item": 80,
+   "id": "PHMSY200NeckWattles",
+   "label": "SY 200 Neck Wattles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 639
+  },
+  {
+   "target_name": "pack80_PHMSY200NeckWidth",
+   "queue_item": 80,
+   "id": "PHMSY200NeckWidth",
+   "label": "SY 200 Neck Width",
+   "min": -1,
+   "max": 1,
+   "delta_count": 303
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseArchInward",
+   "queue_item": 80,
+   "id": "PHMSY200NoseArchInward",
+   "label": "SY 200 Nose Arch Inward",
+   "min": 0,
+   "max": 1,
+   "delta_count": 131
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseArchOutward",
+   "queue_item": 80,
+   "id": "PHMSY200NoseArchOutward",
+   "label": "SY 200 Nose Arch Outward",
+   "min": 0,
+   "max": 1,
+   "delta_count": 131
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseBulbous",
+   "queue_item": 80,
+   "id": "PHMSY200NoseBulbous",
+   "label": "SY 200 Nose Bulbous",
+   "min": 0,
+   "max": 1,
+   "delta_count": 178
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseCrooked01Left",
+   "queue_item": 80,
+   "id": "PHMSY200NoseCrooked01Left",
+   "label": "SY 200 Nose Crooked 01 Left",
+   "min": 0,
+   "max": 1,
+   "delta_count": 273
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseCrooked01Right",
+   "queue_item": 80,
+   "id": "PHMSY200NoseCrooked01Right",
+   "label": "SY 200 Nose Crooked 01 Right",
+   "min": 0,
+   "max": 1,
+   "delta_count": 290
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseCrooked02Left",
+   "queue_item": 80,
+   "id": "PHMSY200NoseCrooked02Left",
+   "label": "SY 200 Nose Crooked 02 Left",
+   "min": 0,
+   "max": 1,
+   "delta_count": 90
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseCrooked02Right",
+   "queue_item": 80,
+   "id": "PHMSY200NoseCrooked02Right",
+   "label": "SY 200 Nose Crooked 02 Right",
+   "min": 0,
+   "max": 1,
+   "delta_count": 90
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseCrookedCenter",
+   "queue_item": 80,
+   "id": "PHMSY200NoseCrookedCenter",
+   "label": "SY 200 Nose Crooked Center",
+   "min": 0,
+   "max": 1,
+   "delta_count": 29
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseLengthAll",
+   "queue_item": 80,
+   "id": "PHMSY200NoseLengthAll",
+   "label": "SY 200 Nose Length All",
+   "min": -1,
+   "max": 1,
+   "delta_count": 308
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseLengthTip",
+   "queue_item": 80,
+   "id": "PHMSY200NoseLengthTip",
+   "label": "SY 200 Nose Length Tip",
+   "min": -0.7,
+   "max": 1,
+   "delta_count": 161
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseSeptumHeight",
+   "queue_item": 80,
+   "id": "PHMSY200NoseSeptumHeight",
+   "label": "SY 200 Nose Septum Height",
+   "min": -1,
+   "max": 1,
+   "delta_count": 102
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseShortVertical",
+   "queue_item": 80,
+   "id": "PHMSY200NoseShortVertical",
+   "label": "SY 200 Nose Short Vertical",
+   "min": -1,
+   "max": 1,
+   "delta_count": 330
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseTipDown",
+   "queue_item": 80,
+   "id": "PHMSY200NoseTipDown",
+   "label": "SY 200 Nose Tip Down",
+   "min": 0,
+   "max": 1,
+   "delta_count": 161
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseTipUp",
+   "queue_item": 80,
+   "id": "PHMSY200NoseTipUp",
+   "label": "SY 200 Nose Tip Up",
+   "min": 0,
+   "max": 1,
+   "delta_count": 163
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseWidthAll",
+   "queue_item": 80,
+   "id": "PHMSY200NoseWidthAll",
+   "label": "SY 200 Nose Width All",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 498
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseWidthBetweenEyes",
+   "queue_item": 80,
+   "id": "PHMSY200NoseWidthBetweenEyes",
+   "label": "SY 200 Nose Width Between Eyes",
+   "min": -1,
+   "max": 1,
+   "delta_count": 154
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseWidthBridgeAll",
+   "queue_item": 80,
+   "id": "PHMSY200NoseWidthBridgeAll",
+   "label": "SY 200 Nose Width Bridge All",
+   "min": -1,
+   "max": 1,
+   "delta_count": 92
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseWidthBridgeCenter",
+   "queue_item": 80,
+   "id": "PHMSY200NoseWidthBridgeCenter",
+   "label": "SY 200 Nose Width Bridge Center",
+   "min": -1,
+   "max": 1,
+   "delta_count": 34
+  },
+  {
+   "target_name": "pack80_PHMSY200NoseWidthLower",
+   "queue_item": 80,
+   "id": "PHMSY200NoseWidthLower",
+   "label": "SY 200 Nose Width Lower",
+   "min": -1,
+   "max": 1,
+   "delta_count": 248
+  },
+  {
+   "target_name": "pack80_PHMSY200NostrilsFlat",
+   "queue_item": 80,
+   "id": "PHMSY200NostrilsFlat",
+   "label": "SY 200 Nostrils Flat",
+   "min": 0,
+   "max": 1,
+   "delta_count": 227
+  },
+  {
+   "target_name": "pack80_PHMSY200PhiltrumDepth",
+   "queue_item": 80,
+   "id": "PHMSY200PhiltrumDepth",
+   "label": "SY 200 Philtrum Depth",
+   "min": 0,
+   "max": 1,
+   "delta_count": 36
+  },
+  {
+   "target_name": "pack80_PHMSY200TemplesDepth",
+   "queue_item": 80,
+   "id": "PHMSY200TemplesDepth",
+   "label": "SY 200 Temples Depth",
+   "min": 0,
+   "max": 1,
+   "delta_count": 76
+  },
+  {
+   "target_name": "pack60_BrowsD_L",
+   "queue_item": 60,
+   "id": "BrowsD_L",
+   "label": "BrowsD_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 518
+  },
+  {
+   "target_name": "pack60_BrowsD_R",
+   "queue_item": 60,
+   "id": "BrowsD_R",
+   "label": "BrowsD_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 518
+  },
+  {
+   "target_name": "pack60_BrowsU_C",
+   "queue_item": 60,
+   "id": "BrowsU_C",
+   "label": "BrowsU_C",
+   "min": 0,
+   "max": 1,
+   "delta_count": 608
+  },
+  {
+   "target_name": "pack60_BrowsU_L",
+   "queue_item": 60,
+   "id": "BrowsU_L",
+   "label": "BrowsU_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 494
+  },
+  {
+   "target_name": "pack60_BrowsU_R",
+   "queue_item": 60,
+   "id": "BrowsU_R",
+   "label": "BrowsU_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 494
+  },
+  {
+   "target_name": "pack60_CheekSquint_L",
+   "queue_item": 60,
+   "id": "CheekSquint_L",
+   "label": "CheekSquint_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1894
+  },
+  {
+   "target_name": "pack60_CheekSquint_R",
+   "queue_item": 60,
+   "id": "CheekSquint_R",
+   "label": "CheekSquint_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1559
+  },
+  {
+   "target_name": "pack60_ChinLowerRaise",
+   "queue_item": 60,
+   "id": "ChinLowerRaise",
+   "label": "ChinLowerRaise",
+   "min": 0,
+   "max": 1,
+   "delta_count": 863
+  },
+  {
+   "target_name": "pack60_ChinUpperRaise",
+   "queue_item": 60,
+   "id": "ChinUpperRaise",
+   "label": "ChinUpperRaise",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1787
+  },
+  {
+   "target_name": "pack60_EyeBlink_L",
+   "queue_item": 60,
+   "id": "EyeBlink_L",
+   "label": "EyeBlink_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 484
+  },
+  {
+   "target_name": "pack60_EyeBlink_R",
+   "queue_item": 60,
+   "id": "EyeBlink_R",
+   "label": "EyeBlink_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 483
+  },
+  {
+   "target_name": "pack60_EyeDown_L",
+   "queue_item": 60,
+   "id": "EyeDown_L",
+   "label": "EyeDown_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 481
+  },
+  {
+   "target_name": "pack60_EyeDown_R",
+   "queue_item": 60,
+   "id": "EyeDown_R",
+   "label": "EyeDown_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 481
+  },
+  {
+   "target_name": "pack60_EyeIn_L",
+   "queue_item": 60,
+   "id": "EyeIn_L",
+   "label": "EyeIn_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 530
+  },
+  {
+   "target_name": "pack60_EyeIn_R",
+   "queue_item": 60,
+   "id": "EyeIn_R",
+   "label": "EyeIn_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 645
+  },
+  {
+   "target_name": "pack60_EyeOpen_L",
+   "queue_item": 60,
+   "id": "EyeOpen_L",
+   "label": "EyeOpen_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 435
+  },
+  {
+   "target_name": "pack60_EyeOpen_R",
+   "queue_item": 60,
+   "id": "EyeOpen_R",
+   "label": "EyeOpen_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 436
+  },
+  {
+   "target_name": "pack60_EyeOut_L",
+   "queue_item": 60,
+   "id": "EyeOut_L",
+   "label": "EyeOut_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 524
+  },
+  {
+   "target_name": "pack60_EyeOut_R",
+   "queue_item": 60,
+   "id": "EyeOut_R",
+   "label": "EyeOut_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 548
+  },
+  {
+   "target_name": "pack60_EyeSquint_L",
+   "queue_item": 60,
+   "id": "EyeSquint_L",
+   "label": "EyeSquint_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 484
+  },
+  {
+   "target_name": "pack60_EyeSquint_R",
+   "queue_item": 60,
+   "id": "EyeSquint_R",
+   "label": "EyeSquint_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 487
+  },
+  {
+   "target_name": "pack60_EyeUp_L",
+   "queue_item": 60,
+   "id": "EyeUp_L",
+   "label": "EyeUp_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 505
+  },
+  {
+   "target_name": "pack60_EyeUp_R",
+   "queue_item": 60,
+   "id": "EyeUp_R",
+   "label": "EyeUp_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 516
+  },
+  {
+   "target_name": "pack60_JawChew",
+   "queue_item": 60,
+   "id": "JawChew",
+   "label": "JawChew",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1234
+  },
+  {
+   "target_name": "pack60_JawFwd",
+   "queue_item": 60,
+   "id": "JawFwd",
+   "label": "JawFwd",
+   "min": 0,
+   "max": 1,
+   "delta_count": 884
+  },
+  {
+   "target_name": "pack60_JawLeft",
+   "queue_item": 60,
+   "id": "JawLeft",
+   "label": "JawLeft",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1112
+  },
+  {
+   "target_name": "pack60_JawOpen",
+   "queue_item": 60,
+   "id": "JawOpen",
+   "label": "JawOpen",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2288
+  },
+  {
+   "target_name": "pack60_JawRight",
+   "queue_item": 60,
+   "id": "JawRight",
+   "label": "JawRight",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1115
+  },
+  {
+   "target_name": "pack60_LipsFunnel",
+   "queue_item": 60,
+   "id": "LipsFunnel",
+   "label": "LipsFunnel",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1353
+  },
+  {
+   "target_name": "pack60_LipsLowerClose",
+   "queue_item": 60,
+   "id": "LipsLowerClose",
+   "label": "LipsLowerClose",
+   "min": 0,
+   "max": 1,
+   "delta_count": 731
+  },
+  {
+   "target_name": "pack60_LipsLowerDown",
+   "queue_item": 60,
+   "id": "LipsLowerDown",
+   "label": "LipsLowerDown",
+   "min": 0,
+   "max": 1,
+   "delta_count": 675
+  },
+  {
+   "target_name": "pack60_LipsLowerDown_L",
+   "queue_item": 60,
+   "id": "LipsLowerDown_L",
+   "label": "LipsLowerDown_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 234
+  },
+  {
+   "target_name": "pack60_LipsLowerDown_R",
+   "queue_item": 60,
+   "id": "LipsLowerDown_R",
+   "label": "LipsLowerDown_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 234
+  },
+  {
+   "target_name": "pack60_LipsLowerOpen",
+   "queue_item": 60,
+   "id": "LipsLowerOpen",
+   "label": "LipsLowerOpen",
+   "min": 0,
+   "max": 1,
+   "delta_count": 675
+  },
+  {
+   "target_name": "pack60_LipsPucker",
+   "queue_item": 60,
+   "id": "LipsPucker",
+   "label": "LipsPucker",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2035
+  },
+  {
+   "target_name": "pack60_LipsStretch_L",
+   "queue_item": 60,
+   "id": "LipsStretch_L",
+   "label": "LipsStretch_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1977
+  },
+  {
+   "target_name": "pack60_LipsStretch_R",
+   "queue_item": 60,
+   "id": "LipsStretch_R",
+   "label": "LipsStretch_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1383
+  },
+  {
+   "target_name": "pack60_LipsTogether",
+   "queue_item": 60,
+   "id": "LipsTogether",
+   "label": "LipsTogether",
+   "min": 0,
+   "max": 1,
+   "delta_count": 569
+  },
+  {
+   "target_name": "pack60_LipsUpperClose",
+   "queue_item": 60,
+   "id": "LipsUpperClose",
+   "label": "LipsUpperClose",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2046
+  },
+  {
+   "target_name": "pack60_LipsUpperOpen",
+   "queue_item": 60,
+   "id": "LipsUpperOpen",
+   "label": "LipsUpperOpen",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1291
+  },
+  {
+   "target_name": "pack60_LipsUpperUp",
+   "queue_item": 60,
+   "id": "LipsUpperUp",
+   "label": "LipsUpperUp",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1283
+  },
+  {
+   "target_name": "pack60_LipsUpperUp_L",
+   "queue_item": 60,
+   "id": "LipsUpperUp_L",
+   "label": "LipsUpperUp_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 324
+  },
+  {
+   "target_name": "pack60_LipsUpperUp_R",
+   "queue_item": 60,
+   "id": "LipsUpperUp_R",
+   "label": "LipsUpperUp_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 324
+  },
+  {
+   "target_name": "pack60_MouthDimple_L",
+   "queue_item": 60,
+   "id": "MouthDimple_L",
+   "label": "MouthDimple_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2029
+  },
+  {
+   "target_name": "pack60_MouthDimple_R",
+   "queue_item": 60,
+   "id": "MouthDimple_R",
+   "label": "MouthDimple_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2030
+  },
+  {
+   "target_name": "pack60_MouthFrown_L",
+   "queue_item": 60,
+   "id": "MouthFrown_L",
+   "label": "MouthFrown_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2009
+  },
+  {
+   "target_name": "pack60_MouthFrown_R",
+   "queue_item": 60,
+   "id": "MouthFrown_R",
+   "label": "MouthFrown_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2010
+  },
+  {
+   "target_name": "pack60_MouthLeft",
+   "queue_item": 60,
+   "id": "MouthLeft",
+   "label": "MouthLeft",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1338
+  },
+  {
+   "target_name": "pack60_MouthPress_L",
+   "queue_item": 60,
+   "id": "MouthPress_L",
+   "label": "MouthPress_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 613
+  },
+  {
+   "target_name": "pack60_MouthPress_R",
+   "queue_item": 60,
+   "id": "MouthPress_R",
+   "label": "MouthPress_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 613
+  },
+  {
+   "target_name": "pack60_MouthRight",
+   "queue_item": 60,
+   "id": "MouthRight",
+   "label": "MouthRight",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1338
+  },
+  {
+   "target_name": "pack60_MouthSmile_L",
+   "queue_item": 60,
+   "id": "MouthSmile_L",
+   "label": "MouthSmile_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2017
+  },
+  {
+   "target_name": "pack60_MouthSmile_R",
+   "queue_item": 60,
+   "id": "MouthSmile_R",
+   "label": "MouthSmile_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2016
+  },
+  {
+   "target_name": "pack60_Puff",
+   "queue_item": 60,
+   "id": "Puff",
+   "label": "Puff",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1338
+  },
+  {
+   "target_name": "pack60_Sneer",
+   "queue_item": 60,
+   "id": "Sneer",
+   "label": "Sneer",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1954
+  },
+  {
+   "target_name": "pack60_Sneer_L",
+   "queue_item": 60,
+   "id": "Sneer_L",
+   "label": "Sneer_L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 941
+  },
+  {
+   "target_name": "pack60_Sneer_R",
+   "queue_item": 60,
+   "id": "Sneer_R",
+   "label": "Sneer_R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 941
+  },
+  {
+   "target_name": "pack61_ITF Cornea EyeMoisture Scale",
+   "queue_item": 61,
+   "id": "ITF Cornea EyeMoisture Scale",
+   "label": "ITF Cornea EyeMoisture Scale",
+   "min": -1,
+   "max": 1,
+   "delta_count": 284
+  },
+  {
+   "target_name": "pack61_ITF Ears Remove",
+   "queue_item": 61,
+   "id": "ITF Ears Remove",
+   "label": "ITF Ears Remove",
+   "min": 0,
+   "max": 1,
+   "delta_count": 530
+  },
+  {
+   "target_name": "pack61_ITF Eyes Remove",
+   "queue_item": 61,
+   "id": "ITF Eyes Remove",
+   "label": "ITF Eyes Remove",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1240
+  },
+  {
+   "target_name": "pack61_ITF Nose Remove",
+   "queue_item": 61,
+   "id": "ITF Nose Remove",
+   "label": "ITF Nose Remove",
+   "min": 0,
+   "max": 1,
+   "delta_count": 421
+  }
+ ],
+ "xgen_dials": [
+  {
+   "target_name": "xgen81_PBMSY200AbdominalMuscles01",
+   "id": "PBMSY200AbdominalMuscles01",
+   "label": "SY Free Abs 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 397
+  },
+  {
+   "target_name": "xgen81_PBMSY200AbdominalMuscles02",
+   "id": "PBMSY200AbdominalMuscles02",
+   "label": "SY Free Abs 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 696
+  },
+  {
+   "target_name": "xgen81_PBMSY200ArmHeightL",
+   "id": "PBMSY200ArmHeightL",
+   "label": "SY Free Arm Height L",
+   "min": -1,
+   "max": 1,
+   "delta_count": 5628
+  },
+  {
+   "target_name": "xgen81_PBMSY200ArmHeightR",
+   "id": "PBMSY200ArmHeightR",
+   "label": "SY Free Arm Height R",
+   "min": -1,
+   "max": 1,
+   "delta_count": 5628
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_armmuscledefined",
+   "id": "syfree_body_bs_armmuscledefined",
+   "label": "SY Free Arm Muscles Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 518
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_armmusclesize",
+   "id": "syfree_body_bs_armmusclesize",
+   "label": "SY Free Arm Muscles Size",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1948
+  },
+  {
+   "target_name": "xgen81_PBMSY200ArmsFlabby",
+   "id": "PBMSY200ArmsFlabby",
+   "label": "SY Free Arms Flabby",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1428
+  },
+  {
+   "target_name": "xgen81_PBMSY200ArmsLength",
+   "id": "PBMSY200ArmsLength",
+   "label": "SY Free Arms Length",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 8332
+  },
+  {
+   "target_name": "xgen81_PBMSY200BackCurveLower",
+   "id": "PBMSY200BackCurveLower",
+   "label": "SY Free Back Curve Lower",
+   "min": 0,
+   "max": 1,
+   "delta_count": 687
+  },
+  {
+   "target_name": "xgen81_PBMSY200BackCurveUpper",
+   "id": "PBMSY200BackCurveUpper",
+   "label": "SY Free Back Curve Upper",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1446
+  },
+  {
+   "target_name": "xgen81_PBMSY200BackMuscles",
+   "id": "PBMSY200BackMuscles",
+   "label": "SY Free Back Muscles Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1297
+  },
+  {
+   "target_name": "xgen81_PBMSY200BackGrooveDeeper",
+   "id": "PBMSY200BackGrooveDeeper",
+   "label": "SY Free Back Groove Deeper",
+   "min": 0,
+   "max": 1,
+   "delta_count": 514
+  },
+  {
+   "target_name": "xgen81_PBMSY200BackLumpUpper",
+   "id": "PBMSY200BackLumpUpper",
+   "label": "SY Free Back Lump Upper",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1448
+  },
+  {
+   "target_name": "xgen81_PBMSY200BackRolls",
+   "id": "PBMSY200BackRolls",
+   "label": "SY Free Back Rolls",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1316
+  },
+  {
+   "target_name": "xgen81_PBMSY200BellyCurve",
+   "id": "PBMSY200BellyCurve",
+   "label": "SY Free Belly Curve",
+   "min": 0,
+   "max": 1,
+   "delta_count": 788
+  },
+  {
+   "target_name": "xgen81_PBMSY200BellyRelax01",
+   "id": "PBMSY200BellyRelax01",
+   "label": "SY Free Belly Relax 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 739
+  },
+  {
+   "target_name": "xgen81_PBMSY200BellyRelax02",
+   "id": "PBMSY200BellyRelax02",
+   "label": "SY Free Belly Relax 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 831
+  },
+  {
+   "target_name": "xgen81_PBMSY200Biceps",
+   "id": "PBMSY200Biceps",
+   "label": "SY Free Biceps",
+   "min": 0,
+   "max": 1,
+   "delta_count": 592
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_breastsfgone",
+   "id": "syfree_body_bs_breastsfgone",
+   "label": "SY Free Breasts Smaller F",
+   "min": 0,
+   "max": 1,
+   "delta_count": 825
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_breastsfperk",
+   "id": "syfree_body_bs_breastsfperk",
+   "label": "SY Free Breasts Perk F",
+   "min": 0,
+   "max": 1,
+   "delta_count": 216
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_breastsfround",
+   "id": "syfree_body_bs_breastsfround",
+   "label": "SY Free Breasts Round F",
+   "min": 0,
+   "max": 1,
+   "delta_count": 770
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_breastsfsize",
+   "id": "syfree_body_bs_breastsfsize",
+   "label": "SY Free Breasts Bigger F",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1252
+  },
+  {
+   "target_name": "xgen81_PBMSY200Bulge01",
+   "id": "PBMSY200Bulge01",
+   "label": "SY Free Bulge 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 227
+  },
+  {
+   "target_name": "xgen81_PBMSY200Bulge02",
+   "id": "PBMSY200Bulge02",
+   "label": "SY Free Bulge 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 353
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_bulge03l",
+   "id": "syfree_body_bs_bulge03l",
+   "label": "SY Free Bulge 03 L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 229
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_bulge03r",
+   "id": "syfree_body_bs_bulge03r",
+   "label": "SY Free Bulge 03 R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 229
+  },
+  {
+   "target_name": "xgen81_PBMSY200ButtockHigherLeft",
+   "id": "PBMSY200ButtockHigherLeft",
+   "label": "SY Free Buttock Higher L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 890
+  },
+  {
+   "target_name": "xgen81_PBMSY200ButtockHigherRight",
+   "id": "PBMSY200ButtockHigherRight",
+   "label": "SY Free Buttock Higher R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 890
+  },
+  {
+   "target_name": "xgen81_PBMSY200LowerLegMuscles",
+   "id": "PBMSY200LowerLegMuscles",
+   "label": "SY Free Calf Muscles Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 250
+  },
+  {
+   "target_name": "xgen81_PBMSY200CalfMusclesBig",
+   "id": "PBMSY200CalfMusclesBig",
+   "label": "SY Free Calf Muscles Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1068
+  },
+  {
+   "target_name": "xgen81_PBMSY200ChestDepth",
+   "id": "PBMSY200ChestDepth",
+   "label": "SY Free Chest Depth",
+   "min": -1,
+   "max": 1,
+   "delta_count": 3457
+  },
+  {
+   "target_name": "xgen81_PBMSY200ChestHollow",
+   "id": "PBMSY200ChestHollow",
+   "label": "SY Free Chest Hollow",
+   "min": 0,
+   "max": 1,
+   "delta_count": 393
+  },
+  {
+   "target_name": "xgen81_PBMSY200ChestWidth",
+   "id": "PBMSY200ChestWidth",
+   "label": "SY Free Chest Width",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2396
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_collarsprominent",
+   "id": "syfree_body_bs_collarsprominent",
+   "label": "SY Free Collarbones Prominent",
+   "min": 0,
+   "max": 1,
+   "delta_count": 126
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_collarssharp",
+   "id": "syfree_body_bs_collarssharp",
+   "label": "SY Free Collarbones Sharp",
+   "min": 0,
+   "max": 1,
+   "delta_count": 204
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_dancerbelly",
+   "id": "syfree_body_bs_dancerbelly",
+   "label": "SY Free Dancer Belly",
+   "min": 0,
+   "max": 1,
+   "delta_count": 767
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_debulger",
+   "id": "syfree_body_bs_debulger",
+   "label": "SY Free Debulger",
+   "min": 0,
+   "max": 1,
+   "delta_count": 276
+  },
+  {
+   "target_name": "xgen81_PBMSY200Deltoids",
+   "id": "PBMSY200Deltoids",
+   "label": "SY Free Deltoids",
+   "min": 0,
+   "max": 1,
+   "delta_count": 612
+  },
+  {
+   "target_name": "xgen81_PHMSY200EarHigherL",
+   "id": "PHMSY200EarHigherL",
+   "label": "SY Free Ear Higher L",
+   "min": -1,
+   "max": 1,
+   "delta_count": 674
+  },
+  {
+   "target_name": "xgen81_PHMSY200EarHigherR",
+   "id": "PHMSY200EarHigherR",
+   "label": "SY Free Ear Higher R",
+   "min": -1,
+   "max": 1,
+   "delta_count": 850
+  },
+  {
+   "target_name": "xgen81_PHMSY200EarlobesLong",
+   "id": "PHMSY200EarlobesLong",
+   "label": "SY Free Earlobes Long",
+   "min": 0,
+   "max": 1,
+   "delta_count": 164
+  },
+  {
+   "target_name": "xgen81_PHMSY200CaulflowerEars",
+   "id": "PHMSY200CaulflowerEars",
+   "label": "SY Free Cauliflower Ears",
+   "min": 0,
+   "max": 1,
+   "delta_count": 443
+  },
+  {
+   "target_name": "xgen81_PHMSY200EarsElf",
+   "id": "PHMSY200EarsElf",
+   "label": "SY Free Ears Elf",
+   "min": 0,
+   "max": 1,
+   "delta_count": 394
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_earsgone",
+   "id": "syfree_body_bs_earsgone",
+   "label": "SY Free Ears Gone",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1036
+  },
+  {
+   "target_name": "xgen81_PHMSY200EarsSize",
+   "id": "PHMSY200EarsSize",
+   "label": "SY Free Ears Size",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1096
+  },
+  {
+   "target_name": "xgen81_PBMSY200ElbowsDefined",
+   "id": "PBMSY200ElbowsDefined",
+   "label": "SY Free Elbows Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 204
+  },
+  {
+   "target_name": "xgen81_PBMSY200ElbowsThickness",
+   "id": "PBMSY200ElbowsThickness",
+   "label": "SY Free Elbows Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 782
+  },
+  {
+   "target_name": "xgen81_PBMSY200FeetLength",
+   "id": "PBMSY200FeetLength",
+   "label": "SY Free Feet Length",
+   "min": -1,
+   "max": 1,
+   "delta_count": 4612
+  },
+  {
+   "target_name": "xgen81_PBMSY200FeetWidth",
+   "id": "PBMSY200FeetWidth",
+   "label": "SY Free Feet Width",
+   "min": -1,
+   "max": 1,
+   "delta_count": 4714
+  },
+  {
+   "target_name": "xgen81_FBMSYFemShape01",
+   "id": "FBMSYFemShape01",
+   "label": "SY Free Feminine Shape 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 25182
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_femshape02",
+   "id": "syfree_body_bs_femshape02",
+   "label": "SY Free Feminine Shape 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 25182
+  },
+  {
+   "target_name": "xgen81_PBMSY200FingersLength",
+   "id": "PBMSY200FingersLength",
+   "label": "SY Free Fingers Length",
+   "min": -1,
+   "max": 1,
+   "delta_count": 5070
+  },
+  {
+   "target_name": "xgen81_PBMSY200FingersThickness",
+   "id": "PBMSY200FingersThickness",
+   "label": "SY Free Fingers Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 5428
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_foottendons",
+   "id": "syfree_body_bs_foottendons",
+   "label": "SY Free Foot Tendons",
+   "min": 0,
+   "max": 1,
+   "delta_count": 598
+  },
+  {
+   "target_name": "xgen81_PBMSY200ForearmMuscles",
+   "id": "PBMSY200ForearmMuscles",
+   "label": "SY Free Forearms Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 770
+  },
+  {
+   "target_name": "xgen81_PBMSY200GlutesApart",
+   "id": "PBMSY200GlutesApart",
+   "label": "SY Free Glutes Apart",
+   "min": 0,
+   "max": 1,
+   "delta_count": 787
+  },
+  {
+   "target_name": "xgen81_PBMSY200GlutesDefined",
+   "id": "PBMSY200GlutesDefined",
+   "label": "SY Free Glutes Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 402
+  },
+  {
+   "target_name": "xgen81_PBMSY200GlutesFat",
+   "id": "PBMSY200GlutesFat",
+   "label": "SY Free Glutes Fat",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1204
+  },
+  {
+   "target_name": "xgen81_PBMSY200GlutesSize",
+   "id": "PBMSY200GlutesSize",
+   "label": "SY Free Glute Size",
+   "min": -0.24,
+   "max": 1,
+   "delta_count": 775
+  },
+  {
+   "target_name": "xgen81_PBMSY200GlutesRelax",
+   "id": "PBMSY200GlutesRelax",
+   "label": "SY Free Glutes Relax",
+   "min": 0,
+   "max": 1,
+   "delta_count": 550
+  },
+  {
+   "target_name": "xgen81_PBMSY200HandSizeL",
+   "id": "PBMSY200HandSizeL",
+   "label": "SY Free Hand Size L",
+   "min": -1,
+   "max": 1,
+   "delta_count": 3430
+  },
+  {
+   "target_name": "xgen81_PBMSY200HandSizeR",
+   "id": "PBMSY200HandSizeR",
+   "label": "SY Free Hand Size R",
+   "min": -1,
+   "max": 1,
+   "delta_count": 3430
+  },
+  {
+   "target_name": "xgen81_PBMSY200HandsTendons",
+   "id": "PBMSY200HandsTendons",
+   "label": "SY Free Hand Tendons",
+   "min": 0,
+   "max": 1,
+   "delta_count": 326
+  },
+  {
+   "target_name": "xgen81_PBMSY200Hipbones",
+   "id": "PBMSY200Hipbones",
+   "label": "SY Free Hipbones",
+   "min": 0,
+   "max": 1,
+   "delta_count": 184
+  },
+  {
+   "target_name": "xgen81_PBMSY200HipMuscle",
+   "id": "PBMSY200HipMuscle",
+   "label": "SY Free Hip Muscle",
+   "min": 0,
+   "max": 1,
+   "delta_count": 158
+  },
+  {
+   "target_name": "xgen81_PBMSY200HipsSize",
+   "id": "PBMSY200HipsSize",
+   "label": "SY Free Hips Size",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2658
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_hourglass",
+   "id": "syfree_body_bs_hourglass",
+   "label": "SY Free Hourglass Waist",
+   "min": 0,
+   "max": 1,
+   "delta_count": 725
+  },
+  {
+   "target_name": "xgen81_PBMSY200IliacCrest",
+   "id": "PBMSY200IliacCrest",
+   "label": "SY Free Iliac Crest",
+   "min": 0,
+   "max": 1,
+   "delta_count": 246
+  },
+  {
+   "target_name": "xgen81_PBMSY200KneesBony",
+   "id": "PBMSY200KneesBony",
+   "label": "SY Free Knees Bony",
+   "min": 0,
+   "max": 1,
+   "delta_count": 626
+  },
+  {
+   "target_name": "xgen81_PBMSY200KneesThickness",
+   "id": "PBMSY200KneesThickness",
+   "label": "SY Free Knees Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1592
+  },
+  {
+   "target_name": "xgen81_PBMSY200LegShortLeft",
+   "id": "PBMSY200LegShortLeft",
+   "label": "SY Free Leg Short L",
+   "min": -1,
+   "max": 1,
+   "delta_count": 3992
+  },
+  {
+   "target_name": "xgen81_PBMSY200LegShortRight",
+   "id": "PBMSY200LegShortRight",
+   "label": "SY Free Leg Short R",
+   "min": -1,
+   "max": 1,
+   "delta_count": 3992
+  },
+  {
+   "target_name": "xgen81_PBMSY200LegsLength",
+   "id": "PBMSY200LegsLength",
+   "label": "SY Free Legs Length",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 20838
+  },
+  {
+   "target_name": "xgen81_PBMSY200LegsStraight",
+   "id": "PBMSY200LegsStraight",
+   "label": "SY Free Legs Straight",
+   "min": 0,
+   "max": 1,
+   "delta_count": 3474
+  },
+  {
+   "target_name": "xgen81_PBMSY200LoveHandles",
+   "id": "PBMSY200LoveHandles",
+   "label": "SY Free Love Handles",
+   "min": 0,
+   "max": 1,
+   "delta_count": 400
+  },
+  {
+   "target_name": "xgen81_PBMSY200ArmsLowerSize",
+   "id": "PBMSY200ArmsLowerSize",
+   "label": "SY Free Arms Lower Diameter",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2184
+  },
+  {
+   "target_name": "xgen81_FBMSYMascShape01",
+   "id": "FBMSYMascShape01",
+   "label": "SY Free Masculine Shape 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 25182
+  },
+  {
+   "target_name": "xgen81_FBMSYMascShape02",
+   "id": "FBMSYMascShape02",
+   "label": "SY Free Masculine Shape 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 20488
+  },
+  {
+   "target_name": "xgen81_PBMSY200NailsLength",
+   "id": "PBMSY200NailsLength",
+   "label": "SY Free Nails Length",
+   "min": 0,
+   "max": 1,
+   "delta_count": 690
+  },
+  {
+   "target_name": "xgen81_PBMSY200NailsSharp",
+   "id": "PBMSY200NailsSharp",
+   "label": "SY Free Nails Sharp",
+   "min": 0,
+   "max": 1,
+   "delta_count": 902
+  },
+  {
+   "target_name": "xgen81_PBMSY200NavelBasic",
+   "id": "PBMSY200NavelBasic",
+   "label": "SY Free Navel Basic",
+   "min": 0,
+   "max": 1,
+   "delta_count": 7
+  },
+  {
+   "target_name": "xgen81_PBMSY200NavelSlitHorizontal",
+   "id": "PBMSY200NavelSlitHorizontal",
+   "label": "SY Free Navel Pinch Horizontal",
+   "min": 0,
+   "max": 1,
+   "delta_count": 15
+  },
+  {
+   "target_name": "xgen81_PBMSY200NavelOutie",
+   "id": "PBMSY200NavelOutie",
+   "label": "SY Free Navel Outie",
+   "min": 0,
+   "max": 1,
+   "delta_count": 13
+  },
+  {
+   "target_name": "xgen81_PBMSY200NavelPinched",
+   "id": "PBMSY200NavelPinched",
+   "label": "SY Free Navel Pinched",
+   "min": 0,
+   "max": 1,
+   "delta_count": 17
+  },
+  {
+   "target_name": "xgen81_PBMSY200PecsBig",
+   "id": "PBMSY200PecsBig",
+   "label": "SY Free Pecs Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1306
+  },
+  {
+   "target_name": "xgen81_PBMSY200PecShape01",
+   "id": "PBMSY200PecShape01",
+   "label": "SY Free Pec Shape 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 680
+  },
+  {
+   "target_name": "xgen81_PBMSY200PecShape02",
+   "id": "PBMSY200PecShape02",
+   "label": "SY Free Pec Shape 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 867
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_pecslift",
+   "id": "syfree_body_bs_pecslift",
+   "label": "SY Free Pecs Lift",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1389
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_pecsmlarger",
+   "id": "syfree_body_bs_pecsmlarger",
+   "label": "SY Free Pecs Larger Masc",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1069
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_pecsmshape03",
+   "id": "syfree_body_bs_pecsmshape03",
+   "label": "SY Free Pecs Thin Masc",
+   "min": 0,
+   "max": 1,
+   "delta_count": 775
+  },
+  {
+   "target_name": "xgen81_PBMSY200PecsSag",
+   "id": "PBMSY200PecsSag",
+   "label": "SY Free Pecs Sag",
+   "min": 0,
+   "max": 1,
+   "delta_count": 859
+  },
+  {
+   "target_name": "xgen81_PBMSY200PecsTogether",
+   "id": "PBMSY200PecsTogether",
+   "label": "SY Free Pecs Together",
+   "min": 0,
+   "max": 1,
+   "delta_count": 294
+  },
+  {
+   "target_name": "xgen81_PBMSY200PelvicFatFront",
+   "id": "PBMSY200PelvicFatFront",
+   "label": "SY Free Pelvic Fat Front",
+   "min": 0,
+   "max": 1,
+   "delta_count": 377
+  },
+  {
+   "target_name": "xgen81_PBMSY200Ribcage",
+   "id": "PBMSY200Ribcage",
+   "label": "SY Free Ribcage Define",
+   "min": 0,
+   "max": 1,
+   "delta_count": 918
+  },
+  {
+   "target_name": "xgen81_PBMSY200DefineRibs",
+   "id": "PBMSY200DefineRibs",
+   "label": "SY Free Ribs Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1022
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_ribshelf",
+   "id": "syfree_body_bs_ribshelf",
+   "label": "SY Free Rib Shelf",
+   "min": 0,
+   "max": 1.5,
+   "delta_count": 922
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_ribsmonster",
+   "id": "syfree_body_bs_ribsmonster",
+   "label": "SY Free Ribs Monster",
+   "min": 0,
+   "max": 1,
+   "delta_count": 976
+  },
+  {
+   "target_name": "xgen81_PBMSY200SpineScoliosisL",
+   "id": "PBMSY200SpineScoliosisL",
+   "label": "SY Free Scoliosis L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2771
+  },
+  {
+   "target_name": "xgen81_PBMSY200SpineScoliosisR",
+   "id": "PBMSY200SpineScoliosisR",
+   "label": "SY Free Scoliosis R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2771
+  },
+  {
+   "target_name": "xgen81_PBMSY200SharpShoulderblades",
+   "id": "PBMSY200SharpShoulderblades",
+   "label": "SY Free Sharp Shoulderblades",
+   "min": 0,
+   "max": 1,
+   "delta_count": 578
+  },
+  {
+   "target_name": "xgen81_PBMSY200ShinsThickness",
+   "id": "PBMSY200ShinsThickness",
+   "label": "SY Free Shins Thickness",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 1252
+  },
+  {
+   "target_name": "xgen81_PBMSY200ShouldersWidth",
+   "id": "PBMSY200ShouldersWidth",
+   "label": "SY Free Shoulder Width",
+   "min": -0.25,
+   "max": 1,
+   "delta_count": 10016
+  },
+  {
+   "target_name": "xgen81_PBMSY200SpareTire",
+   "id": "PBMSY200SpareTire",
+   "label": "SY Free Spare Tire",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1833
+  },
+  {
+   "target_name": "xgen81_PBMSY200DefineSpine",
+   "id": "PBMSY200DefineSpine",
+   "label": "SY Free Spine Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 394
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_sportsbra",
+   "id": "syfree_body_bs_sportsbra",
+   "label": "SY Free Sports Bra",
+   "min": 0,
+   "max": 1,
+   "delta_count": 353
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_thickness",
+   "id": "syfree_body_bs_thickness",
+   "label": "SY Free Body Thickness",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 24817
+  },
+  {
+   "target_name": "xgen81_PBMSY200ThighMusclesBig",
+   "id": "PBMSY200ThighMusclesBig",
+   "label": "SY Free Thigh Muscles Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1205
+  },
+  {
+   "target_name": "xgen81_PBMSY200ThighMuscles",
+   "id": "PBMSY200ThighMuscles",
+   "label": "SY Free Thigh Muscles Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 636
+  },
+  {
+   "target_name": "xgen81_PBMSY200ThighsFat",
+   "id": "PBMSY200ThighsFat",
+   "label": "SY Free Thighs Fat",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1650
+  },
+  {
+   "target_name": "xgen81_PBMSY200ThighsThickness",
+   "id": "PBMSY200ThighsThickness",
+   "label": "SY Free Thighs Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 2523
+  },
+  {
+   "target_name": "xgen81_PBMSY200TorsoLength",
+   "id": "PBMSY200TorsoLength",
+   "label": "SY Free Torso Length",
+   "min": -1,
+   "max": 1,
+   "delta_count": 17100
+  },
+  {
+   "target_name": "xgen81_PBMSY200DoritoBody",
+   "id": "PBMSY200DoritoBody",
+   "label": "SY Free Tortilla Chip Body",
+   "min": 0,
+   "max": 1,
+   "delta_count": 11872
+  },
+  {
+   "target_name": "xgen81_PBMSY200TrapsBig",
+   "id": "PBMSY200TrapsBig",
+   "label": "SY Free Traps Big",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1157
+  },
+  {
+   "target_name": "xgen81_PBMSY200Trapezius",
+   "id": "PBMSY200Trapezius",
+   "label": "SY Free Trapezius Defined",
+   "min": 0,
+   "max": 1,
+   "delta_count": 688
+  },
+  {
+   "target_name": "xgen81_PBMSY200Triceps",
+   "id": "PBMSY200Triceps",
+   "label": "SY Free Triceps",
+   "min": 0,
+   "max": 1,
+   "delta_count": 944
+  },
+  {
+   "target_name": "xgen81_PBMSY200ArmsUpperSize",
+   "id": "PBMSY200ArmsUpperSize",
+   "label": "SY Free Arms Upper Diameter",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1446
+  },
+  {
+   "target_name": "xgen81_PBMSY200WaistWidthFrontBack",
+   "id": "PBMSY200WaistWidthFrontBack",
+   "label": "SY Free Waist Width Front Back",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1910
+  },
+  {
+   "target_name": "xgen81_PBMSY200WaistWidthSides",
+   "id": "PBMSY200WaistWidthSides",
+   "label": "SY Free Waist Width Sides",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1698
+  },
+  {
+   "target_name": "xgen81_syfree_body_bs_waiststraight",
+   "id": "syfree_body_bs_waiststraight",
+   "label": "SY Free Straight Waist",
+   "min": 0,
+   "max": 1.25,
+   "delta_count": 552
+  },
+  {
+   "target_name": "xgen81_PBMSY200WristsThickness",
+   "id": "PBMSY200WristsThickness",
+   "label": "SY Free Wrists Thickness",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1588
+  },
+  {
+   "target_name": "xgen81_PHMSY200FacialAsymmetryLeft",
+   "id": "PHMSY200FacialAsymmetryLeft",
+   "label": "SY Free Facial Asymmetry Left",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1520
+  },
+  {
+   "target_name": "xgen81_PHMSY200FacialAsymmetryRight",
+   "id": "PHMSY200FacialAsymmetryRight",
+   "label": "SY Free Facial Asymmetry Right",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1520
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_browheavy",
+   "id": "syfree_head_bs_browheavy",
+   "label": "SY Free Brow Heavy",
+   "min": 0,
+   "max": 1,
+   "delta_count": 552
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_browlines",
+   "id": "syfree_head_bs_browlines",
+   "label": "SY Free Brow Lines",
+   "min": 0,
+   "max": 1,
+   "delta_count": 445
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_browlower",
+   "id": "syfree_head_bs_browlower",
+   "label": "SY Free Brow Lower",
+   "min": 0,
+   "max": 1,
+   "delta_count": 380
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_browround",
+   "id": "syfree_head_bs_browround",
+   "label": "SY Free Brow Round",
+   "min": 0,
+   "max": 1,
+   "delta_count": 968
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_cheekboneshigh",
+   "id": "syfree_head_bs_cheekboneshigh",
+   "label": "SY Free Cheekbones High",
+   "min": 0,
+   "max": 1,
+   "delta_count": 330
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_cheekshollow",
+   "id": "syfree_head_bs_cheekshollow",
+   "label": "SY Free Cheeks Hollow",
+   "min": 0,
+   "max": 1,
+   "delta_count": 212
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_cheeksround",
+   "id": "syfree_head_bs_cheeksround",
+   "label": "SY Free Cheeks Round",
+   "min": 0,
+   "max": 1,
+   "delta_count": 534
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_chincleft",
+   "id": "syfree_head_bs_chincleft",
+   "label": "SY Free Chin Cleft",
+   "min": 0,
+   "max": 1,
+   "delta_count": 108
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_chindimple",
+   "id": "syfree_head_bs_chindimple",
+   "label": "SY Free Chin Dimple",
+   "min": 0,
+   "max": 1,
+   "delta_count": 9
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_chinfwd",
+   "id": "syfree_head_bs_chinfwd",
+   "label": "SY Free Chin Forward",
+   "min": 0,
+   "max": 1,
+   "delta_count": 206
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_chinlengthvert",
+   "id": "syfree_head_bs_chinlengthvert",
+   "label": "SY Free Chin Length Vertical",
+   "min": 0,
+   "max": 1,
+   "delta_count": 235
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_chinsoften01",
+   "id": "syfree_head_bs_chinsoften01",
+   "label": "SY Free Chin Soften 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 117
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_chinsoften02",
+   "id": "syfree_head_bs_chinsoften02",
+   "label": "SY Free Chin Soften 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 211
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_chinwidth",
+   "id": "syfree_head_bs_chinwidth",
+   "label": "SY Free Chin Width",
+   "min": -0.25,
+   "max": 1,
+   "delta_count": 270
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_earsfwd",
+   "id": "syfree_head_bs_earsfwd",
+   "label": "SY Free Ears Forward",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1164
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyealmond",
+   "id": "syfree_head_bs_eyealmond",
+   "label": "SY Free Eyes Almond",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1284
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyebags01",
+   "id": "syfree_head_bs_eyebags01",
+   "label": "SY Free Eye Bags 01",
+   "min": 0,
+   "max": 1,
+   "delta_count": 144
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyebags02",
+   "id": "syfree_head_bs_eyebags02",
+   "label": "SY Free Eye Bags 02",
+   "min": 0,
+   "max": 1,
+   "delta_count": 318
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyecornerin",
+   "id": "syfree_head_bs_eyecornerin",
+   "label": "SY Free Eye Corner Inner Down Up",
+   "min": -1,
+   "max": 1,
+   "delta_count": 372
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyecornerout",
+   "id": "syfree_head_bs_eyecornerout",
+   "label": "SY Free Eye Corner Outer Down Up",
+   "min": -1,
+   "max": 1,
+   "delta_count": 320
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyedepth",
+   "id": "syfree_head_bs_eyedepth",
+   "label": "SY Free Eye Depth",
+   "min": -0.25,
+   "max": 1,
+   "delta_count": 1190
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyelength",
+   "id": "syfree_head_bs_eyelength",
+   "label": "SY Free Eye Length",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1160
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyelines",
+   "id": "syfree_head_bs_eyelines",
+   "label": "SY Free Eye Lines",
+   "min": 0,
+   "max": 1,
+   "delta_count": 72
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyesinglefold",
+   "id": "syfree_head_bs_eyesinglefold",
+   "label": "SY Free Eye Single Fold",
+   "min": 0,
+   "max": 1,
+   "delta_count": 586
+  },
+  {
+   "target_name": "xgen81_PHMSYEyeSize",
+   "id": "PHMSYEyeSize",
+   "label": "SY Free Eye Size",
+   "min": -0.35,
+   "max": 1,
+   "delta_count": 1490
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_eyetilt",
+   "id": "syfree_head_bs_eyetilt",
+   "label": "SY Free Eye Tilt",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 1451
+  },
+  {
+   "target_name": "xgen81_PHMSY200FullFaceShape01",
+   "id": "PHMSY200FullFaceShape01",
+   "label": "SY Free Full Face Shape 01",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 1062
+  },
+  {
+   "target_name": "xgen81_PHMSY200FullFaceShape02",
+   "id": "PHMSY200FullFaceShape02",
+   "label": "SY Free Full Face Shape 02",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1687
+  },
+  {
+   "target_name": "xgen81_PHMSY200FullFaceShape03",
+   "id": "PHMSY200FullFaceShape03",
+   "label": "SY Free Full Face Shape 03",
+   "min": -1,
+   "max": 1,
+   "delta_count": 505
+  },
+  {
+   "target_name": "xgen81_PHMSY200FullFaceShape04",
+   "id": "PHMSY200FullFaceShape04",
+   "label": "SY Free Full Face Shape 04",
+   "min": -1,
+   "max": 1,
+   "delta_count": 1270
+  },
+  {
+   "target_name": "xgen81_PHMSYFaceBoyifier",
+   "id": "PHMSYFaceBoyifier",
+   "label": "SY Free Face Boyifier",
+   "min": 0,
+   "max": 1,
+   "delta_count": 3000
+  },
+  {
+   "target_name": "xgen81_PHMSYFaceBoyifier02",
+   "id": "PHMSYFaceBoyifier02",
+   "label": "SY Free Face Boyifier Alt",
+   "min": 0,
+   "max": 1,
+   "delta_count": 3108
+  },
+  {
+   "target_name": "xgen81_PHMSY200FaceConcave",
+   "id": "PHMSY200FaceConcave",
+   "label": "SY Free Face Concave",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1718
+  },
+  {
+   "target_name": "xgen81_PHMSY200FaceConvex",
+   "id": "PHMSY200FaceConvex",
+   "label": "SY Free Face Convex",
+   "min": 0,
+   "max": 1,
+   "delta_count": 1571
+  },
+  {
+   "target_name": "xgen81_PHMSYFaceGirlifier",
+   "id": "PHMSYFaceGirlifier",
+   "label": "SY Free Face Girlifier",
+   "min": 0,
+   "max": 1,
+   "delta_count": 2807
+  },
+  {
+   "target_name": "xgen81_PHMSY200HeadSize",
+   "id": "PHMSY200HeadSize",
+   "label": "SY Free Head Size",
+   "min": -1,
+   "max": 1,
+   "delta_count": 5310
+  },
+  {
+   "target_name": "xgen81_PHMSY200HeadWidth",
+   "id": "PHMSY200HeadWidth",
+   "label": "SY Free Head Width",
+   "min": -1,
+   "max": 1,
+   "delta_count": 5204
+  },
+  {
+   "target_name": "xgen81_PHMSYInnerEyeFold",
+   "id": "PHMSYInnerEyeFold",
+   "label": "SY Free Inner Eye Fold",
+   "min": 0,
+   "max": 1,
+   "delta_count": 482
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_jawnarrow",
+   "id": "syfree_head_bs_jawnarrow",
+   "label": "SY Free Jaw Narrow",
+   "min": -0.25,
+   "max": 1,
+   "delta_count": 678
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_jawsharpness",
+   "id": "syfree_head_bs_jawsharpness",
+   "label": "SY Free Jaw Sharpness",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 114
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_jawunderneath",
+   "id": "syfree_head_bs_jawunderneath",
+   "label": "SY Free Jaw Underneath",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 164
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_jawwidthall",
+   "id": "syfree_head_bs_jawwidthall",
+   "label": "SY Free Jaw Width All",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 465
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_jawwidthcorners",
+   "id": "syfree_head_bs_jawwidthcorners",
+   "label": "SY Free Jaw Width Corners",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 474
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_jowls",
+   "id": "syfree_head_bs_jowls",
+   "label": "SY Free Jowls",
+   "min": 0,
+   "max": 1,
+   "delta_count": 380
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_lipheightl",
+   "id": "syfree_head_bs_lipheightl",
+   "label": "SY Free Lip Height L",
+   "min": -1,
+   "max": 1,
+   "delta_count": 476
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_lipheightr",
+   "id": "syfree_head_bs_lipheightr",
+   "label": "SY Free Lip Height R",
+   "min": -1,
+   "max": 1,
+   "delta_count": 476
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_liplowerarch",
+   "id": "syfree_head_bs_liplowerarch",
+   "label": "SY Free Lip Lower Arch",
+   "min": -1,
+   "max": 1,
+   "delta_count": 156
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_liplowercleft",
+   "id": "syfree_head_bs_liplowercleft",
+   "label": "SY Free Lip Cleft",
+   "min": 0,
+   "max": 1,
+   "delta_count": 61
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_liplowerctr",
+   "id": "syfree_head_bs_liplowerctr",
+   "label": "SY Free Lip Lower Center",
+   "min": 0,
+   "max": 1,
+   "delta_count": 40
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_lippeaks",
+   "id": "syfree_head_bs_lippeaks",
+   "label": "SY Free Lip Peaks",
+   "min": -1,
+   "max": 1,
+   "delta_count": 97
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_lipsizelower",
+   "id": "syfree_head_bs_lipsizelower",
+   "label": "SY Free Lip Size Lower",
+   "min": -0.75,
+   "max": 1,
+   "delta_count": 275
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_lipsizeupper",
+   "id": "syfree_head_bs_lipsizeupper",
+   "label": "SY Free Lip Size Upper",
+   "min": -1,
+   "max": 1,
+   "delta_count": 368
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_lipupperarch",
+   "id": "syfree_head_bs_lipupperarch",
+   "label": "SY Free Lip Upper Arch",
+   "min": -1,
+   "max": 1,
+   "delta_count": 190
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_lipuppersmooth",
+   "id": "syfree_head_bs_lipuppersmooth",
+   "label": "SY Free Lip Upper Smooth",
+   "min": -1,
+   "max": 1,
+   "delta_count": 48
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosearchinward",
+   "id": "syfree_head_bs_nosearchinward",
+   "label": "SY Free Nose Arch Inward",
+   "min": 0,
+   "max": 1,
+   "delta_count": 168
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosearchoutward",
+   "id": "syfree_head_bs_nosearchoutward",
+   "label": "SY Free Nose Arch Outward",
+   "min": 0,
+   "max": 1,
+   "delta_count": 196
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosebridgebetweeneyes",
+   "id": "syfree_head_bs_nosebridgebetweeneyes",
+   "label": "SY Free Nose Bridge Between Eyes",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 376
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosebridgectr",
+   "id": "syfree_head_bs_nosebridgectr",
+   "label": "SY Free Nose Bridge Center",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 94
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosebridgewidth",
+   "id": "syfree_head_bs_nosebridgewidth",
+   "label": "SY Free Nose Bridge Width",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 324
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosebulbous",
+   "id": "syfree_head_bs_nosebulbous",
+   "label": "SY Free Nose Bulbous",
+   "min": 0,
+   "max": 1,
+   "delta_count": 482
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosecrookedctr",
+   "id": "syfree_head_bs_nosecrookedctr",
+   "label": "SY Free Nose Crooked Center",
+   "min": -1,
+   "max": 1,
+   "delta_count": 175
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosecrookedl",
+   "id": "syfree_head_bs_nosecrookedl",
+   "label": "SY Free Nose Crooked L",
+   "min": 0,
+   "max": 1,
+   "delta_count": 174
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosecrookedr",
+   "id": "syfree_head_bs_nosecrookedr",
+   "label": "SY Free Nose Crooked R",
+   "min": 0,
+   "max": 1,
+   "delta_count": 174
+  },
+  {
+   "target_name": "xgen81_PHMSYNoseFlatter",
+   "id": "PHMSYNoseFlatter",
+   "label": "SY Free Nose Flatter",
+   "min": 0,
+   "max": 1,
+   "delta_count": 391
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_noselengthall",
+   "id": "syfree_head_bs_noselengthall",
+   "label": "SY Free Nose Length All",
+   "min": -1,
+   "max": 1,
+   "delta_count": 716
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_noselengthtip",
+   "id": "syfree_head_bs_noselengthtip",
+   "label": "SY Free Nose Length Tip",
+   "min": -0.5,
+   "max": 1,
+   "delta_count": 102
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_noseless",
+   "id": "syfree_head_bs_noseless",
+   "label": "SY Free Noseless",
+   "min": 0,
+   "max": 1,
+   "delta_count": 621
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_noseseptum",
+   "id": "syfree_head_bs_noseseptum",
+   "label": "SY Free Nose Septum Height",
+   "min": -1,
+   "max": 1,
+   "delta_count": 187
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_noseshortvert",
+   "id": "syfree_head_bs_noseshortvert",
+   "label": "SY Free Nose Short Vertical",
+   "min": -1,
+   "max": 1,
+   "delta_count": 725
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosetipdown",
+   "id": "syfree_head_bs_nosetipdown",
+   "label": "SY Free Nose Tip Down",
+   "min": 0,
+   "max": 1,
+   "delta_count": 207
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nosetipup",
+   "id": "syfree_head_bs_nosetipup",
+   "label": "SY Free Nose Tip Up",
+   "min": 0,
+   "max": 1,
+   "delta_count": 242
+  },
+  {
+   "target_name": "xgen81_PHMSYNoseWidth",
+   "id": "PHMSYNoseWidth",
+   "label": "SY Free Nose Width",
+   "min": 0,
+   "max": 1,
+   "delta_count": 602
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_nostrilsflat",
+   "id": "syfree_head_bs_nostrilsflat",
+   "label": "SY Free Nostrils Flat",
+   "min": 0,
+   "max": 1,
+   "delta_count": 693
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_philtrumdepth",
+   "id": "syfree_head_bs_philtrumdepth",
+   "label": "SY Free Philtrum Depth",
+   "min": 0,
+   "max": 1,
+   "delta_count": 813
+  },
+  {
+   "target_name": "xgen81_syfree_head_bs_templesdepth",
+   "id": "syfree_head_bs_templesdepth",
+   "label": "SY Free Temples Depth",
+   "min": 0,
+   "max": 1,
+   "delta_count": 108
+  }
+ ],
+ "xgen_correspondence": {
+  "median_cm": 1.1994216301550336,
+  "p95_cm": 8.847036381955636,
+  "max_cm": 11.020599405981413,
+  "yscale": 1.059
+ },
+ "output": {
+  "glb": "Kiriko-universal-dials.glb",
+  "bytes": 84594132,
+  "sha256": "7ca8e2f84bf0b41b1b32239f2dffbfac805eefedb2ee262ef698b44a41f2b7a8"
+ }
+}
