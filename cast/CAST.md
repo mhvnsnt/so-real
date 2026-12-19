@@ -3,6 +3,7 @@ Source: physics inventory XXXSL fbd4a0fd + owner eye verdicts. Anatomy rule:
 remove male parts, restore female anatomy from source.
 ## Ep1 Kiriko/Adri/Megami
 Kiriko: served body+hair, 0 morphs, tattoos missing (restore); original 707 keys, panty/mask; show attire 2K26 Thea fitted; idle/walk.
+Kiriko-complete landed 2026-12-18: reports/kiriko-complete-2026-12-18/ (chunked GLB 57,744,244 B sha256 4f6b5143…, 414 body morphs, panty+mask+hair+brows/lashes, tattoos in textures, 0 anims; supersedes Leonida 0-morph GLB; scene swap owed).
 Adri: served merged, no hair/clothes, 0 morphs; original 1464 keys, Dress/Bottom/Bra/Top/Pantie/Pastie/Necklace, hair rigs; dress export owed.
 Megami: final-combine-v2, 476 morphs, AngelAfro+straight hair, 14 tattoos, own outfit; squashed-short capture fix running.
 ## Future

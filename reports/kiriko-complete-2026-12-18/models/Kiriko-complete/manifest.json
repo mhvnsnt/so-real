@@ -1,0 +1,28 @@
+{
+ "name": "Kiriko-complete.glb",
+ "bytes": 57744244,
+ "sha256": "4f6b5143566dbe906c38caf4fbdfb4bab362e1ab344be3c809111617d64e2525",
+ "chunks": [
+  {
+   "file": "part000.b64",
+   "raw_bytes": 25165824,
+   "b64_bytes": 33554432,
+   "raw_sha256": "68634066d3ffdf04b33cec9f0fa9d26eb46d790d351c852448949809effbd772",
+   "b64_sha256": "2d3873709304fee04c3a9d4f9ffd88e1182f75a93287ac7ee308f24d2062252f"
+  },
+  {
+   "file": "part001.b64",
+   "raw_bytes": 25165824,
+   "b64_bytes": 33554432,
+   "raw_sha256": "747aa0e87b1f96717b3b009d6a0f4bbd1844f36e6953a8369d6deeffbb644f67",
+   "b64_sha256": "4336ccaf6a6dc58a200a29ca5acdec816105cabc422060959604f96d64221e96"
+  },
+  {
+   "file": "part002.b64",
+   "raw_bytes": 7412596,
+   "b64_bytes": 9883464,
+   "raw_sha256": "381e2c882d1c4fe6aa37f735e25714a13ae8600038e8e6f59d0fbfaa5508ccc0",
+   "b64_sha256": "80dce4e11e13d73fc3dd3bed06b1b0a124ccb47d12b9441d40a9b9dac5193040"
+  }
+ ]
+}
