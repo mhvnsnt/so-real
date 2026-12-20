@@ -1,0 +1,863 @@
+[
+ {
+  "frame": 1,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1862,
+   "pen_after": 9,
+   "clear_viol_after": 31,
+   "worst_before_mm": -75.0,
+   "worst_after_mm": -5.8,
+   "worst_after_dom": "lThumb3",
+   "lift_mm": 3.8,
+   "hand_move_mm": 72.4,
+   "net_joint_deg": {
+    "Collar": 7.12,
+    "ShldrBend": 7.29,
+    "ForearmBend": 8.66,
+    "Hand": 8.87
+   },
+   "net_arm_deg": 31.94,
+   "iters": 14
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1909,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -89.0,
+   "worst_after_mm": 14.0,
+   "worst_after_dom": "rForearmTwist",
+   "lift_mm": 5.5,
+   "hand_move_mm": 119.4,
+   "net_joint_deg": {
+    "Collar": 9.07,
+    "ShldrBend": 12.51,
+    "ForearmBend": 11.91,
+    "Hand": 12.05
+   },
+   "net_arm_deg": 45.54,
+   "iters": 11
+  }
+ },
+ {
+  "frame": 2,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1876,
+   "pen_after": 28,
+   "clear_viol_after": 51,
+   "worst_before_mm": -76.0,
+   "worst_after_mm": -5.6,
+   "worst_after_dom": "lForearmTwist",
+   "lift_mm": -3.5,
+   "hand_move_mm": 72.4,
+   "net_joint_deg": {
+    "Collar": 8.16,
+    "ShldrBend": 3.05,
+    "ForearmBend": 11.1,
+    "Hand": 19.88
+   },
+   "net_arm_deg": 42.19,
+   "iters": 3
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1919,
+   "pen_after": 7,
+   "clear_viol_after": 9,
+   "worst_before_mm": -91.3,
+   "worst_after_mm": -6.6,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 50.0,
+   "hand_move_mm": 216.4,
+   "net_joint_deg": {
+    "Collar": 8.72,
+    "ShldrBend": 17.26,
+    "ForearmBend": 27.81,
+    "Hand": 39.14
+   },
+   "net_arm_deg": 92.93,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 3,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1905,
+   "pen_after": 134,
+   "clear_viol_after": 177,
+   "worst_before_mm": -76.6,
+   "worst_after_mm": -19.6,
+   "worst_after_dom": "lForearmTwist",
+   "lift_mm": -13.4,
+   "hand_move_mm": 83.9,
+   "net_joint_deg": {
+    "Collar": 12.15,
+    "ShldrBend": 4.64,
+    "ForearmBend": 12.47,
+    "Hand": 31.31
+   },
+   "net_arm_deg": 60.57,
+   "iters": 3
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1960,
+   "pen_after": 90,
+   "clear_viol_after": 96,
+   "worst_before_mm": -121.1,
+   "worst_after_mm": -31.0,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 134.2,
+   "hand_move_mm": 381.8,
+   "net_joint_deg": {
+    "Collar": 8.44,
+    "ShldrBend": 22.58,
+    "ForearmBend": 50.52,
+    "Hand": 89.52
+   },
+   "net_arm_deg": 171.06,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 4,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1919,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -78.9,
+   "worst_after_mm": 116.8,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 245.5,
+   "hand_move_mm": 367.4,
+   "net_joint_deg": {
+    "Collar": 3.69,
+    "ShldrBend": 17.51,
+    "ForearmBend": 30.21,
+    "Hand": 35.45
+   },
+   "net_arm_deg": 86.86,
+   "iters": 3
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1973,
+   "pen_after": 773,
+   "clear_viol_after": 839,
+   "worst_before_mm": -115.7,
+   "worst_after_mm": -75.1,
+   "worst_after_dom": "rCarpal2",
+   "lift_mm": 264.2,
+   "hand_move_mm": 478.0,
+   "net_joint_deg": {
+    "Collar": 16.11,
+    "ShldrBend": 32.58,
+    "ForearmBend": 80.89,
+    "Hand": 168.37
+   },
+   "net_arm_deg": 297.95,
+   "iters": 7
+  }
+ },
+ {
+  "frame": 5,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1927,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -81.3,
+   "worst_after_mm": 82.7,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 173.0,
+   "hand_move_mm": 350.3,
+   "net_joint_deg": {
+    "Collar": 3.21,
+    "ShldrBend": 18.16,
+    "ForearmBend": 46.76,
+    "Hand": 78.31
+   },
+   "net_arm_deg": 146.44,
+   "iters": 1
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1982,
+   "pen_after": 1563,
+   "clear_viol_after": 1681,
+   "worst_before_mm": -111.4,
+   "worst_after_mm": -130.9,
+   "worst_after_dom": "rForearmTwist",
+   "lift_mm": 373.4,
+   "hand_move_mm": 475.9,
+   "net_joint_deg": {
+    "Collar": 15.89,
+    "ShldrBend": 46.89,
+    "ForearmBend": 124.87,
+    "Hand": 72.75
+   },
+   "net_arm_deg": 260.4,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 6,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1930,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -82.7,
+   "worst_after_mm": 90.7,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 303.9,
+   "hand_move_mm": 467.8,
+   "net_joint_deg": {
+    "Collar": 2.78,
+    "ShldrBend": 19.33,
+    "ForearmBend": 64.25,
+    "Hand": 138.59
+   },
+   "net_arm_deg": 224.95,
+   "iters": 1
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1985,
+   "pen_after": 858,
+   "clear_viol_after": 895,
+   "worst_before_mm": -109.8,
+   "worst_after_mm": -87.1,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 575.7,
+   "hand_move_mm": 606.2,
+   "net_joint_deg": {
+    "Collar": 16.08,
+    "ShldrBend": 63.08,
+    "ForearmBend": 176.3,
+    "Hand": 125.46
+   },
+   "net_arm_deg": 380.92,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 7,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1928,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -82.9,
+   "worst_after_mm": 104.8,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 389.7,
+   "hand_move_mm": 529.6,
+   "net_joint_deg": {
+    "Collar": 2.68,
+    "ShldrBend": 20.89,
+    "ForearmBend": 82.84,
+    "Hand": 144.13
+   },
+   "net_arm_deg": 250.54,
+   "iters": 1
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1979,
+   "pen_after": 69,
+   "clear_viol_after": 73,
+   "worst_before_mm": -111.9,
+   "worst_after_mm": -65.8,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 360.5,
+   "hand_move_mm": 392.1,
+   "net_joint_deg": {
+    "Collar": 15.48,
+    "ShldrBend": 78.02,
+    "ForearmBend": 104.17,
+    "Hand": 57.77
+   },
+   "net_arm_deg": 255.44,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 8,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1911,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -83.1,
+   "worst_after_mm": 113.7,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 345.7,
+   "hand_move_mm": 521.3,
+   "net_joint_deg": {
+    "Collar": 2.39,
+    "ShldrBend": 22.87,
+    "ForearmBend": 102.6,
+    "Hand": 57.26
+   },
+   "net_arm_deg": 185.12,
+   "iters": 1
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1969,
+   "pen_after": 33,
+   "clear_viol_after": 36,
+   "worst_before_mm": -120.5,
+   "worst_after_mm": -24.8,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 140.1,
+   "hand_move_mm": 377.7,
+   "net_joint_deg": {
+    "Collar": 14.34,
+    "ShldrBend": 90.3,
+    "ForearmBend": 38.13,
+    "Hand": 66.56
+   },
+   "net_arm_deg": 209.33,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 9,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1898,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -80.3,
+   "worst_after_mm": 120.5,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 388.2,
+   "hand_move_mm": 581.6,
+   "net_joint_deg": {
+    "Collar": 2.39,
+    "ShldrBend": 24.55,
+    "ForearmBend": 123.78,
+    "Hand": 90.5
+   },
+   "net_arm_deg": 241.22,
+   "iters": 0
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1936,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -99.3,
+   "worst_after_mm": 2.8,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 454.0,
+   "hand_move_mm": 725.4,
+   "net_joint_deg": {
+    "Collar": 14.34,
+    "ShldrBend": 104.33,
+    "ForearmBend": 99.39,
+    "Hand": 108.98
+   },
+   "net_arm_deg": 327.04,
+   "iters": 0
+  }
+ },
+ {
+  "frame": 10,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1873,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -77.2,
+   "worst_after_mm": 127.4,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 441.4,
+   "hand_move_mm": 659.8,
+   "net_joint_deg": {
+    "Collar": 2.39,
+    "ShldrBend": 26.33,
+    "ForearmBend": 146.5,
+    "Hand": 139.81
+   },
+   "net_arm_deg": 315.03,
+   "iters": 0
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1913,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -91.4,
+   "worst_after_mm": 15.9,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 730.1,
+   "hand_move_mm": 737.5,
+   "net_joint_deg": {
+    "Collar": 11.38,
+    "ShldrBend": 112.93,
+    "ForearmBend": 155.93,
+    "Hand": 132.52
+   },
+   "net_arm_deg": 412.76,
+   "iters": 5
+  }
+ },
+ {
+  "frame": 11,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1867,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -76.2,
+   "worst_after_mm": 114.9,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 298.3,
+   "hand_move_mm": 565.7,
+   "net_joint_deg": {
+    "Collar": 2.39,
+    "ShldrBend": 28.21,
+    "ForearmBend": 170.67,
+    "Hand": 65.95
+   },
+   "net_arm_deg": 267.22,
+   "iters": 0
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1903,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -88.1,
+   "worst_after_mm": 19.9,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 368.2,
+   "hand_move_mm": 428.4,
+   "net_joint_deg": {
+    "Collar": 11.38,
+    "ShldrBend": 124.3,
+    "ForearmBend": 51.42,
+    "Hand": 154.74
+   },
+   "net_arm_deg": 341.84,
+   "iters": 0
+  }
+ },
+ {
+  "frame": 12,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1878,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -76.4,
+   "worst_after_mm": 85.1,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 301.6,
+   "hand_move_mm": 590.6,
+   "net_joint_deg": {
+    "Collar": 2.39,
+    "ShldrBend": 30.15,
+    "ForearmBend": 163.92,
+    "Hand": 141.11
+   },
+   "net_arm_deg": 337.57,
+   "iters": 0
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1920,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -90.0,
+   "worst_after_mm": 89.7,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 626.7,
+   "hand_move_mm": 790.7,
+   "net_joint_deg": {
+    "Collar": 11.51,
+    "ShldrBend": 135.55,
+    "ForearmBend": 111.86,
+    "Hand": 77.7
+   },
+   "net_arm_deg": 336.62,
+   "iters": 1
+  }
+ },
+ {
+  "frame": 13,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1904,
+   "pen_after": 3,
+   "clear_viol_after": 7,
+   "worst_before_mm": -76.9,
+   "worst_after_mm": -1.5,
+   "worst_after_dom": "lForearmTwist",
+   "lift_mm": 164.2,
+   "hand_move_mm": 433.2,
+   "net_joint_deg": {
+    "Collar": 2.71,
+    "ShldrBend": 32.18,
+    "ForearmBend": 137.82,
+    "Hand": 107.54
+   },
+   "net_arm_deg": 280.25,
+   "iters": 14
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1959,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -121.1,
+   "worst_after_mm": 68.0,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 766.7,
+   "hand_move_mm": 769.1,
+   "net_joint_deg": {
+    "Collar": 12.38,
+    "ShldrBend": 149.32,
+    "ForearmBend": 110.49,
+    "Hand": 179.22
+   },
+   "net_arm_deg": 451.41,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 14,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1916,
+   "pen_after": 510,
+   "clear_viol_after": 563,
+   "worst_before_mm": -78.9,
+   "worst_after_mm": -47.5,
+   "worst_after_dom": "lThumb1",
+   "lift_mm": 99.7,
+   "hand_move_mm": 309.2,
+   "net_joint_deg": {
+    "Collar": 2.06,
+    "ShldrBend": 33.68,
+    "ForearmBend": 118.47,
+    "Hand": 94.5
+   },
+   "net_arm_deg": 248.71,
+   "iters": 3
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1972,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -115.7,
+   "worst_after_mm": 34.9,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 611.4,
+   "hand_move_mm": 727.4,
+   "net_joint_deg": {
+    "Collar": 12.35,
+    "ShldrBend": 161.68,
+    "ForearmBend": 70.66,
+    "Hand": 142.01
+   },
+   "net_arm_deg": 386.7,
+   "iters": 1
+  }
+ },
+ {
+  "frame": 15,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1926,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -81.0,
+   "worst_after_mm": 11.1,
+   "worst_after_dom": "lForearmTwist",
+   "lift_mm": 161.5,
+   "hand_move_mm": 198.9,
+   "net_joint_deg": {
+    "Collar": 2.75,
+    "ShldrBend": 34.95,
+    "ForearmBend": 108.12,
+    "Hand": 162.04
+   },
+   "net_arm_deg": 307.86,
+   "iters": 2
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1981,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -111.4,
+   "worst_after_mm": 19.6,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 913.8,
+   "hand_move_mm": 919.6,
+   "net_joint_deg": {
+    "Collar": 14.42,
+    "ShldrBend": 179.48,
+    "ForearmBend": 125.09,
+    "Hand": 103.12
+   },
+   "net_arm_deg": 422.11,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 16,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1931,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -82.5,
+   "worst_after_mm": 80.7,
+   "worst_after_dom": "lForearmTwist",
+   "lift_mm": 240.7,
+   "hand_move_mm": 273.4,
+   "net_joint_deg": {
+    "Collar": 2.73,
+    "ShldrBend": 37.34,
+    "ForearmBend": 99.74,
+    "Hand": 149.04
+   },
+   "net_arm_deg": 288.85,
+   "iters": 1
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1985,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -109.7,
+   "worst_after_mm": 8.5,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 798.1,
+   "hand_move_mm": 876.1,
+   "net_joint_deg": {
+    "Collar": 13.29,
+    "ShldrBend": 168.58,
+    "ForearmBend": 77.33,
+    "Hand": 153.38
+   },
+   "net_arm_deg": 412.58,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 17,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 2015,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -113.4,
+   "worst_after_mm": 125.2,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 474.3,
+   "hand_move_mm": 513.3,
+   "net_joint_deg": {
+    "Collar": 3.0,
+    "ShldrBend": 35.25,
+    "ForearmBend": 106.13,
+    "Hand": 153.87
+   },
+   "net_arm_deg": 298.25,
+   "iters": 3
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 14,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -10.4,
+   "worst_after_mm": 150.3,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 540.1,
+   "hand_move_mm": 769.8,
+   "net_joint_deg": {
+    "Collar": 13.29,
+    "ShldrBend": 155.58,
+    "ForearmBend": 91.13,
+    "Hand": 66.7
+   },
+   "net_arm_deg": 326.7,
+   "iters": 0
+  }
+ },
+ {
+  "frame": 18,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 2006,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -104.7,
+   "worst_after_mm": 147.5,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 618.3,
+   "hand_move_mm": 670.2,
+   "net_joint_deg": {
+    "Collar": 3.05,
+    "ShldrBend": 35.1,
+    "ForearmBend": 122.17,
+    "Hand": 163.08
+   },
+   "net_arm_deg": 323.4,
+   "iters": 1
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 13,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -11.0,
+   "worst_after_mm": 119.0,
+   "worst_after_dom": "rForearmTwist",
+   "lift_mm": 874.3,
+   "hand_move_mm": 1020.8,
+   "net_joint_deg": {
+    "Collar": 13.55,
+    "ShldrBend": 142.59,
+    "ForearmBend": 133.78,
+    "Hand": 178.17
+   },
+   "net_arm_deg": 468.09,
+   "iters": 1
+  }
+ },
+ {
+  "frame": 19,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 1981,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -97.3,
+   "worst_after_mm": 157.0,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 585.0,
+   "hand_move_mm": 629.6,
+   "net_joint_deg": {
+    "Collar": 2.84,
+    "ShldrBend": 35.6,
+    "ForearmBend": 139.23,
+    "Hand": 141.06
+   },
+   "net_arm_deg": 318.73,
+   "iters": 4
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1448,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -32.8,
+   "worst_after_mm": 20.6,
+   "worst_after_dom": "rForearmBend",
+   "lift_mm": 1154.9,
+   "hand_move_mm": 1341.7,
+   "net_joint_deg": {
+    "Collar": 0.77,
+    "ShldrBend": 12.58,
+    "ForearmBend": 117.31,
+    "Hand": 117.29
+   },
+   "net_arm_deg": 247.95,
+   "iters": 2
+  }
+ },
+ {
+  "frame": 20,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 64,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -17.0,
+   "worst_after_mm": 171.0,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 697.1,
+   "hand_move_mm": 784.3,
+   "net_joint_deg": {
+    "Collar": 3.13,
+    "ShldrBend": 36.42,
+    "ForearmBend": 163.12,
+    "Hand": 152.0
+   },
+   "net_arm_deg": 354.67,
+   "iters": 1
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 1985,
+   "pen_after": 0,
+   "clear_viol_after": 1,
+   "worst_before_mm": -103.6,
+   "worst_after_mm": 1.2,
+   "worst_after_dom": "rThumb1",
+   "lift_mm": 467.5,
+   "hand_move_mm": 470.0,
+   "net_joint_deg": {
+    "Collar": 1.17,
+    "ShldrBend": 15.45,
+    "ForearmBend": 102.98,
+    "Hand": 144.4
+   },
+   "net_arm_deg": 264.0,
+   "iters": 3
+  }
+ },
+ {
+  "frame": 21,
+  "l": {
+   "test_verts": 2176,
+   "pen_before": 14,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -11.9,
+   "worst_after_mm": 159.3,
+   "worst_after_dom": "lForearmBend",
+   "lift_mm": 485.0,
+   "hand_move_mm": 690.9,
+   "net_joint_deg": {
+    "Collar": 3.13,
+    "ShldrBend": 37.22,
+    "ForearmBend": 170.95,
+    "Hand": 144.03
+   },
+   "net_arm_deg": 355.33,
+   "iters": 0
+  },
+  "r": {
+   "test_verts": 2176,
+   "pen_before": 2002,
+   "pen_after": 0,
+   "clear_viol_after": 0,
+   "worst_before_mm": -110.6,
+   "worst_after_mm": 19.6,
+   "worst_after_dom": "rIndex2",
+   "lift_mm": 362.3,
+   "hand_move_mm": 371.3,
+   "net_joint_deg": {
+    "Collar": 1.16,
+    "ShldrBend": 15.77,
+    "ForearmBend": 91.71,
+    "Hand": 59.54
+   },
+   "net_arm_deg": 168.18,
+   "iters": 1
+  }
+ }
+]
