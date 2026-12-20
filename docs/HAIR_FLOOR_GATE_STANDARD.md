@@ -33,3 +33,11 @@ floor colliders/foot IK. This standard makes each a measured gate, not eyeball.
 - Hair physics: velocity lag + wind composed on source chain pose, roots
   pinned at scalp (v5/v6/v7 standard: face/scalp/shoulder/body/object
   colliders in hair-collision scenes; this walk scene gates root seat).
+
+## Drawn-surface contact rule (2026-12-20, v4)
+FLOORGATE must measure sole clearance against the DRAWN mesh top the
+viewer sees (asphalt ribbon z+0.02, sidewalk ribbon z+0.01), not only
+the save ground grid. v3 gated to grid 2.35m while drawn sidewalk was
+2.51m: gate passed, ankles buried 155mm. Contact surface = max of
+drawn ribbon tops within road+sidewalk band; gate asserts sole
+clearance >=0 against that surface every frame.
