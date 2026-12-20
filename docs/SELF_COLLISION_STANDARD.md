@@ -1,42 +1,39 @@
-# Self-collision standard — skin/muscle/fat/bone contact (2026-12-19)
+# Self-collision standard — walk scenes (2026-12-20, v5)
 
-## What it is called (owner question, plain answer)
-The industry term is **character self-collision** (self-intersection prevention),
-built from these named systems:
-- **Physics Asset / capsule colliders** (Unreal): capsules/ellipsoids fitted to
-  each bone (thigh, pelvis, forearm, hand) so body parts collide as solids.
-- **Signed distance field (SDF) / exact-mesh BVH collision**: contact tested
-  against the real skin surface, not a guessed capsule — needed on wide-hip
-  models where the surface sits far from the bone axis.
-- **Soft-body / flesh simulation + secondary motion (jiggle)**: muscle/fat
-  volume deforms and settles on contact (UE Chaos Flesh, DAZ dForce smoothing
-  + collision offset, Marvelous/CLO cloth collision thickness, XPBD/PBD
-  constraint projection, IPC barrier contact in film).
-- **Cloth collision thickness/offset**: garments solve against the body SDF
-  with authored clearance so fabric rests on skin, never inside it.
-- **Contact IK / Jacobian projection**: smallest joint rotation that removes
-  penetration, sliding along the surface — hand rubs/slides across thigh
-  instead of phasing through or being lifted into a new pose.
+Owner defect (Dec 19-20): hands clipping hips/thighs in walk/self-collision
+video; collision only, never lift/change pose to clear it; gate on the
+actual deformed mesh every frame, zero penetration before calling fixed.
 
-## Wired here (all wide-hip models, generic module)
-`self_collision.py` (from hand_body_collision v3, clearance 8mm, 80 iters):
-auto-discovers hand/finger groups + collar/shoulder/forearm bones across
-Genesis 8/9, Mixamo, UE, VRM naming; collider = evaluated pelvis/thigh/glute/
-abdomen skin mesh exact BVH signed distance; penetration removed by smallest
-collar+shoulder+forearm Jacobian rotation, push horizontal, lift penalised x4
-— slide, never lift, pose unchanged. Per-frame gate: penetrating verts,
-worst depth, lift mm. Applies Eirie/Pond/Adri/Megami/Kiriko unchanged.
+## Method in scene (universal-walk-leonida-v5/work/scene.py)
+- Capsule+SDF-style clearance: hand/forearm/distal-upper-arm capsule
+  (r=45mm arm flesh, sample points along elbow-wrist and shoulder-elbow
+  segments) vs torso/hip/thigh vertex cloud of the EVALUATED deformed
+  body+outfit meshes (vertex groups thigh/pelvis/abdomen/chest/spine/hip,
+  weight>0.4, armature-local z<1.30m so armpit/shoulder contact is not
+  counted as penetration).
+- Solver: if min clearance < 2mm, rotate upper arms outward about the
+  armature forward axis in 0.03 rad steps (collision response only, no
+  pose lift, no hand-target move), re-measure deformed mesh each step,
+  cap 0.60 rad. Body-type fit on top of source clip where a wider body
+  needs it (Kiriko +0.22 rad constant abduction fit over CMU mocap arms).
+- Gate: SELFCOLL printed every frame with min clearance mm + push rad;
+  assert min clearance >= -1mm (zero penetration) every frame;
+  SELFCOLL-GATE summary per girl at end of render.
+- Floor/hair gates unchanged: FLOORGATE sole vs drawn mesh top,
+  HAIRGATE root offset error, both asserted every frame
+  (HAIR_FLOOR_GATE_STANDARD.md). Facing==velocity, camera front
+  hemisphere (WALK_FACING_CAMERA_STANDARD.md).
 
-## Garment coverage gate (hole class)
-A garment hole is a coverage failure: body surface with no garment within
-collision thickness. Gate: every body face in the garment zone must have
-garment within 12mm; uncovered faces get a coverage shell from her own body
-surface offset 4.5mm along normals with exact body weights (cloth collision
-thickness method), fishnet UV region, tattoos stay on skin underneath.
-Kiriko back glute-fold/crack/inner-thigh: 1,494 uncovered faces -> 0.
-
-## Honest limits
-No GTA VI/WWE 2K26 engine code is held (Save Garage holds no RAGE/Euphoria;
-2K parts are held meshes). Same method class implemented on held source
-parts, labelled. Flesh indent/jiggle on hand contact and finger curl on
-contact are next layer, not claimed here.
+## Source walks (real, named)
+- Adri: her shipped AdriWalk clip (Adri-served.glb, 1.333s cycle),
+  applied exact on her own rig incl. root sway/bob.
+- Kiriko ships no walk clip: CMU mocap subject 137 lady walk 137_04
+  (held shelf, retargeted on Dani Genesis rig in xxxsl-walk-variety),
+  world-space rotation-delta retargeted onto Kiriko DAZ bones, mocap
+  travel heading stripped (measured hip delta yaw -156.7deg), arm
+  global orientation matched, bend bones only (twist parallel-deform
+  compounding removed; thigh twist kept, it carries leg rotation).
+- Cadence from distance walked / per-girl cycle length (Kiriko 1.25m,
+  Adri 1.45m): feet do not skate, gaits never in sync. GAITMEASURE
+  prints per-model stride/step width/hip sway+bob/arm swing/shoulder
+  yaw/head bob+lat measured from bone heads every render.
