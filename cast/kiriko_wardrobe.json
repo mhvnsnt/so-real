@@ -1,1 +1,66 @@
-{"character":"Kiriko","default_outfit":"source-textured","default_rule":"Kiriko wears her textured source outfit by default in the So Real show unless the owner says take it off or switch outfit. Bare-body default law still applies elsewhere; this is Kiriko's show default.","outfits":[{"id":"source-textured","label":"Kiriko source outfit, textured (DEFAULT)","landed_commit":"836d9ab","model":"reports/kiriko-textured-outfit-2026-12-19/models/Kiriko-textured/ (Kiriko-textured.glb chunked, 58383256 B, sha256 61350ac11f0f8789484c6bd20666dcd6b9e830ed22b5ec76b849d1b2400ffd48)","pieces":["red fox-ear visor mask / horn hat (source Mask, Helmet-1, base_D atlas relinked)","bow (hair mesh, Bow-1, source textured)","bikini bottoms (source PS Panty Mesh, reference-matched red fabric, labelled not source-proven)"],"placement":"source-exact, source geometry as shipped, panty skinned 267 morphs, mask head-parented, 414 body morphs preserved","tattoos":"on skin under/around clothing, untouched"},{"id":"thea-hail-refit-shellfit","known_defects":["boot back calf brown patches in closeup, gold trim jagged, heel skin at authored opening","top cup smaller than bust, underbust shows","GLB export with attire toggle still owed; fitted blend + fix_v2.py reproduce"],"label":"WWE 2K26 Thea Hail refit, shell-fitted (ALTERNATE, swap only on owner word)","landed_commits":["c5148f1 shell-fit proof","3018a6ce collision v2"],"pieces":["blue/black/gold top","black bottoms + fishnets","knee boots","wristbands"],"placement":"shell-fit to her morphed surface, authored clearance, body whole underneath","tattoos":"on skin under clothing, show through fishnet","version_rule":"Most upgraded/fixed version only, never the broken one: collision v2 (opaque garment fix, tears/holes/fishnet hole fixed, hand-hip/thigh collision) on top of shell-fit v1. Earlier broken refits superseded, do not use."}],"owner_date":"2026-12-19 03:18 CST","owner_words":"in the SoReal repo in the show I want her wearing those unless I said to take them off or to switch the outfit... this is the one she's going to wear at default unless I say otherwise. Even though the default default for other things is the bare body stuff to add stuff onto.","show":"So Real","swap":"Wardrobe swap entry: default_outfit field above is the single source of truth for scene/cast loading. Switch only on owner word."}
+{
+ "character": "Kiriko",
+ "default_outfit": "source-textured",
+ "default_rule": "Kiriko wears her textured source outfit by default in the So Real show unless the owner says take it off or switch outfit. Bare-body default law still applies elsewhere; this is Kiriko's show default.",
+ "outfits": [
+  {
+   "id": "source-textured",
+   "label": "Kiriko source outfit, textured (DEFAULT)",
+   "landed_commit": "836d9ab",
+   "model": "reports/kiriko-textured-outfit-2026-12-19/models/Kiriko-textured/ (Kiriko-textured.glb chunked, 58383256 B, sha256 61350ac11f0f8789484c6bd20666dcd6b9e830ed22b5ec76b849d1b2400ffd48)",
+   "pieces": [
+    "red fox-ear visor mask / horn hat (source Mask, Helmet-1, base_D atlas relinked)",
+    "bow (hair mesh, Bow-1, source textured)",
+    "bikini bottoms (source PS Panty Mesh, reference-matched red fabric, labelled not source-proven)"
+   ],
+   "placement": "source-exact, source geometry as shipped, panty skinned 267 morphs, mask head-parented, 414 body morphs preserved",
+   "tattoos": "on skin under/around clothing, untouched",
+   "combinable": "Pieces separate: mask/horn hat, bow, bikini bottoms can combine/swap with approved Thea outfit pieces on owner word."
+  },
+  {
+   "id": "thea-hail-refit-approved-v5",
+   "known_defects": [
+    "faint seam line at garment hole edge in back closeup (approved as-is)",
+    "top cup smaller than bust, underbust shows",
+    "boot heel patches remain",
+    "GLB export with attire toggle still owed; build_v5.py reproduces from repaired blend"
+   ],
+   "label": "WWE 2K26 Thea Hail refit, shell-fitted, APPROVED fixed version v5 (SWAP outfit, owner approved 2026-12-19 18:12 CST)",
+   "landed_commits": [
+    "c5148f1 shell-fit proof (superseded)",
+    "3018a6ce collision v2 (superseded)",
+    "43e1a25c hand collision v3 (superseded)",
+    "f7c025c4 self-collision v4 + back hole coverage (superseded)",
+    "80e5f659 fishnet patch v5 same scale/shell lift APPROVED - use this"
+   ],
+   "pieces": [
+    "blue/black/gold top",
+    "black bottoms + fishnets",
+    "knee boots",
+    "wristbands"
+   ],
+   "placement": "shell-fit to her morphed surface, authored clearance, body whole underneath",
+   "tattoos": "on skin under clothing, show through fishnet",
+   "version_rule": "APPROVED v5 ONLY. Replaces ALL broken/earlier versions of this outfit (shell-fit v1, collision v2, hand v3, self-collision v4). Never load a superseded version in show/scene/casting. If a scene references thea-hail-refit-shellfit, resolve it to thea-hail-refit-approved-v5.",
+   "status": "APPROVED",
+   "approved": "2026-12-19 18:12 CST owner: 'that counts I approve that ... now she has that outfit she can swap into ... when we put this outfit on her it's this one this fixed one and this one replaces all those broken versions'",
+   "proof": "reports/kiriko-fishnet-patch-v5-2026-12-19/ kiriko-fishnet-patch-v5.mp4 sha256 124db919b786fcd71b04108b7ec4498a1ccef2893f525c2c213f76fd91ae0888 + build_v5.py + self_collision.py",
+   "combinable": "Pieces are separate swap/combine parts: top, bottoms+fishnets, knee boots, wristbands can combine/swap with her other outfit parts (source mask/horn hat, bow, bikini bottoms) on owner word; as a set this is one complete outfit."
+  }
+ ],
+ "owner_date": "2026-12-19 03:18 CST",
+ "owner_words": "in the SoReal repo in the show I want her wearing those unless I said to take them off or to switch the outfit... this is the one she's going to wear at default unless I say otherwise. Even though the default default for other things is the bare body stuff to add stuff onto.",
+ "show": "So Real",
+ "swap": "Wardrobe swap entry: default_outfit field above is the single source of truth for scene/cast loading. Switch only on owner word.",
+ "swap_outfits": [
+  "thea-hail-refit-approved-v5"
+ ],
+ "superseded": [
+  "thea-hail-refit-shellfit v1 c5148f1",
+  "collision v2 3018a6ce",
+  "hand collision v3 43e1a25c",
+  "self-collision v4 f7c025c4 - all replaced by approved v5 80e5f659, do not use"
+ ],
+ "hole_fill_standard": "docs/HOLE_FILL_STANDARD.md",
+ "owner_approval_2026_12_19": "18:12 CST approved fixed Thea outfit v5 as swap outfit replacing broken versions; hole-fill method approved as standard for tears/holes; move on to next show parts."
+}
