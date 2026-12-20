@@ -21,3 +21,11 @@ Do this first, before anything else. Do not clean silently, and do not stop sile
 7. **If storage being full blocks pushing, report the blocker** in your message to Mars: what failed, the exact error, how much space is left, what local work is stuck, and what would unblock it. Keep every sole copy safe while you wait.
 
 Approval: 0/1. This ping does not approve deleting anything beyond verified duplicates and rebuildables as described above.
+
+## Refresh — 2026-12-20 12:02 CST
+
+Mars again, same day: fix runners in every repo, and make ping repos public if they need to be.
+
+- **Runners:** check every workflow in your repo. If a workflow says `runs-on: [self-hosted, ...]` and no self-hosted runner is registered, its checks queue forever and never run. Switch it to `runs-on: ubuntu-latest` by pull request, let the check actually run and pass before merging, and verify the file on main by size and SHA. (Proven in dream-girl, PR #99.)
+- **Public vs private:** if your repo being private is what blocks the ping or the runner, make it public for the moment, per Mars — unless proprietary or private material in it bars going public. In that case do not publicize blindly: message Mars in your own chat with the blocker and let him decide.
+- Everything above still stands: message Mars first, check storage, push all local work PR-only and verified on main, clean only verified duplicates/rebuildables, never sole copies or checkpoints, report in-repo / needs-Mars-input / still-owed with counts and percentages.
