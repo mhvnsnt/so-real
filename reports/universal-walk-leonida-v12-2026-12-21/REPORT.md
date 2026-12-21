@@ -43,3 +43,20 @@ exact own-rig, idle-pose quintic crossfade unchanged.
 Next ranked: 1) finish frames 9-60 native HD when load clears,
 encode full 5s; 2) GTA/Steam owned-depot exports into slots;
 3) Pond/Megami/Eirie on locked blend standard; 4) voice layer.
+
+## Full cut finished (2026-12-21 resume run)
+Frames 9-60 rendered native 1280x720 (scene assets had been swept
+off disk; same Poly Haven CC0 slugs/resolutions re-pulled, frame 11
+eye-checked matching frames 1-8). Full encode
+universal-walk-leonida-v12-full.mp4: 60 frames, 5.0s, 12fps,
+1280x720, hqdn3d + CRF17, 3,627,822 bytes,
+sha256 0d7bef6862538718d822095b9709b9ad86efa6ef195325f4bad07c7bb793d568.
+Contact sheet contact-sheet-full.jpg (frames 1/20/40/60 eye-checked:
+idle to walk to idle, feet planted, hair seated, facing camera).
+Gates this run: FLOORGATE sole +4.0mm, HAIRGATE 0.0mm,
+SELFCOLL-GATE min +2.1mm both girls (52 frames), BLENDGATE max
+joint delta Kiriko 55.6deg rForearmBend t0.8 / Adri 43.7deg
+eyelidUpper.L t2.9 (finger cap 28deg unchanged).
+Defects unchanged/plain: temporary CC0 city, never claimed GTA;
+covered cars read procedural-shaped; flat horizon background right;
+no traffic, no voice; 12fps. Owner verdict pending.
