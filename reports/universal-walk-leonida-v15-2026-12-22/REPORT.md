@@ -75,3 +75,9 @@ claimed GTA/Steam; replaced piece by piece on own-copy export.
   1.92s, sha256 4d8c6f95...) eye-checked f1/f19, landed under shared-CPU
   load (~115s/frame at load 10.9). Full 60-frame cut owed, resumable
   work/render_driver.sh, supersedes chunk in same report path.
+- Superseding chunk: 36-frame native HD (1280x720, 12fps, 3.0s,
+  sha256 d1da87cc...) eye-checked f1/f19/f34, brake physics verified
+  CARPHYS lane1 vel 5.6->3.91 brake 0.94 at t3.0, wheel spin advancing.
+  VM restart killed first driver at frame 34; resumed 35-60.
+  Full 60-frame cut still owed under load 10-13, resumable driver,
+  frames kept in work/frames (in-progress, not swept).
