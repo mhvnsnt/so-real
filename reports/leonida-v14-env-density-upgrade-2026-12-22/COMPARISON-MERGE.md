@@ -51,3 +51,19 @@ divide lanes by proven progress. This doc is the honest table.
 - Full-2K free-GPU render: ours (lane_b_colab.py), runs on merged scene
 - Trees beyond palms, horizon, voice, Steam depot auth: unclaimed,
   claim in AGENT_COMMS before building; build on merged v15 scene only.
+
+## Owner verdict Dec22 (verbatim direction)
+"ours = textured/colored city, cars have color; theirs = actual
+GTA6-like buildings/cars (real assets) with textures/colors starting,
+buildings less so; ours still procedural shapes/buildings despite
+texturing/coloring. Theirs better on real-asset area. Merge direction:
+their real GTA6 assets + our color/texture/density/traffic treatment.
+Lane division accordingly: asset lane = real GTA6 buildings/cars;
+our lane = color/texture/density/traffic/palms/props applied onto
+real assets in v15."
+
+Applied: v15 base geometry = their real GTA6-like buildings/cars
+(NOT our procedural shapes); our lane applies color/texture/density/
+traffic/palms/props treatment onto those real assets. Procedural
+env_scene.py remains density/layout reference + palms/props source,
+not the building/car geometry source.

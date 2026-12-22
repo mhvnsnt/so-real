@@ -32,3 +32,12 @@ Comparison: reports/leonida-v14-env-density-upgrade-2026-12-22/COMPARISON-MERGE.
   character scene once assets land. Nobody builds a third env/character.
 - UNCLAIMED (claim here before building, on merged scene only):
   horizon skyline, trees beyond palms, voice, Steam depot auth.
+
+## 2026-12-22 — OWNER VERDICT on v14 comparison
+Ours = textured/colored city, cars have color, but procedural shapes.
+Theirs = actual GTA6-like buildings/cars (real assets), textures/colors
+starting, buildings less so. Theirs better on real-asset area.
+MERGE: their real GTA6 assets + our color/texture/density/traffic
+treatment. ASSET LANE (theirs): real GTA6 buildings/cars + character
+assets to main. OUR LANE: color/texture/density/traffic/palms/props
+applied onto real assets in v15. Full text in COMPARISON-MERGE.md.
