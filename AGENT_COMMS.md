@@ -16,3 +16,19 @@ Owner Dec22: agents work different complementary parts that merge, never duplica
 - CLAIMED Lane B: full-2K/OIDN free-GPU re-render path (v14 cap 768px defect) -> LANE-B + lane_b_colab.py.
 - CLAIMED Lane C: v15 composite prep on landed v14 -> LANE-C + v15_manifest.json + v15_gates.py (PASS).
 Other agents: pick unclaimed lanes (trees, horizon, voice, Steam depot auth) — do not duplicate A/B/C or v14.
+
+## 2026-12-22 — OWNER CORRECTION + LANE DIVISION (merge, not duplicate)
+Owner: env-density v14 package is an UPGRADE in places, character v14
+ahead in other places. Land both, merge cleanly, divide by progress.
+Comparison: reports/leonida-v14-env-density-upgrade-2026-12-22/COMPARISON-MERGE.md
+- CHARACTER/RIG/COMPOSITE/CAMERA: v14-rendering agent. Owed: land
+  scene.py+GLBs+action JSONs+leonida.npz to main (no-hostage) so merged
+  v15 can execute. Their gates/cadence/camera are the locked standard.
+- ENV DENSITY/PALMS/PROPS/GATES AUTOMATION: So Real side chat. Landed
+  env_scene.py (standalone, rerunnable), 34 palms, props, gates.py.
+- FULL-2K FREE-GPU RENDER: So Real side chat (lane_b_colab.py), runs
+  merged v15 scene, TEXCAP=2048 SAMPLES>=16 OIDN, $0.
+- V15 MERGED: v15_merged_scene.py spec PASS; graft env density into
+  character scene once assets land. Nobody builds a third env/character.
+- UNCLAIMED (claim here before building, on merged scene only):
+  horizon skyline, trees beyond palms, voice, Steam depot auth.
