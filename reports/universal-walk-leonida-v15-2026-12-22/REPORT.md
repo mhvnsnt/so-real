@@ -81,3 +81,9 @@ claimed GTA/Steam; replaced piece by piece on own-copy export.
   VM restart killed first driver at frame 34; resumed 35-60.
   Full 60-frame cut still owed under load 10-13, resumable driver,
   frames kept in work/frames (in-progress, not swept).
+- FULL CUT DONE: 60 frames native 1280x720 12fps 5.0s sha256
+  39f11366..., eye-checked f1/f19/f40/f60 idle->walk->idle, feet
+  planted, hair seated, car reflections, brake/accel profile complete
+  (vel back to 5.6 cruise t4.92). Frames 45-60 rendered reduced-memory
+  settings (threads1 texcap512 samples3) after OOM kills/VM restarts;
+  slight texture-cap drop in final segment named. Supersedes chunks.

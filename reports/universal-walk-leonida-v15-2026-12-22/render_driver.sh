@@ -1,7 +1,7 @@
 #!/bin/bash
 cd ~/workspace/universal-walk-leonida-v15/work
 mkdir -p frames
-export FPS=12 DUR=5 RESX=1280 RESY=720 SAMPLES=4 ATHR=0.08 BOUNCES=4 THREADS=3 TEXCAP=1024 TILE=128
+export FPS=12 DUR=5 RESX=1280 RESY=720 SAMPLES=3 ATHR=0.10 BOUNCES=3 THREADS=1 TEXCAP=512 TILE=32
 for try in $(seq 1 30); do
   A=1
   while [ -f "$(printf 'frames/f_%04d.png' $A)" ] && [ $A -le 60 ]; do A=$((A+1)); done
