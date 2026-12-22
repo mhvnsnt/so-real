@@ -4,12 +4,15 @@ Owner Dec 22 02:04 CST: cars/buildings/ground still not textured/upgraded.
 Parent steer Dec 22 03:50 CST: land eye-checked chunk proof now, do not
 hold hours for full 60 under load/OOM retries; full cut owed, resumable.
 
-## Landed chunk (plain state)
-- 13-frame native HD chunk (1280x720, 12fps, 1.08s), NOT the full
-  60-frame 5s cut. Frames 14-60 owed; resumable driver kept at
-  work/render_driver.sh (skips rendered frames, retries on OOM kill).
-  Render rate measured ~1 frame per 1-4 min under shared-VM load with
-  repeated OOM kills (exit 137) and one VM restart; frames 1-13 kept.
+## Landed full cut
+- FULL 60-frame native HD cut (1280x720, 12fps, 5.0s,
+  sha256 2dea7a2f07f4eaee9a4fbf46840b84da3106dd93e50be14552ba23447bb36394).
+  First 13-frame chunk landed f7708b78 under parent steer; driver then
+  finished 60/60, camera re-aimed facade-side (side -1.2) so traffic
+  lanes enter frame, and the full cut was re-rendered clean 1-60.
+  Eye-check f1/20/40/60: f20 carmine CarConcept full side driving past
+  + graphite parked; f40 pearl far-lane car + parked; f60 pearl distant
+  + parked; feet planted contact shadows, hair seated, no grain.
 - No Steam/GTA material in scene: DepotDownloader owned depots not yet
   authenticated (parent lane), no readable Steam files held, nothing
   claimed GTA/Steam. Temporary lawful city, replaced piece by piece.
@@ -29,11 +32,11 @@ hold hours for full 60 under load/OOM retries; full cut owed, resumable.
 3. ToyCar retired. Real uncovered car: Khronos CarConcept sample,
    CC BY 4.0 (Eric Chadwick / Darmstadt Graphics Group), paint/glass/
    interior/tires PBR, scaled 4.6m. Graphite parked uncovered at curb
-   s=-11 perp=5.2 visible textured in every landed frame (eye-checked
-   f1/f7/f13, contact-sheet zoom crop); carmine near-lane + pearl
-   far-lane linked duplicates driving both lanes with suspension bob.
-   Moving pass visibility lands in frames 14-60 (owed, not yet proven
-   in rendered frames; transform gate proven).
+   s=-11 perp=5.2 visible textured in every frame; carmine near-lane +
+   pearl far-lane linked duplicates driving both lanes with suspension
+   bob, visible passes eye-checked f20 (carmine) and f40/f60 (pearl).
+   Camera side +2.3 rotated view away from road (traffic 41deg off-axis,
+   out of frame); side -1.2 facade-side fixes it, faces still readable.
 4. Buildings: Poly Haven CC0 blue_plaster_weathered + brick_wall_006
    full 2K PBR sets pulled and wired (alternating footprint buildings,
    brick storefronts); modular urban apartments facade kit (real
@@ -51,15 +54,16 @@ hold hours for full 60 under load/OOM retries; full cut owed, resumable.
   feminine idle frame1 -> smootherstep blend -> walk -> blend -> idle.
 - FLOORGATE sole_clear_mm 4.0 every rendered frame (drawn surface).
 - HAIRGATE root_offset_err_mm 0.0 (Adri hair source-exact).
-- SELFCOLL positive, min_clear_mm >= 2.2 in chunk, no pose lift.
+- SELFCOLL-GATE 60 frames both, min_clear_mm 2.1, no pose lift.
+- GAITMEASURE kiriko cadence 111spm foot_swing 771mm; adri 103spm
+  foot_swing 571mm (individual cadence held).
 - Facing == velocity (dot=1.0), camera front hemisphere asserted.
 - Kiriko source outfit/tattoos, native 1280x720, OIDN, no grain
   eye-check f1/f7/f13: feet planted + contact shadows, hair seated.
 
 ## Defects plain
-- Chunk only: 13/60 frames, 1.08s of 5s. Full cut owed via driver.
-- Moving-car pass not yet visible in landed frames (parked uncovered
-  car is); frames 20/40/60 eye-check owed with full cut.
-- Render texture cap 768-1024px (OOM), below 2K source; right horizon
-  still pale sky strip above parked car; no trees; 12fps; no voice.
+- Render texture cap 768px (OOM), below 2K source; across-street
+  footprint buildings read flat pastel at distance (plaster/brick PBR
+  wired, facade-kit windows on street-wall side); left horizon pale
+  sky strip; no trees; 12fps; no voice.
 - Temporary CC0/CC-BY city, never claimed GTA/Steam.
