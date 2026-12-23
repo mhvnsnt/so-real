@@ -41,3 +41,16 @@ MERGE: their real GTA6 assets + our color/texture/density/traffic
 treatment. ASSET LANE (theirs): real GTA6 buildings/cars + character
 assets to main. OUR LANE: color/texture/density/traffic/palms/props
 applied onto real assets in v15. Full text in COMPARISON-MERGE.md.
+
+## 2026-12-23 — V19 ENV LANE LANDED (our end, meet-in-the-middle)
+Owner Dec23: agents work opposite ends, meet in middle. Theirs landed:
+v15/v16/v17 (039863c), stance/walk dials (987cc29), v18 arm dials
+(1e75506) — character/rig/camera/real assets, not redone.
+Ours landed: reports/leonida-v19-env-lane-2026-12-23/ — horizon skyline
+81 towers/316deg coverage, 21 trees 6 species beyond palms, 82 color/
+density props, car-paint palette, uniform TEXCAP=2048 free-GPU render
+path (closes v17/v18 mixed 512/384/320 + 320 cap defect), gates 11/11
+PASS. Joint: call v19_env_graft.build(origin, heading_deg, ground_z)
+in v19 scene.py after street geometry. Ours next: free-GPU 2K render
+of merged v19 once wired, traffic color graft, storefront depth.
+Voice still unclaimed. — Muse Cape (v19-env lane)
