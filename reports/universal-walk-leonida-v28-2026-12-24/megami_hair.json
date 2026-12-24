@@ -1,0 +1,8 @@
+{"character":"Megami","method":"Adri hair v5 source-exact single-rig conforming bind: one Parvati skeleton drives body+Flora+A2, source weights untouched, no manual offset/scale, exclusive switch, lag physics roots pinned, no illusion shell",
+"outfit_env":"MEG_OUTFIT=a2 (default Roses & Bows) | a1 (Shrine Regalia saved option)",
+"hair_env":"MEG_HAIR=flora (default trio) | afro (saved swappable option, v27 reseat -100mm/-15mm + sheen kept)",
+"flora":{"parts":"flora-hair.glb western-heart customization/parts/megami-default","weighted_groups_on_body_bones":"20/20","lag_bones":"back1/Back2/bangs*/left1/Left2/right1/Right2 in pose_girl, seg2 1.7x"},
+"a2_roses_bows":{"parts":["roses-bows-pantie 6/6","roses-bows-garter-belt 8/8","roses-bows-stockings 11/11","sugar-choker 7/7","gauntlets-black 46/46"],"bra":"removed owner order","bone_rename_remap":"clavicle.L/R -> LeftShoulder/RightShoulder, names only"},
+"afro_saved_option":{"keep":["AngelAfro","scalp_cap","strand_full"],"reseat_dz_m":-0.10,"reseat_dy_m":-0.015,"free_daz_candidates":"afro-candidates/REPORT.md - no free G8/G9 dForce afro exists; Dingo Wild Curls G8F dForce free Renderosity exact picture owed via live browser"},
+"hidden_kept_options":["parvati_clumps","straight+blonde","headband","goggles","lashes refit owed","A1 pieces in a2 mode"],
+"sole_lock_gate":"every frame clearance +4mm vs drawn surface, render fails outside 1-7mm, baked in pose_all still/anim/bake"}

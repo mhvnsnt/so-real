@@ -1,0 +1,23 @@
+{
+ "universal-walk-leonida-v28-megami-trio12.mp4.b64.000": "e4688d8d27b8042ad92a4010bed4ddddeee01c1a5621bc589199f6f51fd0f7f1",
+ "contact-sheet.jpg.b64.000": "563f43b4ddb8a3a96f9fb6cb7527869a7ada125cc6d66fa6b27ff84a4fd782a3",
+ "megami-closeup.jpg.b64.000": "d0abf5d18150936347e95f5eae3d4cd39030d98506af79bb70b5cafe8969adde",
+ "afro-candidates_contact-sheet.jpg.b64.000": "261d39813493d9fe58224e26ada2968e48b9344502c05d807bb780a6a81c02ba",
+ "REPORT.md": "b129b7fffc38d169d4dc54c97db94bd9878696b016613c3aa83b3130e4d130c9",
+ "PED_AVOIDANCE_SOURCES.md": "0c72e9f20454bfb991e9747573eff74030c63290b4d687336d4f205d777ea576",
+ "GTA6_QUALITY_TARGET.md": "9d7e3d21d10b027a608f818bac4faaa9c63983890eb987486bd113631587b74b",
+ "FOOT_IK_SOURCES.md": "b7387c9f47636eb9e0a41e3b4cc47445afb20c9c492e0db7cef1d33e323f1ad8",
+ "land.py": "771b321577ca02cab010da56135b49a2561d58a6a4c54b691f2ae21fb1a9be0f",
+ "scene.py": "8bdd9e91ae190d7b773112edf32fa05964c95ecb8f24ad4a81134684a2b558d2",
+ "render_driver.sh": "74de949fa62c7e75310979b2b07e00c47011b53e0ced9501694f9721f4b416ef",
+ "EXPORTER_AUDIT.md": "949c45c2e1564d1bcf569eb72ff4e17b691734cb26d8532420d292adf2df02c6",
+ "finish28.sh": "80c923dd9070bc4528f4093ea11dffd737ac4b25469d6668b5df030aee1f931d",
+ "megami_hair.json": "752fb4baefc6fb7ff92bff93a1469b835028d41151b27a505f4be472be1c0ad1",
+ "strip_megami_morphs.py": "ca2a282b12bc452135be4666d0b3d939e39c678ad8e99870c9495decd3af0880",
+ "finish.sh": "d8a4c509dca60a044f4851f18c9f5e502e8c2c1682fa3ca5ba7c1614e9d3ce84",
+ "feminine_arm_dials.json": "c201a5034f52416cf4268ad4771c859ce0c5d20e46f1a3e82af58bcbb02b7df1",
+ "megami_personality.json": "b2618339762f523cfb3ea2f83eb39c0ad17449e26be186a0fe4c791d4579d135",
+ "README.md": "c95572ff32cdd2ce45b230a1a1b4b94e2ea16e99d327458d30a050aabda30871",
+ "kiriko_default_draft_walk.json": "69859db8d9c522a178dd67e2e08f025bcc775535b8c3a6d178585b5a00f65a8e",
+ "adri_default_draft_walk.json": "a3807b115cce3116b2c028385422afb8c49fa8d762b77c8b89d1a160db9389f6"
+}
