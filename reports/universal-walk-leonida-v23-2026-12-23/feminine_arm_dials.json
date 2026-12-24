@@ -1,0 +1,72 @@
+{
+ "pack": "so-real feminine arm/stance/walk dials v2 (applied v19, owner keep-upgrading Dec 23)",
+ "base": "default draft walks (KirikoWalk/AdriWalk shipped exact), additive layer only, ARM_LAYER=0 = v17",
+ "sources_studied": [
+  "CMU Graphics Lab mocap subject 137 stylized: 137_38 Sexy Lady Walk, 137_24 Graceful Lady Walk, 137_37/23 waits (mocap.cs.cmu.edu, free all uses; direct server empty reply Dec 23, BVH mirror content failed execution-risk check and was not used)",
+  "DAZ Genesis 8 pose controls: Quick Step (Feet Twist outside 15%, Legs Out 2% casual; Arms Up Down fits arms to hips per body), Hand on Hip (Right Hand Grasp + Arms Up Down per body shape)",
+  "DAZ aniBlock/partial pattern: Walk Feminine G8 (7 arm / 6 hand / 12 face / 3 breast layers), Everyday Walking G9+G8 partials+mirrors, PTF Idle States G9",
+  "Biomechanics: women greater pelvic obliquity, transverse pelvis+torso rotation, greater arm swing; shoulder swing largely passive from torso counter-rotation, elbows softly bent, arms opposite legs (PLOS One 2020 e0237449; Bruijn et al. preferred-speed gait)"
+ ],
+ "arm_dials": {
+  "swing_add_rad": "extra shoulder fore-aft swing phased opposite same-side leg",
+  "elbow_base_rad": "soft elbow carry (never straight locked arm)",
+  "elbow_pulse_rad": "elbow deepens as hand comes forward, phase-lagged",
+  "carry_out_rad": "DAZ Arms Up Down equivalent: arms clear wide hips per body",
+  "wrist_soft_rad": "relaxed wrist lag behind forearm",
+  "clav_rad": "clavicle/shoulder roll counter-rotating pelvis",
+  "asym": "L/R amplitude difference, real walks not symmetrical",
+  "lag_rad": "elbow/wrist phase lag behind shoulder (passive swing)",
+  "finger_soft": "relaxed finger curl over clip, not claw"
+ },
+ "per_girl": {
+  "kiriko_sultry": {
+   "swing_add": 0.08,
+   "elbow_base": 0.18,
+   "elbow_pulse": 0.12,
+   "carry_out": 0.06,
+   "wrist_soft": 0.09,
+   "clav": 0.04,
+   "asym": 0.2,
+   "lag": 0.38,
+   "finger_soft": 0.18,
+   "character": "slower sultry: deeper soft elbow, hand brushes hip line, more asymmetry, longer lag"
+  },
+  "adri_bright": {
+   "swing_add": 0.08,
+   "elbow_base": 0.13,
+   "elbow_pulse": 0.15,
+   "carry_out": 0.1,
+   "wrist_soft": 0.12,
+   "clav": 0.05,
+   "asym": 0.12,
+   "lag": 0.55,
+   "finger_soft": 0.22,
+   "character": "brighter bouncier: bigger swing, livelier elbow pulse, arms clear rainbow pants, springier wrist; v19 real .001 segment share (v18 share was 0.0 no-op, in-scene 344mm vs FK ~455mm)",
+   "seg_share_001": 0.5,
+   "back_limit": 0.7,
+   "carry_signs": "outL=+1 outR=-1 CALIB-measured v19 (v18 signs reversed: carry pushed hands into hips, self-collision push ate swing)"
+  }
+ },
+ "gates": [
+  "floor sole +4.0mm drawn surface",
+  "hair 0.0mm",
+  "self-collision positive no pose lift",
+  "facing==velocity",
+  "blend no snap",
+  "hand fore-aft swing measured before/after",
+  "eye-check frames, name on panel"
+ ],
+ "fk_measured": {
+  "method": "offline FK from shipped action json rest+curves, additive layer simulated exactly as scene _add_rot",
+  "kiriko_before": "hand fore-aft 336/345mm L/R, elbow interior 138-147deg mean143 (near-straight stiff), hand lat 266mm",
+  "kiriko_after": "hand fore-aft 484/470mm, elbow 124-145 mean134-136, hand lat 296mm, hand z +45mm",
+  "adri_before": "hand fore-aft 299/307mm (FK chain excl .001 segs), elbow 140-156 mean146-147, hand lat 295-309mm",
+  "adri_after": "hand fore-aft 461/452mm, elbow 135-146 mean141, hand lat 327-340mm, hand z +38mm",
+  "phase": "handL fore-aft max clip frame17/32, handR frame1/32, opposite same-side foot; ARM_PHASE0=-1.77"
+ },
+ "v19": {
+  "adri_fix": "root cause: carry-out Z signs reversed for Adri rig (CALIB: +Z upper_arm.L lat -46mm outward, +Z upper_arm.R lat -48mm inward) + .001 share was 0.0 no-op. Fix signs, seg_share 0.50, back_limit 0.70, swing_add 0.08, elbow_pulse 0.15, carry_out 0.10. Measured in-scene arm_swing 344->475mm (target >=420, FK ~455), Kiriko 460mm, cadence 103 vs 111 unchanged, self-coll min +2.1mm Adri/+2.4mm Kiriko measure mode",
+  "dani": "real Walk_Loop from held xxxsl-clothing-quality dani_anim.glb (real-walks copy Jog only), speed 1.30->1.15 m/s walk pace",
+  "texture_caps": "TEXCAP 320->640, GIRL_CAP 256->512, PROP/PED 256->384, memory-wait resumable driver"
+ }
+}
