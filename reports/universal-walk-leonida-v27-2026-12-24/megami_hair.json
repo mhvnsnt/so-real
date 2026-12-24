@@ -1,0 +1,10 @@
+{"character":"Megami","method":"Adri hair v5 source-exact: source hierarchy kept, exclusive switch, seat measured, lag physics roots pinned, collision approx gated, no illusion shell",
+"mode_env":"MEG_HAIR=afro (default) | all (v26 stacked defect A/B)",
+"afro_only_hide":["parvati_clumps","straight+blonde","headband","goggles","lashes (~60mm low, refit owed)"],
+"keep":["AngelAfro","scalp_cap","strand_full body"],
+"reseat":{"dz_m":-0.10,"dy_m":-0.015,"note":"audit proof seats shell on scalp, face framed"},
+"material":"scene-only warm near-black + sheen 0.6, source untouched",
+"physics":"MEG_HAIR_BONES lag chains in pose_girl, seg2 lags 1.7x, roots pinned",
+"a2_roses_bows":{"parts":["flora-hair","roses-bows-pantie","roses-bows-garter-belt","roses-bows-stockings","sugar-choker","gauntlets-black"],
+"source":"western-heart customization/parts/megami-default per customization/profiles/megami.json placement 0",
+"bra":"removed owner order","eyes":"yellow tiger registered, texture swap owed in scene"}}
