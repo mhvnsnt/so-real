@@ -1,0 +1,19 @@
+{
+ "universal-walk-leonida-v26-megami-trio12.mp4.b64.000": "9a7f7ba5499e5c7b7fd8dbd3812a5e8bbece72ba2428df643a2e8e7999ba0510",
+ "contact-sheet.jpg.b64.000": "d498bdeb71f3e7ec93df2313521d185374a3016be540ad55298aa643b1316ab3",
+ "megami-closeup.jpg.b64.000": "7b022c6ffcb4d4d5f94d4c448be589c3e39f68e20ede024a24b340a72eeb042f",
+ "REPORT.md": "4da20dd8536d3c0c7d93dd924b25b65e3ab7262cd85e8f7fd600b06086fc4497",
+ "PED_AVOIDANCE_SOURCES.md": "0c72e9f20454bfb991e9747573eff74030c63290b4d687336d4f205d777ea576",
+ "GTA6_QUALITY_TARGET.md": "9d7e3d21d10b027a608f818bac4faaa9c63983890eb987486bd113631587b74b",
+ "FOOT_IK_SOURCES.md": "b7387c9f47636eb9e0a41e3b4cc47445afb20c9c492e0db7cef1d33e323f1ad8",
+ "land.py": "b1dcf54ceb8e0f2e27e1c4045139afa9cdb2b17d4f55fb8f2582f1a33e6d858c",
+ "scene.py": "2caf9b88118a374e0c4c090f72294c5b566057e998d9e7ddba55ec96fa791b23",
+ "render_driver.sh": "70d4ba32dd99ae7d5db4d37fcb1647643f33abcf389fe6ebd1702d0cee8e07e3",
+ "strip_megami_morphs.py": "ca2a282b12bc452135be4666d0b3d939e39c678ad8e99870c9495decd3af0880",
+ "finish.sh": "8c07a0fcbf8d5daa8f9514e9edbe558d0270da0cad02dcec0b9adb4cff68b30b",
+ "feminine_arm_dials.json": "c201a5034f52416cf4268ad4771c859ce0c5d20e46f1a3e82af58bcbb02b7df1",
+ "megami_personality.json": "b2618339762f523cfb3ea2f83eb39c0ad17449e26be186a0fe4c791d4579d135",
+ "README.md": "c95572ff32cdd2ce45b230a1a1b4b94e2ea16e99d327458d30a050aabda30871",
+ "kiriko_default_draft_walk.json": "69859db8d9c522a178dd67e2e08f025bcc775535b8c3a6d178585b5a00f65a8e",
+ "adri_default_draft_walk.json": "a3807b115cce3116b2c028385422afb8c49fa8d762b77c8b89d1a160db9389f6"
+}
