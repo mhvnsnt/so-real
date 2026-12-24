@@ -54,3 +54,14 @@ PASS. Joint: call v19_env_graft.build(origin, heading_deg, ground_z)
 in v19 scene.py after street geometry. Ours next: free-GPU 2K render
 of merged v19 once wired, traffic color graft, storefront depth.
 Voice still unclaimed. — Muse Cape (v19-env lane)
+
+## 2026-12-23 — V22 ENV LANE LANDED (our end, owner why-stopped resume)
+Theirs checked: v19 chunk22, v20 foot-IK chunk50, v21 idle proof24
+(3bc5b5f) — character end, not duplicated. Ours: reports/
+leonida-v22-env-lane-2026-12-23/ traffic 8-paint graft (was Pearl/
+Graphite only), 19 storefront depth modules, day/dusk/night variants,
+voice lane CLAIMED+prepped (VOICE-PREP.md, blocked lines.json/owner
+voice). Gates 13/13 PASS. 2K free-GPU render blocked exact: scene
+assets (work/assets, leonida.npz, lines.json, ground.bin.gz) absent
+repo+VM, no GPU/blender here; Colab path ready hour bundle lands.
+— Muse Cape (v22-env lane)

@@ -1,0 +1,575 @@
+{
+ "seed": 20261223,
+ "palette": {
+  "flamingo_pink": [
+   0.96,
+   0.45,
+   0.62
+  ],
+  "coral": [
+   0.98,
+   0.52,
+   0.38
+  ],
+  "turquoise": [
+   0.16,
+   0.78,
+   0.75
+  ],
+  "seafoam": [
+   0.45,
+   0.9,
+   0.72
+  ],
+  "sunny_yellow": [
+   0.99,
+   0.83,
+   0.25
+  ],
+  "mango": [
+   0.99,
+   0.65,
+   0.2
+  ],
+  "lilac": [
+   0.72,
+   0.58,
+   0.92
+  ],
+  "sky_blue": [
+   0.35,
+   0.65,
+   0.98
+  ],
+  "poinciana_red": [
+   0.92,
+   0.22,
+   0.16
+  ],
+  "stucco_white": [
+   0.96,
+   0.93,
+   0.87
+  ]
+ },
+ "car_paints": [
+  "flamingo_pink",
+  "turquoise",
+  "sunny_yellow",
+  "coral",
+  "lilac",
+  "sky_blue",
+  "poinciana_red",
+  "seafoam"
+ ],
+ "traffic_paints": [
+  {
+   "slot": "near",
+   "s0": -19,
+   "lane": 1,
+   "speed": 4.1,
+   "was": "CarConcept stock paint",
+   "paint": "flamingo_pink",
+   "rgb": [
+    0.96,
+    0.45,
+    0.62
+   ],
+   "shader": {
+    "metallic": 0.85,
+    "roughness": 0.34,
+    "coat_weight": 1.0,
+    "coat_roughness": 0.05,
+    "specular_ior": 0.7
+   },
+   "material_name": "Paint Leonida flamingo_pink"
+  },
+  {
+   "slot": "far",
+   "s0": 13,
+   "lane": -1,
+   "speed": 4.4,
+   "was": "Pearl",
+   "paint": "coral",
+   "rgb": [
+    0.98,
+    0.52,
+    0.38
+   ],
+   "shader": {
+    "metallic": 0.85,
+    "roughness": 0.34,
+    "coat_weight": 1.0,
+    "coat_roughness": 0.05,
+    "specular_ior": 0.7
+   },
+   "material_name": "Paint Leonida coral"
+  },
+  {
+   "slot": "third",
+   "s0": -36,
+   "lane": 1,
+   "speed": 5.9,
+   "was": "Graphite",
+   "paint": "poinciana_red",
+   "rgb": [
+    0.92,
+    0.22,
+    0.16
+   ],
+   "shader": {
+    "metallic": 0.85,
+    "roughness": 0.34,
+    "coat_weight": 1.0,
+    "coat_roughness": 0.05,
+    "specular_ior": 0.7
+   },
+   "material_name": "Paint Leonida poinciana_red"
+  },
+  {
+   "slot": "parked",
+   "s": -11,
+   "perp": 5.2,
+   "was": "Graphite",
+   "paint": "turquoise",
+   "rgb": [
+    0.16,
+    0.78,
+    0.75
+   ],
+   "shader": {
+    "metallic": 0.85,
+    "roughness": 0.34,
+    "coat_weight": 1.0,
+    "coat_roughness": 0.05,
+    "specular_ior": 0.7
+   },
+   "material_name": "Paint Leonida turquoise"
+  },
+  {
+   "slot": "parked2",
+   "s": -24,
+   "perp": -5.2,
+   "was": "Pearl",
+   "paint": "lilac",
+   "rgb": [
+    0.72,
+    0.58,
+    0.92
+   ],
+   "shader": {
+    "metallic": 0.85,
+    "roughness": 0.34,
+    "coat_weight": 1.0,
+    "coat_roughness": 0.05,
+    "specular_ior": 0.7
+   },
+   "material_name": "Paint Leonida lilac"
+  }
+ ],
+ "storefronts": [
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": -41.66,
+   "perp": -8.5,
+   "w": 8.67,
+   "recess_m": 1.21,
+   "glass_h": 2.65,
+   "mullions": 6,
+   "awning": false,
+   "awning_color": "coral",
+   "sign_color": "coral",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": -31.89,
+   "perp": -8.5,
+   "w": 9.89,
+   "recess_m": 1.32,
+   "glass_h": 3.01,
+   "mullions": 7,
+   "awning": false,
+   "awning_color": "mango",
+   "sign_color": "flamingo_pink",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": -22.01,
+   "perp": -8.5,
+   "w": 8.03,
+   "recess_m": 0.86,
+   "glass_h": 2.99,
+   "mullions": 5,
+   "awning": false,
+   "awning_color": "poinciana_red",
+   "sign_color": "poinciana_red",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": -4.98,
+   "perp": -8.5,
+   "w": 8.86,
+   "recess_m": 0.94,
+   "glass_h": 3.15,
+   "mullions": 6,
+   "awning": true,
+   "awning_color": "poinciana_red",
+   "sign_color": "flamingo_pink",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": 4.22,
+   "perp": -8.5,
+   "w": 8.58,
+   "recess_m": 1.5,
+   "glass_h": 2.66,
+   "mullions": 6,
+   "awning": true,
+   "awning_color": "flamingo_pink",
+   "sign_color": "sky_blue",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": 13.84,
+   "perp": -8.5,
+   "w": 8.3,
+   "recess_m": 1.32,
+   "glass_h": 3.24,
+   "mullions": 5,
+   "awning": false,
+   "awning_color": "sunny_yellow",
+   "sign_color": "coral",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": 22.02,
+   "perp": -8.5,
+   "w": 6.09,
+   "recess_m": 1.27,
+   "glass_h": 3.19,
+   "mullions": 4,
+   "awning": true,
+   "awning_color": "poinciana_red",
+   "sign_color": "stucco_white",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": 29.7,
+   "perp": -8.5,
+   "w": 8.29,
+   "recess_m": 0.9,
+   "glass_h": 2.95,
+   "mullions": 5,
+   "awning": true,
+   "awning_color": "poinciana_red",
+   "sign_color": "seafoam",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": 38.34,
+   "perp": -8.5,
+   "w": 7.55,
+   "recess_m": 0.94,
+   "glass_h": 2.8,
+   "mullions": 5,
+   "awning": false,
+   "awning_color": "turquoise",
+   "sign_color": "lilac",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": -1,
+   "s": 47.73,
+   "perp": -8.5,
+   "w": 9.91,
+   "recess_m": 1.34,
+   "glass_h": 2.95,
+   "mullions": 7,
+   "awning": true,
+   "awning_color": "sky_blue",
+   "sign_color": "turquoise",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": -41.62,
+   "perp": 8.5,
+   "w": 8.77,
+   "recess_m": 1.38,
+   "glass_h": 2.72,
+   "mullions": 6,
+   "awning": true,
+   "awning_color": "seafoam",
+   "sign_color": "turquoise",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": -32.02,
+   "perp": 8.5,
+   "w": 8.8,
+   "recess_m": 1.49,
+   "glass_h": 2.86,
+   "mullions": 6,
+   "awning": true,
+   "awning_color": "poinciana_red",
+   "sign_color": "lilac",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": -5.81,
+   "perp": 8.5,
+   "w": 6.64,
+   "recess_m": 1.52,
+   "glass_h": 3.28,
+   "mullions": 4,
+   "awning": true,
+   "awning_color": "flamingo_pink",
+   "sign_color": "poinciana_red",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": 2.88,
+   "perp": 8.5,
+   "w": 8.94,
+   "recess_m": 1.4,
+   "glass_h": 2.7,
+   "mullions": 6,
+   "awning": true,
+   "awning_color": "sunny_yellow",
+   "sign_color": "sunny_yellow",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": 11.24,
+   "perp": 8.5,
+   "w": 6.68,
+   "recess_m": 0.8,
+   "glass_h": 3.39,
+   "mullions": 4,
+   "awning": true,
+   "awning_color": "sky_blue",
+   "sign_color": "mango",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": 18.31,
+   "perp": 8.5,
+   "w": 6.56,
+   "recess_m": 1.5,
+   "glass_h": 3.2,
+   "mullions": 4,
+   "awning": false,
+   "awning_color": "sunny_yellow",
+   "sign_color": "flamingo_pink",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": 26.55,
+   "perp": 8.5,
+   "w": 8.65,
+   "recess_m": 1.06,
+   "glass_h": 3.27,
+   "mullions": 6,
+   "awning": true,
+   "awning_color": "sky_blue",
+   "sign_color": "lilac",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": 36.51,
+   "perp": 8.5,
+   "w": 9.91,
+   "recess_m": 1.13,
+   "glass_h": 3.12,
+   "mullions": 7,
+   "awning": false,
+   "awning_color": "lilac",
+   "sign_color": "stucco_white",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  },
+  {
+   "kind": "storefront",
+   "side": 1,
+   "s": 46.54,
+   "perp": 8.5,
+   "w": 8.46,
+   "recess_m": 1.39,
+   "glass_h": 2.78,
+   "mullions": 6,
+   "awning": true,
+   "awning_color": "turquoise",
+   "sign_color": "seafoam",
+   "sign_emissive_day": 0.25,
+   "sign_emissive_night": 2.4,
+   "interior_glow_day": 0.35,
+   "interior_glow_night": 1.8,
+   "threshold_m": 0.45
+  }
+ ],
+ "time_variants": {
+  "day": {
+   "sun_energy": 5.4,
+   "sun_color": [
+    1.0,
+    0.92,
+    0.82
+   ],
+   "sun_elev_deg": 52,
+   "hdri_strength": 1.0,
+   "exposure": 0.0,
+   "sign_emissive": 0.25,
+   "interior_glow": 0.35,
+   "lamp_emissive": 0.0,
+   "headlight_emissive": 6.0,
+   "window_emissive": 0.3
+  },
+  "dusk": {
+   "sun_energy": 2.2,
+   "sun_color": [
+    1.0,
+    0.55,
+    0.3
+   ],
+   "sun_elev_deg": 9,
+   "hdri_strength": 0.45,
+   "exposure": 0.15,
+   "sign_emissive": 1.6,
+   "interior_glow": 1.4,
+   "lamp_emissive": 3.0,
+   "headlight_emissive": 10.0,
+   "window_emissive": 1.2
+  },
+  "night": {
+   "sun_energy": 0.12,
+   "sun_color": [
+    0.55,
+    0.65,
+    0.95
+   ],
+   "sun_elev_deg": -6,
+   "hdri_strength": 0.08,
+   "exposure": 0.35,
+   "sign_emissive": 2.4,
+   "interior_glow": 1.8,
+   "lamp_emissive": 5.0,
+   "headlight_emissive": 14.0,
+   "window_emissive": 1.8
+  }
+ },
+ "render": {
+  "texcap_city": 2048,
+  "texcap_girls": 2048,
+  "samples_min": 16,
+  "denoise": "OIDN",
+  "res": [
+   1280,
+   720
+  ],
+  "route": "Colab T4 / Oracle free GPU $0, in-engine Blender Cycles"
+ }
+}
