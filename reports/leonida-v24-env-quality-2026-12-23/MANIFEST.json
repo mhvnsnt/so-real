@@ -1,0 +1,39 @@
+{
+ "lane": "v24-env",
+ "base": "eab4542",
+ "gates": "12/12",
+ "proof": {
+  "res": "1280x720",
+  "samples": 32,
+  "athr": 0.1,
+  "bounces": 4,
+  "oidn": true
+ },
+ "build": {
+  "towers": 81,
+  "trees_island_instances": 21,
+  "props": 82,
+  "storefronts": 19,
+  "real_pbr_facades": 10,
+  "procedural_fallback": 0
+ },
+ "inventory_held": "8/11",
+ "files": {
+  "COMMUNITY-INVENTORY-V24.md": "fe358bc9d71d7a9ba8178aa70380cee95090448842e75378cf907dbde9de47bd",
+  "MERGED-IN-AUDIT.md": "f30c782ee5a08dd0623fad2a0f9f7cf16150a695c614eb6a099498d0866671aa",
+  "PULL-MANIFEST.json": "e22f52ea5dd149a58e85e0d89c80e9f04aba46de117baf72a9d3ef821339d4d6",
+  "REPORT.md": "161fffe973e0bdcf7d2ee58ffeb57bfad4c28ba0fb0049881c4b6ba85ed999b7",
+  "contact-sheet.jpg": "6fc61b734c95e51de06a5be0c3206d501c2fd61de72318f5282e053d0f5814f8",
+  "gates.py": "0dc377bf80422e89be70f85b15529094f00e682d706e1021b5e8ce3704434aac",
+  "proof-a-downstreet.png": "d6e6ef929b6fb0a292803683389bc58f2bb09fa9a24161e9904df02bbc698fbf",
+  "proof-b-storefronts.png": "f79c0467aca5afeb2bf02978ef5962b6f2bec61069aeacbdd741dbe5e78115dd",
+  "proof-c-skyline.png": "ec0bc104d2b1cecd15adcde09a0c81c08ccc22b942d6d33dcacce44bc82dd17a",
+  "proof_scene_v24.py": "7f85d8d198e007500bd2ff3cd195b502ac089a0cec082c4c937b4fc7888f9eff",
+  "pull_assets.py": "c803e4397e564add69960b02db5b52f39bf8d678906203a0d5d75f48426bb0bf",
+  "v19_env_planner.py": "1e1df37e27924f61b3097db6e62d8a4ea145a89e8232979774daa241802aa3e8",
+  "v22_env_planner.py": "dd3a233d973f94b7834f0ef64963696a5d99a364564133baa671f8c1943cbb86",
+  "v23_env_graft.py": "1ccfc963b20dc7d5b26aa1d33d16d66e2df086ee6090d2ed8f018c4f9afb6ca6",
+  "v23_env_planner.py": "3b2811450387cf5e92c816efe9094e40213fc7ea596cd28596ef397958262f36",
+  "v24_env_graft.py": "816587ec5da083647489417cc0a22d5b9058c416e0c7fc659a7cdee77f0e24f1"
+ }
+}

@@ -74,3 +74,13 @@ car palette MISSING. Incorporated 0/5 in actual cut. Now grafted:
 integrate_v22.py inserts v19+v22 grafts into newest scene (verified
 v21 base, idempotent, compiles) + render_driver_2k.sh uniform 2048.
 — Muse Cape (v22-env lane)
+
+## 2026-12-23 — v24 env quality ceiling (Cape env lane)
+Merged-in audit v15-v23 (MERGED-IN-AUDIT.md); v23 defects fixed:
+real Poly Haven CC0 2K PBR saturated facades, island_tree_01
+instanced 21/21, OIDN s32 1280x720 proof (Fringe v22 floor+).
+Community inventory 8/11 held/wired; GTA meshes/textures/anims
+missing (no own-copy archive, Steam checked) — unlock GTA V PC
+-> CodeWalker -> Sollumz -> planner slots. Gates 12/12.
+reports/leonida-v24-env-quality-2026-12-23/
+— Muse Cape (v24-env lane)
