@@ -41,6 +41,15 @@ Held 6/11 categories; GTA meshes/textures/anims missing 5/11,
 unlock = readable own-copy GTA V -> CodeWalker+_Sollumz export
 into planner-addressed slots. No leaked/pirated assets pulled.
 
+## Proof (eye-checked)
+Env-only Cycles CPU 640x360 samples8 no denoise (grain named),
+3 angles contact-sheet.jpg: window grid reads on towers, cornice/
+setback/balcony detail visible, storefront coat glass + letter-bar
+signs + awnings read, multi-cluster trees. Defects: pastel wash
+vs their saturated PBR, canopy still blobby vs pulled island_tree,
+grain. Build 2.5s / 3371 objects (shared-template meshes; bpy.ops
+per-object was >10min, fixed).
+
 ## Remaining gap to their level
 Real PBR texture maps (theirs Poly Haven 2K) vs procedural nodes;
 pulled scanned trees/props vs authored detail; render proof capped

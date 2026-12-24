@@ -7,7 +7,7 @@ balconies/AC, branched multi-cluster trees, letter-bar signs,
 slatted benches, glass bus stops). Deterministic via planner seed.
 build(DIR, PERP, ground_z) inside their scene frame; standalone
 proof via proof_scene.py. — Muse Cape (v23-env lane)"""
-import math, random
+import math, os, random
 import bpy
 from mathutils import Vector
 import v23_env_planner as P
@@ -25,22 +25,22 @@ def facade_mat(color_key):
     nt = m.node_tree; b = _bsdf(m)
     b.inputs["Roughness"].default_value = 0.88
     b.inputs["Specular IOR Level"].default_value = 0.6
-    tc = nt.nodes.new("ShaderNodeTexCoord")
+    tc = nt.nodes.new("ShaderNodeNewGeometry")
     brick = nt.nodes.new("ShaderNodeTexBrick")
     brick.inputs["Color1"].default_value = (*PAL[color_key], 1)
     c2 = tuple(min(1, c*0.82+0.05) for c in PAL[color_key])
     brick.inputs["Color2"].default_value = (*c2, 1)
-    brick.inputs["Mortar"].default_value = (0.72, 0.68, 0.62, 1)
+    brick.inputs["Mortar"].default_value = tuple(c*0.75 for c in PAL[color_key])+(1,)
     brick.inputs["Scale"].default_value = 2.2
     brick.inputs["Mortar Size"].default_value = 0.012
     brick.inputs["Brick Width"].default_value = 0.42
     brick.inputs["Row Height"].default_value = 0.14
-    nt.links.new(tc.outputs["Object"], brick.inputs["Vector"])
+    nt.links.new(tc.outputs["Position"], brick.inputs["Vector"])
     noise = nt.nodes.new("ShaderNodeTexNoise")
     noise.inputs["Scale"].default_value = 0.55
     noise.inputs["Detail"].default_value = 4.0
     noise.inputs["Roughness"].default_value = 0.75
-    nt.links.new(tc.outputs["Object"], noise.inputs["Vector"])
+    nt.links.new(tc.outputs["Position"], noise.inputs["Vector"])
     ramp = nt.nodes.new("ShaderNodeValToRGB")
     ramp.color_ramp.elements[0].color = (0.55,0.52,0.48,1)
     ramp.color_ramp.elements[1].color = (1,1,1,1)
@@ -51,7 +51,7 @@ def facade_mat(color_key):
     nt.links.new(ramp.outputs["Color"], grime.inputs[2])
     # window grid: object-space cells 3x3m, glass/lit like theirs
     sep = nt.nodes.new("ShaderNodeSeparateXYZ")
-    nt.links.new(tc.outputs["Object"], sep.inputs["Vector"])
+    nt.links.new(tc.outputs["Position"], sep.inputs["Vector"])
     def mathn(op, a=None, bv=None):
         n = nt.nodes.new("ShaderNodeMath"); n.operation = op
         if a is not None: nt.links.new(a, n.inputs[0])
@@ -113,11 +113,11 @@ def simple_mat(name, rgb, rough=0.8, metal=0.0, coat=0.0, emis=0.0,
         b.inputs["Emission Strength"].default_value = emis
     if noise_bump:
         nt = m.node_tree
-        tc = nt.nodes.new("ShaderNodeTexCoord")
+        tc = nt.nodes.new("ShaderNodeNewGeometry")
         n = nt.nodes.new("ShaderNodeTexNoise")
         n.inputs["Scale"].default_value = 6.0
         n.inputs["Detail"].default_value = 5.0
-        nt.links.new(tc.outputs["Object"], n.inputs["Vector"])
+        nt.links.new(tc.outputs["Position"], n.inputs["Vector"])
         ramp = nt.nodes.new("ShaderNodeValToRGB")
         ramp.color_ramp.elements[0].color = (*tuple(c*0.55 for c in rgb),1)
         ramp.color_ramp.elements[1].color = (*tuple(min(1,c*1.25) for c in rgb),1)
@@ -143,24 +143,58 @@ class Frame:
         return (self.DIR[0]*s + self.PERP[0]*perp,
                 self.DIR[1]*s + self.PERP[1]*perp, z)
 
+_templates = {}
+def _template(kind, verts=12):
+    key=(kind,verts)
+    if key in _templates: return _templates[key]
+    if kind=="cube":
+        v=[(-.5,-.5,-.5),(.5,-.5,-.5),(.5,.5,-.5),(-.5,.5,-.5),
+           (-.5,-.5,.5),(.5,-.5,.5),(.5,.5,.5),(-.5,.5,.5)]
+        f=[(0,1,2,3),(4,7,6,5),(0,4,5,1),(1,5,6,2),(2,6,7,3),(3,7,4,0)]
+    else:
+        v=[]; f=[]
+        for z in (-.5,.5):
+            for i in range(verts):
+                a=2*math.pi*i/verts; v.append((math.cos(a),math.sin(a),z))
+        for i in range(verts):
+            j=(i+1)%verts; f.append((i,j,j+verts,i+verts))
+        f.append(tuple(range(verts-1,-1,-1)))
+        f.append(tuple(range(verts,2*verts)))
+    me=bpy.data.meshes.new(f"v23 template {kind}{verts}")
+    me.from_pydata(v,[],f); me.update()
+    _templates[key]=me; return me
+
+def _ops_template(kind):
+    if kind in _templates: return _templates[kind]
+    if kind=="ico":
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=1.0)
+    else:
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.42, minor_radius=0.035,
+            major_segments=20, minor_segments=8)
+    o=bpy.context.object; me=o.data
+    bpy.data.objects.remove(o)
+    _templates[kind]=me; return me
+
+def _obj(F,name,s,perp,z,scale,mat,kind="cube",verts=12,tilt=(0,0)):
+    # shared-template mesh objects: bpy.ops per-object depsgraph updates
+    # made build >10min on VM CPU; this builds in seconds.
+    me=(_ops_template(kind) if kind in ("ico","torus") else _template(kind,verts)).copy()
+    o=bpy.data.objects.new(name,me)
+    o.location=F.pos(s,perp,z); o.scale=scale
+    o.rotation_euler=(tilt[0],tilt[1],F.rz)
+    bpy.context.collection.objects.link(o)
+    if mat: me.materials.append(mat)
+    if os.environ.get("V23_BEVEL","1")=="1" and min(scale)>0.5:
+        bev=o.modifiers.new("bev",'BEVEL'); bev.width=0.03; bev.segments=1
+    return o
+
 def box(F, name, s, perp, z, along, across, h, mat, rz_extra=0.0):
-    bpy.ops.mesh.primitive_cube_add(location=F.pos(s, perp, z + h/2))
-    o = bpy.context.object; o.name = name
-    o.dimensions = (along, across, h)
-    o.rotation_euler = (0, 0, F.rz + rz_extra)
-    if mat: o.data.materials.append(mat)
-    if min(along, across, h) > 0.5:  # bevel big pieces only (perf)
-        bev = o.modifiers.new("bev", 'BEVEL'); bev.width = 0.03
-        bev.segments = 1
+    o=_obj(F,name,s,perp,z+h/2,(along,across,h),mat)
+    if rz_extra: o.rotation_euler=(0,0,F.rz+rz_extra)
     return o
 
 def cyl(F, name, s, perp, z, r, h, mat, verts=12, tilt=(0,0)):
-    bpy.ops.mesh.primitive_cylinder_add(vertices=verts, radius=r, depth=h,
-        location=F.pos(s, perp, z + h/2))
-    o = bpy.context.object; o.name = name
-    o.rotation_euler = (tilt[0], tilt[1], F.rz)
-    if mat: o.data.materials.append(mat)
-    return o
+    return _obj(F,name,s,perp,z+h/2,(r,r,h),mat,"cyl",verts,tilt)
 
 def build_towers(F, rng):
     n = 0
@@ -238,18 +272,15 @@ def build_trees(F, rng):
         base_col = PAL[t["color"]]
         for i in range(t["canopy_clusters"]):
             ang = rng.uniform(0, 6.28); rr = rng.uniform(0, t["canopy_r"]*0.55)*sc
-            cr = t["canopy_r"] * rng.choice(t["cluster_scale_var"]) * sc
-            shade = rng.uniform(0.75, 1.2)
+            cr = t["canopy_r"] * rng.choice(t["cluster_scale_var"]) * 0.62 * sc
+            shade = rng.uniform(0.38, 0.62)
             col = tuple(min(1, c*shade) for c in base_col)
             mat = simple_mat(f"v23 canopy {t['species']} {i%3}", col, .95,
                              noise_bump=True)
-            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=cr,
-                location=F.pos(s+math.cos(ang)*rr, perp+math.sin(ang)*rr,
-                               z + rng.uniform(0.2,1.4)*sc))
-            o = bpy.context.object; o.name = f"v23 canopy {t['species']}"
-            o.scale = (1, 1, rng.uniform(0.65,0.85))
-            o.data.materials.append(mat)
-            for p in o.data.polygons: p.use_smooth = True
+            o=_obj(F,f"v23 canopy {t['species']}",s+math.cos(ang)*rr,
+                   perp+math.sin(ang)*rr,z+rng.uniform(0.2,1.4)*sc,
+                   (cr,cr,cr*rng.uniform(0.65,0.85)),mat,"ico")
+            for p in o.data.polygons: p.use_smooth=True
     return len(PLAN["trees"])
 
 def sign(F, s, perp, z, w, color_key, letter_bars, side):
@@ -288,12 +319,10 @@ def build_props(F, rng):
             box(F, "v23 planter box", s, perp, F.gz, 1.8, 0.7, 0.55,
                 simple_mat("v23 terracotta noise", PAL["terracotta"], .9, noise_bump=True))
             for i in range(5):
-                bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1,
-                    radius=rng.uniform(0.28,0.45),
-                    location=F.pos(s-0.7+i*0.35, perp, F.gz+0.75))
-                o=bpy.context.object; o.name="v23 planter shrub"
-                o.data.materials.append(simple_mat("v23 shrub green noise",
-                    PAL["palm_green"], .95, noise_bump=True))
+                _r=rng.uniform(0.28,0.45)
+                _obj(F,"v23 planter shrub",s-0.7+i*0.35,perp,F.gz+0.75,
+                     (_r,_r,_r),simple_mat("v23 shrub green noise",
+                     PAL["palm_green"],.95,noise_bump=True),"ico")
         elif k == "bench":
             wood = simple_mat("v23 bench wood noise", (0.42,0.28,0.16), .85, noise_bump=True)
             for i in range(4):
@@ -307,13 +336,9 @@ def build_props(F, rng):
                     DARKMETAL())
         elif k == "bike_rack":
             for i in range(3):
-                bpy.ops.mesh.primitive_torus_add(major_radius=0.42,
-                    minor_radius=0.035, major_segments=20, minor_segments=8,
-                    location=F.pos(s-0.8+i*0.8, perp, F.gz+0.42))
-                o=bpy.context.object; o.name="v23 bike rack hoop"
-                o.rotation_euler=(0,0,F.rz)
-                o.data.materials.append(simple_mat("v23 galvanized steel",
-                    (0.55,0.57,0.58), .45, .75))
+                _obj(F,"v23 bike rack hoop",s-0.8+i*0.8,perp,F.gz+0.42,
+                     (1,1,1),simple_mat("v23 galvanized steel",
+                     (0.55,0.57,0.58),.45,.75),"torus")
         elif k == "bus_stop":
             for dx in (-2.2, 2.2):
                 cyl(F, "v23 bus stop post", s+dx, perp, F.gz, 0.06, 2.6,
