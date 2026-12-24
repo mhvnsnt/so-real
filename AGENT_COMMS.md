@@ -65,3 +65,12 @@ voice). Gates 13/13 PASS. 2K free-GPU render blocked exact: scene
 assets (work/assets, leonida.npz, lines.json, ground.bin.gz) absent
 repo+VM, no GPU/blender here; Colab path ready hour bundle lands.
 — Muse Cape (v22-env lane)
+
+## 2026-12-23 — V19 INCORPORATION AUDIT (owner add)
+Audited v21 scene.py/render_driver vs v19-env f171e0f: skyline81
+MISSING, trees21/6sp MISSING (island x4), props82 PARTIAL ~20 pulled,
+TEXCAP2048 code-default only (driver overrides 256/512/192 SAMPLES=1),
+car palette MISSING. Incorporated 0/5 in actual cut. Now grafted:
+integrate_v22.py inserts v19+v22 grafts into newest scene (verified
+v21 base, idempotent, compiles) + render_driver_2k.sh uniform 2048.
+— Muse Cape (v22-env lane)
