@@ -1,0 +1,38 @@
+{
+ "signed": "Muse Fringe",
+ "date": "2026-12-25",
+ "owner_order": "Dec25 12:08 CST v33 good, save Megami walk template + all trio current walks; Megami start/stop arms natural like Adri/Kiriko; bake what should bake, leave rest unbaked, industry, no shortcuts",
+ "status": "APPROVED v33 walks locked as templates; v34 changes Megami idle start/stop only, walk env=1 targets/poles identical to v33",
+ "shared_systems": {
+  "blend": "idle pose crossfade to clip, quintic smootherstep WALK_ENV, idle 0-0.9s blend-in 0.9-1.8 walk blend-out 3.1-4.0 idle 4.0-5.0, frame1 stance, root velocity same curve, phase distance-driven",
+  "foot": "heel/toe/lateral BVH ground probes drawn mesh, contact weight, world foot lock, two-bone IK, slope ankle alignment, predictive curb probe, sole-lock +4.0mm gate render fails outside 1-7mm",
+  "quality_gate": "v20 floor minimum SAMPLES>=1 ATHR<=0.18 BOUNCES>=2 OIDN on tex512/girl768 CRF16, grain banned, cut chunk never quality (full60 required proof)",
+  "collision": "self-collision collision-only no lift/pose change, ped RVO avoidance, prop capsule gate, trio separation, hair wind/collision roots pinned"
+ },
+ "kiriko": {
+  "clip": "KirikoWalk shipped own rig exact, default draft saved v18 untouched",
+  "cadence_spm": 111, "cycle_m": 1.35, "phase_offset": 0.0,
+  "idle": "v21 approved relaxed sultry: L hand low hip (0.330,-0.120,0.995), R relaxed front thigh (-0.275,-0.225,0.915), breathing/sway-lag micro-motion, clavicle drop, elbow poles low/back (0.46,0.34,0.88), wrist lag, soft fingers",
+  "arms_walk": "feminine arm layer v18 additive on default draft, swing_add/elbow pulse/carry_out/wrist lag/clavicle/asymmetry, ARM_LAYER=0 reproduces v17"
+ },
+ "adri": {
+  "clip": "AdriWalk shipped own rig exact, default draft saved v18 untouched, Hair1 source hierarchy untouched seated",
+  "cadence_spm": 103, "cycle_m": 1.45, "phase_offset": 0.0,
+  "idle": "v21 approved relaxed bright: loose low clasp asymmetric L(0.150,-0.235,0.990) R(-0.138,-0.252,0.962), breathing/bob micro-motion, clavicle drop, elbow poles low/back, wrist lag",
+  "arms_walk": "feminine arm layer v19 tuned in-scene swing 475mm, carry-out signs fixed"
+ },
+ "megami": {
+  "clip": "0 shipped Megami clips held; KirikoWalk Genesis-8 shipped clip retargeted limb delta rest-conjugated, cubic Catmull-Rom periodic sampling, leg amplitude 0.80 stride-matched, hip/spine/head delta excluded regal torso kept, DAZ pose dials feet_twist 0.10 legs_out 0.03 arms_up_down 0.22 hand_grasp 0.35 asymmetry 0.15",
+  "cadence_spm": 97, "cycle_m": 1.55, "phase_offset": 4.1,
+  "personality": "Madame regal: tall posture chin level slight down gaze signature head tilt -0.055 slow sway 0.65 slow blink composed smile, Flora hair + A2 Roses and Bows locked, afro/A1 swappable never stacked",
+  "idle_v34": "L hand rests low hip (0.288,-0.098,1.032) upper arm hangs elbow dropped pole (0.52,0.30,0.90); R hangs relaxed front thigh (-0.272,-0.192,0.968) pole (-0.46,0.34,0.84); sway-lag 9mm breathing 5mm micro-motion; clavicle drop; wrist lag; fingers soft idle firm walk; crossfades to approved walk, no snap start/stop",
+  "arms_walk_approved_v33": "L hand-on-hip small slide 0.028 target (0.262,-0.070+0.030sin,1.068) pole (0.62,0.26,1.02); R fuller counter-swing 0.078 target (-0.258,-0.085,1.025); clavicle protraction, elbow base+pulse lagged, wrist lag, relaxed fingers, arm swing 306mm, capsule cap 0.38 exact-mesh self-collision authority cruise -4..+2mm contact",
+  "legs_approved_v33": "feminine narrow step width 33mm, foot swing 848mm, slide mean 4.8mm/frame max 16, ankle heel-strike dorsiflex 11.5deg flat mid-stance toe-off plantarflex -16.6deg roll compensation to -6.8deg sole contact",
+  "physics": "spring-damper breast/pectoral jiggle amp 0.062rad cruise, volume-preserving squish 0.048, thigh soft-tissue lag, Flora hair wind gust 0.068-0.107rad collision clamp roots pinned seated source-exact"
+ },
+ "bake_vs_live": {
+  "baked": "finished shot: trio_baked_action.json per-frame loc/quat/scale all pose bones Kiriko/Adri/Megami/Flora/hair rig + baked.blend keyframes; sole-lock + quality gates baked into pose_all every mode; walk templates/dials/idle targets locked in this registry + scene.py; default draft walks saved untouched",
+  "live_unbaked": "hair wind/collision sim, jiggle/squish spring response, foot IK/ground sensing, self-collision solver, ped RVO avoidance, traffic/leaves: deterministic live systems in scene, react to walk/wind/ground, never baked into model (bake only finished shot so cut locks, model stays editable/swappable)",
+  "never": "broken exporter routes locked unused: per-part own-armature guessed fit, stacked hair, illusion shell, penetration-only grounding, sine hand-tooled gait, sub-second proof"
+ }
+}
