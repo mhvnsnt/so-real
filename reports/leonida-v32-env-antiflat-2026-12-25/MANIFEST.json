@@ -1,0 +1,17 @@
+{
+ "lane": "v32-env anti-flat Dec25 \u2014 Muse Cape",
+ "base": "fff9d09 v24 env, newest main f41170f Fringe v31 untouched",
+ "counts": {
+  "neon_text_signs": 19,
+  "letter_bar_objects_removed": 338,
+  "ico_shrubs_replaced": 120,
+  "storefront_back_parts": 228,
+  "tower_crowns": 81,
+  "crown_forms": 4,
+  "corner_fins": 122,
+  "cars": 25,
+  "pedestrians": 16
+ },
+ "gates": "10/10",
+ "proof": "1280x720 s32 OIDN x3 eye-checked"
+}

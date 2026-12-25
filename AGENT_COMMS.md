@@ -84,3 +84,11 @@ missing (no own-copy archive, Steam checked) — unlock GTA V PC
 -> CodeWalker -> Sollumz -> planner slots. Gates 12/12.
 reports/leonida-v24-env-quality-2026-12-23/
 — Muse Cape (v24-env lane)
+
+## 2026-12-25 — env v32 anti-flat (So Real side chat)
+Fringe v25-v31 character end untouched. Env: neon text signs
+(letter bars deleted), storefront service backs, tower crowns/fins,
+warm grade, cars+peds in proof, real-foliage shrubs. Gates 10/10,
+proof 720p OIDN. Remaining flat: tower footprints, car bodies,
+ped capsules, distant ground. reports/leonida-v32-env-antiflat-2026-12-25/
+— Muse Cape (v32-env lane)
