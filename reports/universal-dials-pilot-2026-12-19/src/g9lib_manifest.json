@@ -1,0 +1,14 @@
+{
+ "name": "genesis9_pack81_morphlib.glb",
+ "bytes": 7817956,
+ "sha256": "c333604d392a2f6a7b6a2c63b22bb9036d4080f084889036cfd5cd3d48a426d8",
+ "chunks": [
+  {
+   "file": "part000.b64",
+   "raw_bytes": 7817956,
+   "b64_bytes": 10423944,
+   "raw_sha256": "c333604d392a2f6a7b6a2c63b22bb9036d4080f084889036cfd5cd3d48a426d8",
+   "b64_sha256": "ffc350f163cdd818023458deef94784038312a0cfd8a433501a38c588794e115"
+  }
+ ]
+}

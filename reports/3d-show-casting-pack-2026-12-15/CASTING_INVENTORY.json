@@ -1,0 +1,1917 @@
+{
+ "generated": "2026-12-25",
+ "by": "Muse Fringe",
+ "note": "Bulk work intermediates stay local; many subdir reports already landed under reports/pond-*, kiriko-*, adri-* on so-real main. Hashes here prove local copies.",
+ "subdirs": [
+  {
+   "dir": "adri-hair-actual-v4",
+   "bytes": 3730862,
+   "files": 27,
+   "top_deliverables": [
+    {
+     "file": "adri-hair-actual-v4.mp4",
+     "bytes": 703740,
+     "sha256": "ed01239c11fccea77976099d0c01055199c313047691a9aeca2de7a1e6e1e476"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 76406,
+     "sha256": "9c5228fd9320183a7762dad576d5dd5952a0d075bc6dd59abb7711765efa2b00"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 1438,
+     "sha256": "ef7cd41e3680a1e9e7121a23e5feb848c7c254369f5727d98326e586530cac2a"
+    }
+   ]
+  },
+  {
+   "dir": "adri-hair-attach-v2",
+   "bytes": 6931620,
+   "files": 32,
+   "top_deliverables": [
+    {
+     "file": "adri-hair-attach-v2.mp4",
+     "bytes": 723324,
+     "sha256": "e7d368245c0a988803c524f498ed5d26479f33c2e7504dc003a0532ed3e59378"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 75721,
+     "sha256": "2cbac28ae54bd91e43593d0a5c896972504ea2c24270cf528c83492d840021da"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 1776,
+     "sha256": "6ef68a4fe320ea4d723201665d827504b456892a277a5eebefd51352be3fc9e4"
+    }
+   ]
+  },
+  {
+   "dir": "adri-hair-collision-v6",
+   "bytes": 3952315,
+   "files": 18,
+   "top_deliverables": [
+    {
+     "file": "SOURCE_EXACT_FIRST_TURN.md",
+     "bytes": 2461,
+     "sha256": "141c06aa63fb3c6e0dbf6dcba90f11309141187b8156f98c2e6e5ab4cccec269"
+    },
+    {
+     "file": "COLLISION_PHYSICS_STANDARD.md",
+     "bytes": 2389,
+     "sha256": "b60fa1e57b102c853515aa3477bc0f39badde84d65a6f60a4e2b8e4a3de3021b"
+    },
+    {
+     "file": "adri-hair-collision-v6.mp4",
+     "bytes": 1283415,
+     "sha256": "519fc800ca49c243559ea62c77a99d92ef49847285857d8bbe997ef34bdd85eb"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 88882,
+     "sha256": "172ae711599557180bc1b8542549be70877c01b15f0bc8b8c1b1487737a4019e"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 1910,
+     "sha256": "3186d46657dbfc9dee2c463345eac72c4311bc52e92df04c6e995b7f449fb922"
+    }
+   ]
+  },
+  {
+   "dir": "adri-hair-fix",
+   "bytes": 2285934,
+   "files": 26,
+   "top_deliverables": [
+    {
+     "file": "VOICE_AND_INTERACTIVE.md",
+     "bytes": 1934,
+     "sha256": "136a6975ab4da2de0c271ebb472312e839fdf23d567412cfc91452e6b0813fc5"
+    },
+    {
+     "file": "DIALS_AND_CLOTH_TECHNIQUE.md",
+     "bytes": 2886,
+     "sha256": "ca1a3f1468951887e5c59467a4e6a97bff4917cebc69090c14563619fa4bd9e2"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2722,
+     "sha256": "2642f889364d026719c03d4f919749050958661cafdde5ed99b4fbea112d48ff"
+    },
+    {
+     "file": "adri-hair-fix.mp4",
+     "bytes": 764409,
+     "sha256": "7e63814c576f68ef38e4a4be103a43e9e6a736fc15acfbd580463b6a1170965d"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 74877,
+     "sha256": "d546577b4b8121daf59221c2c7beda655094d93d7dac691411b2b814b288eeb3"
+    }
+   ]
+  },
+  {
+   "dir": "adri-hair-source-v3",
+   "bytes": 6185495,
+   "files": 33,
+   "top_deliverables": [
+    {
+     "file": "adri-hair-source-v3.mp4",
+     "bytes": 1562793,
+     "sha256": "89a1ac75dd4ea1647622468423eb27190d158671c5a39eb5166da0762b3cd2b8"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 92886,
+     "sha256": "98d17ae4dc3e98b6c193fe472847a3c83876a05a9669f1508a7008503d9aaec0"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2013,
+     "sha256": "044938049e3f6b84021b70f953e0d1fc8b39841887d2da9617a925f9237fdc20"
+    }
+   ]
+  },
+  {
+   "dir": "adri-hair-source-v5",
+   "bytes": 2441300,
+   "files": 18,
+   "top_deliverables": [
+    {
+     "file": "adri-hair-source-v5.mp4",
+     "bytes": 707865,
+     "sha256": "bcdce9341cf39bd345ee01723fc7c2ca53db554859fef46f7c631773d452e5fa"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 76143,
+     "sha256": "4101cea13a5b063f9b3f70ad5d1ea4182fb1d4ca7773f6fbd59960689078c9a0"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2038,
+     "sha256": "80e3fe102050b3506804fb413dface067deea1aed82a85459b71f7feed7c06f5"
+    }
+   ]
+  },
+  {
+   "dir": "adri-outfits-fix",
+   "bytes": 36435265,
+   "files": 39,
+   "top_deliverables": [
+    {
+     "file": "REPORT.md",
+     "bytes": 5432,
+     "sha256": "ca905d056c7f1382194ef68cc2bd15618d97e171dc6de75145fed535bd6b5224"
+    }
+   ]
+  },
+  {
+   "dir": "anatomy-fix",
+   "bytes": 2157874,
+   "files": 50,
+   "top_deliverables": [
+    {
+     "file": "tobi.png",
+     "bytes": 55407,
+     "sha256": "aac421782d5ecdf8bf8911d1722458fd2616f20315cfde75fdd2737428aac293"
+    },
+    {
+     "file": "pond.png",
+     "bytes": 99172,
+     "sha256": "328cc5ea0f53c0864f4c159ef8630e0312e5431b2c14721a074f2730682d883b"
+    },
+    {
+     "file": "rahkasa.png",
+     "bytes": 122903,
+     "sha256": "cfd9ad529eac2d7bf9ef7cc479089585f32e65a5ee72a016949a82ffdec5cefe"
+    },
+    {
+     "file": "kiriko.png",
+     "bytes": 64991,
+     "sha256": "7c90db382121c151fd5f3f3958ae2c32e89cc8045f2a457e617b20db7df7b59e"
+    },
+    {
+     "file": "desert-gobbo.png",
+     "bytes": 246299,
+     "sha256": "4ed2fa299bdbb3227366d693e63f8156c8001c4f5016808a2422234253296e8f"
+    },
+    {
+     "file": "daldri.png",
+     "bytes": 63886,
+     "sha256": "6ea6041e1e0e0668c7d13841194d007d798c3ed60d4cf8c55a96692d50b27e5b"
+    },
+    {
+     "file": "mae-okyra.png",
+     "bytes": 69451,
+     "sha256": "13dbaff854af5a1cf9b5d5007fe7a0880d05f2421374f5375d81a548c9da29cf"
+    },
+    {
+     "file": "qhala.png",
+     "bytes": 152109,
+     "sha256": "b044329ef1054aae206948fc5f53d4ffe48ed8f8232b1772d95011247db54561"
+    },
+    {
+     "file": "da-ree.png",
+     "bytes": 252977,
+     "sha256": "c37d19a2f343fb1e5ec352180cbce087ad6dab0710ec3b76365ea9b8218278cc"
+    },
+    {
+     "file": "adri.png",
+     "bytes": 174958,
+     "sha256": "b75c6c29d8b0513eb3f53eb14e898aa4f712efd3e651ab0237585f93228c23f2"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3755,
+     "sha256": "a90e380a4199146478721421697b903aee0c581a39f8f227d869d700bff5e0da"
+    },
+    {
+     "file": "sheet.jpg",
+     "bytes": 143735,
+     "sha256": "07f92a518c4340d71151c449079dd2fa64915a3f861d8d3c96a3bf1eefa532ca"
+    }
+   ]
+  },
+  {
+   "dir": "daldri-fix",
+   "bytes": 4440338,
+   "files": 17,
+   "top_deliverables": [
+    {
+     "file": "daldri-fixed-fullbody.png",
+     "bytes": 108538,
+     "sha256": "dcb370500b914f0de9e8a9eb6c6c630d37ff9447a25c1772b2378f6121c7a24f"
+    },
+    {
+     "file": "daldri-fixed-face.png",
+     "bytes": 220001,
+     "sha256": "8cb35f5046e2f80e39c3b8fac2d1d4f9ac7902e187eef117a5f41577664d8720"
+    },
+    {
+     "file": "daldri-fixed-threequarter.png",
+     "bytes": 111460,
+     "sha256": "51a5fa8d698067ebbe2c2253e9a131a0f42215b0a78658998521ef31b93b2304"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 4161,
+     "sha256": "eb14fac7634a734a9fa1c9ae9c1e18dd76ac13ddf3106c9a87b7b0d1d8c0941a"
+    }
+   ]
+  },
+  {
+   "dir": "daree-fix",
+   "bytes": 35057464,
+   "files": 10,
+   "top_deliverables": [
+    {
+     "file": "da-ree-fullbody.png",
+     "bytes": 201694,
+     "sha256": "cbecfe929c914c8f07b3cb3ddedf0a7640601776cc446e551cad53e3caaba0a0"
+    },
+    {
+     "file": "da-ree-face-closeup.png",
+     "bytes": 414292,
+     "sha256": "690522bbd709ac6f3e868dbb8fc6ca29c90d4d74207426c244dcd494167e0afc"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 6273,
+     "sha256": "25a0091d45b5466b119954f5d98629d0040c57c7d90b5bf7797a417b3279b0f8"
+    }
+   ]
+  },
+  {
+   "dir": "direction-b",
+   "bytes": 52521430,
+   "files": 60,
+   "top_deliverables": [
+    {
+     "file": "xxxsl-index.md",
+     "bytes": 18461,
+     "sha256": "746fe6b5880210dfe7a912faf460155b6d66c5b00f14c864ddccebbea78220c7"
+    },
+    {
+     "file": "roster-master.md",
+     "bytes": 84546,
+     "sha256": "86013cb11bcaf33d61a812d9837165c915a74d8a4725f6f0312be2f3d16bc9b9"
+    },
+    {
+     "file": "registry-index.md",
+     "bytes": 3000,
+     "sha256": "03d254a4c8cd96451ff602519d8a772ca4e6e30364e09a29c98cf36860a41694"
+    },
+    {
+     "file": "models.json",
+     "bytes": 40722,
+     "sha256": "b066544dee108e258267928e7e31e12b9ce69cda417605fb81a7fd03500303cc"
+    },
+    {
+     "file": "full-roster-count.md",
+     "bytes": 12034,
+     "sha256": "b557f9aa83afcbacfce0946f6c92ae0714285b757f1ee5c73ed5f19caf92dd23"
+    },
+    {
+     "file": "count-recon.md",
+     "bytes": 15249,
+     "sha256": "b77eab7b7bc22c86952e39ecc27a19851c487efbbe76a93836a676745219adbe"
+    },
+    {
+     "file": "tools.json",
+     "bytes": 54058,
+     "sha256": "240a6f4e182e4bf0ba7a4782be89d09577b808b13a8244d55ff90a52c4ea86db"
+    },
+    {
+     "file": "glb-manifests.json",
+     "bytes": 6984,
+     "sha256": "919e3c7f2a351f64b006d078b7d26e6a2f712c203477ae4bfcdab3849e826ac2"
+    },
+    {
+     "file": "manifest-texts.json",
+     "bytes": 110000,
+     "sha256": "1703d910a403989609713e0f54b158ebb87e42428b192792b549cfa7a26244f7"
+    },
+    {
+     "file": "rows.json",
+     "bytes": 193794,
+     "sha256": "7bcf0721a335e08bec0a4ef9213ed69f0ca3469d57a26a713c8087e450a17825"
+    }
+   ]
+  },
+  {
+   "dir": "fix2",
+   "bytes": 129708371,
+   "files": 90,
+   "top_deliverables": [
+    {
+     "file": "REPORT.md",
+     "bytes": 2390,
+     "sha256": "f33f1283e858d63ec3af5288d2a8d6253cdcc07a3ef7f85f764395427b7200e4"
+    }
+   ]
+  },
+  {
+   "dir": "fullbody",
+   "bytes": 801734787,
+   "files": 134,
+   "top_deliverables": [
+    {
+     "file": "dani-vega-fullbody.png",
+     "bytes": 339889,
+     "sha256": "273b782e0b4e0527ec5d87b7b5fdf8941fcf1fb5126e9d099f11d02b71894dac"
+    },
+    {
+     "file": "frieren-fullbody.png",
+     "bytes": 343326,
+     "sha256": "ed65e8a5e06ca1964c524ae605d34717c372c448bc97bf545ae9a357083e9703"
+    },
+    {
+     "file": "lucia-fullbody.png",
+     "bytes": 217932,
+     "sha256": "3844bf3ddd43230134351aa8c2f9f3d44c09e7a8c0e792c3b54b8e5b751c8a80"
+    },
+    {
+     "file": "mandy-fullbody.png",
+     "bytes": 198890,
+     "sha256": "b5287c9e3065b540290db7d49c5353108284f4305b74a869ab673befe0c22b09"
+    },
+    {
+     "file": "mei-fullbody.png",
+     "bytes": 509327,
+     "sha256": "fe61cd31c6970f3a5bfedb22d99f0cb7ab37bc04c86ad9ad1ab574e7d7ead450"
+    },
+    {
+     "file": "eirie-fullbody.png",
+     "bytes": 380412,
+     "sha256": "1ead4a7a417141aac2262bd619abc559959ea1c58b81752323e4503b177f3f8b"
+    },
+    {
+     "file": "contact-sheet-fullbody.jpg",
+     "bytes": 187641,
+     "sha256": "d21d301f8b107e10a27399664c69e4809bda76b7443d4879aa93dfa202281f8f"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3740,
+     "sha256": "0181406f5609bddc2c2461535bb65697c6de499fa51c0066a0bc8af8213b9b42"
+    }
+   ]
+  },
+  {
+   "dir": "hair-collision-v7",
+   "bytes": 2168407,
+   "files": 35,
+   "top_deliverables": [
+    {
+     "file": "COLLISION_PHYSICS_STANDARD.md",
+     "bytes": 4083,
+     "sha256": "e1a8f916238308c0b8ea11ea254a97ad5b112605383ba8fa1706c75682e987b2"
+    },
+    {
+     "file": "hair-collision-v7.mp4",
+     "bytes": 472391,
+     "sha256": "beafc6be0b395b6d062931a0560a01eb75fd46ea0ed76f2f99526a8f715503b5"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 40121,
+     "sha256": "9f8520a2abab432e65acce6d5cd49275dfeb2a9f6dd0892cd49d4fdbbd575baf"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3992,
+     "sha256": "06a5056ae53d70e2963be69a3485e52bf0e2f7948ea4709cf9aba16886514a7d"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-adri-alive",
+   "bytes": 4316129,
+   "files": 38,
+   "top_deliverables": [
+    {
+     "file": "KIRIKO_IDENTITY.json",
+     "bytes": 13925,
+     "sha256": "60a1cccf60dd6a605c84a0ddbc3aeb1ea41bf2fc69deda9efe578cc6a62442e0"
+    },
+    {
+     "file": "ADRI_IDENTITY.json",
+     "bytes": 27373,
+     "sha256": "eb0872f1147f3a1e83b4ddcd0205b57cbdefc31cf711118d657bbfcf7d97acc6"
+    },
+    {
+     "file": "kiriko-adri-alive.mp4",
+     "bytes": 1374778,
+     "sha256": "55fbac1044eec184d394b8371184255af84192e73ab4d1c4fbdffff79c16dbc0"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 98684,
+     "sha256": "aec92a44b0dabd14fd2f6e21e44aae9970fcfd86529524de4ff79989bdf29e18"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 4192,
+     "sha256": "ddbe5bcffcc0fc3fb13c00f8da47a79c867c86aa2b4d1d32a975a9649ddbda94"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-attire-shellfit",
+   "bytes": 116740928,
+   "files": 23,
+   "top_deliverables": [
+    {
+     "file": "REPORT.md",
+     "bytes": 5470,
+     "sha256": "16e70fa17749a93cb955dfd8185e19a2620c89473705ebba5bb8e24fe1782c16"
+    },
+    {
+     "file": "kiriko-attire-shellfit.mp4",
+     "bytes": 1559306,
+     "sha256": "092f440597ddba28e9d17ac6d2deb891c38ebf944daca3af86c4b3f412470651"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 173224,
+     "sha256": "448e17f686c78b2cb4986183ca1c2fc0a0ca70279c83bd1992f33c7cb5ee5e6e"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-collision-v2",
+   "bytes": 557606,
+   "files": 6,
+   "top_deliverables": [
+    {
+     "file": "HAND_BODY_COLLISION_STANDARD.md",
+     "bytes": 2604,
+     "sha256": "0ce251880e9ff905a567da4f96d36b771341285842f05c8ae6d2111fd1693599"
+    },
+    {
+     "file": "kiriko-collision-v2.mp4",
+     "bytes": 479306,
+     "sha256": "ff06cafc7382fe8442c6df55c1ff5e066ff355f8bbf563ee42477c6d8038e081"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 50813,
+     "sha256": "a9438e3d6285de478ef4979e01ab3e85a2678a370536f4f5ee7d58ac13295b0d"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2958,
+     "sha256": "0567b0841e17dbf68cf0168940fa946a56621aa45146c874bd57e7ff30ad5ef1"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-fishnet-patch-v5",
+   "bytes": 112686323,
+   "files": 10,
+   "top_deliverables": [
+    {
+     "file": "kiriko-fishnet-patch-v5.mp4",
+     "bytes": 448588,
+     "sha256": "124db919b786fcd71b04108b7ec4498a1ccef2893f525c2c213f76fd91ae0888"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 59318,
+     "sha256": "07beb5ddff4a1c2e13c9c0427e62518af5cb4182291b3730d51800753c86cfd9"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2428,
+     "sha256": "3d737eda48b300512da3ee9a7da3dad029be8cc31c414757b11ba699aca0a3be"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-hand-collision-v3",
+   "bytes": 860088,
+   "files": 26,
+   "top_deliverables": [
+    {
+     "file": "kiriko-hand-collision-v3.mp4",
+     "bytes": 642600,
+     "sha256": "0d6da6f453e4d5b4fd6138c54dfc663ca3cb37bc4b0c85fb571a75068be459ea"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 78463,
+     "sha256": "c65d3dabac91b84d6be75b52ab24be219d784ad417cd7101fe717dab87d70b43"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3202,
+     "sha256": "b43c2cad9f11a84c4f1d86816c09d561dfed6767f762525256b8d8b289de734d"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-inventory",
+   "bytes": 1195938,
+   "files": 5,
+   "top_deliverables": [
+    {
+     "file": "kiriko-tattoos-hair-front.png",
+     "bytes": 211677,
+     "sha256": "fc1afa9be3446991e72046fc8013706f49b21136c9f201879897d3bc15c3e70e"
+    },
+    {
+     "file": "kiriko-2k26-thea-hail-refit-front.png",
+     "bytes": 371461,
+     "sha256": "ad0b02007f2b7c8911cb98b5db013cede5a53ade51de4e87219f26bac4a8ecf6"
+    },
+    {
+     "file": "kiriko-face-hair.png",
+     "bytes": 455756,
+     "sha256": "cf4d6a5824b0e87f13a8c0df1a68cc375cde8f0fcbee442799b5afcdaee0b31d"
+    },
+    {
+     "file": "kiriko-inventory-sheet.jpg",
+     "bytes": 153083,
+     "sha256": "a11a99e486891663ee683cf50bc49cc8da7633bba113ac414a54042d20f24f82"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3961,
+     "sha256": "438ccd95b813e7a10c69cc41260cbbf174f836fc70aa62583a6e643e06efc3c7"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-selfcollision-v4",
+   "bytes": 113093262,
+   "files": 20,
+   "top_deliverables": [
+    {
+     "file": "SELF_COLLISION_STANDARD.md",
+     "bytes": 2583,
+     "sha256": "a2072c46af522db5fccece8a932e7ecf25cf655d9a42ecaece68785907bdc22a"
+    },
+    {
+     "file": "kiriko-selfcollision-v4.mp4",
+     "bytes": 459318,
+     "sha256": "da9fd1b2b8fc02b70090e21646e7723f01ba19f2b82d43ae803d8d6a70b2c88d"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 203131,
+     "sha256": "026e05d792b2faf6a1815a64b8b9eaa29114e21f9759ad097a10644b90309eee"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3258,
+     "sha256": "54a036ab7636416c5495f7a7a1cc2d6e6b9aa2b4799fa6eb24fddfc97d7da0ab"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-selfcollision-v6",
+   "bytes": 0,
+   "files": 0,
+   "top_deliverables": []
+  },
+  {
+   "dir": "kiriko-selfcollision-v7",
+   "bytes": 34845556,
+   "files": 15,
+   "top_deliverables": []
+  },
+  {
+   "dir": "kiriko-selfcollision-wholemesh",
+   "bytes": 1188965,
+   "files": 23,
+   "top_deliverables": [
+    {
+     "file": "kiriko-selfcollision-wholemesh.mp4",
+     "bytes": 231216,
+     "sha256": "1edd592a3f9174d32a1b96c18fcd018cbb4c027bf57008b2d279f9358aecc234"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 70927,
+     "sha256": "3e694420fb1d8d020f1c5159ce5b0d28c4a3a0ba8d270e4b1529a2cf071287ab"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3116,
+     "sha256": "a7147735dd87209195ba140e6d3640c9b39600a7232d237461a3a01ca9bc0536"
+    }
+   ]
+  },
+  {
+   "dir": "kiriko-source-outfit",
+   "bytes": 8392460,
+   "files": 24,
+   "top_deliverables": [
+    {
+     "file": "kiriko-source-on-front.png",
+     "bytes": 593933,
+     "sha256": "0d01ac13e92a9a88645ab9501d36bdd4bf65b476f98213308b3c0563311122bd"
+    },
+    {
+     "file": "kiriko-source-on-side.png",
+     "bytes": 539139,
+     "sha256": "a2b1ab3da3248e26d417a8af7a3792f8565eb9b2145531005288352df11cdc81"
+    },
+    {
+     "file": "kiriko-source-on-back.png",
+     "bytes": 589763,
+     "sha256": "605a97e3993edd13ada1645217bda013d197ca1b21d1365d9422e7003830592a"
+    },
+    {
+     "file": "kiriko-source-on-threequarter.png",
+     "bytes": 593136,
+     "sha256": "c8484e7b2fa20b7e0f01aed8570cb59695a98416b88c1455adca65c7a270774c"
+    },
+    {
+     "file": "kiriko-source-head-front.png",
+     "bytes": 792359,
+     "sha256": "c210ee20801018926ce19b301f08bdeb1ed20ef2b7dad2a1d8c0464363bb62d4"
+    },
+    {
+     "file": "kiriko-source-head-side.png",
+     "bytes": 828969,
+     "sha256": "d51a099c824aeea9145cd16910a0751a1566065b4525a44aaa20a03970f34d59"
+    },
+    {
+     "file": "mask-isolated-front.png",
+     "bytes": 481416,
+     "sha256": "40476dae4d2eaa1bc72d5fd66bb408a143c0cc4f5db56175249ddafa834fab3a"
+    },
+    {
+     "file": "mask-isolated-side.png",
+     "bytes": 479082,
+     "sha256": "8213911649e53993661aa8bc3bc0e1216c72faed40175d79611926baf24605b6"
+    },
+    {
+     "file": "thea-hail-refit-front.png",
+     "bytes": 380841,
+     "sha256": "eccb8fd7eb7aac341fe2208601d55dcb206e5fafaba2fc70eb3f4893614daf34"
+    },
+    {
+     "file": "thea-hail-refit-side.png",
+     "bytes": 346041,
+     "sha256": "75c003678e4e8586e0844000ee91f3d6bc960fd792c28ba02dcaf27585413274"
+    },
+    {
+     "file": "thea-hail-refit-back.png",
+     "bytes": 385953,
+     "sha256": "b0988eb7684dea1c6ed594957bd1752db76eb526f34e35613f76c02a7cf7538d"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 5934,
+     "sha256": "df2859d4543c16520a17eedc00eb50e34a27122f9f30d98aeb4ba5a0c3e3baea"
+    },
+    {
+     "file": "mask-isolated-threequarter.png",
+     "bytes": 492018,
+     "sha256": "c6eab65052fe2cadde1ae3cd3fe52016a1850a80e1a45b03defcd7742e9c4fee"
+    },
+    {
+     "file": "panty-isolated-front.png",
+     "bytes": 476840,
+     "sha256": "172373fad4fcca0fe4df218f4f0ceac84fb95e750d5e36be67ebed4880ca647e"
+    },
+    {
+     "file": "panty-isolated-back.png",
+     "bytes": 475723,
+     "sha256": "cc4ddaf5c398e6a7d4729eaf2ac6cee82cdc93abac62aa1dc973d04bc7b2dd00"
+    },
+    {
+     "file": "panty-isolated-threequarter.png",
+     "bytes": 459662,
+     "sha256": "e55b51c35046cd8fbf24820bd73f62ca8076a61fcd4a8ba339a485745d4ccf6a"
+    },
+    {
+     "file": "kiriko-outfit-options-sheet.jpg",
+     "bytes": 451012,
+     "sha256": "efe9842ea77297eed02c3fbaadf8a571e76198765cc87f752cce0af766223d28"
+    }
+   ]
+  },
+  {
+   "dir": "landing",
+   "bytes": 23832400,
+   "files": 6,
+   "top_deliverables": [
+    {
+     "file": "REPORT.md",
+     "bytes": 1736,
+     "sha256": "99c18c85bcaec0ed421fe3da9e8c935b2323f600a2305921443c1994a01ea157"
+    }
+   ]
+  },
+  {
+   "dir": "physics-inventory",
+   "bytes": 2617701,
+   "files": 74,
+   "top_deliverables": [
+    {
+     "file": "MASTER_INDEX.md",
+     "bytes": 2004,
+     "sha256": "050377bd98173880df4d3549a528ecfac9762e651caeb45e67d3044565d941a7"
+    }
+   ]
+  },
+  {
+   "dir": "physics-playground",
+   "bytes": 10785439,
+   "files": 77,
+   "top_deliverables": [
+    {
+     "file": "shoot-manifest.json",
+     "bytes": 16251,
+     "sha256": "aaaa1f39c0d2d86cf447208625ee4f327289feaaa222ff9c0a58a16aaf23294f"
+    },
+    {
+     "file": "sheet-1.jpg",
+     "bytes": 148835,
+     "sha256": "6ead44b2aaabfe202e4a4b17128919a389aefbc73c58f3b4935e750c7f3f3d06"
+    },
+    {
+     "file": "sheet-2.jpg",
+     "bytes": 144430,
+     "sha256": "ddc8a38f9f72ca03c4598f127003cb4d9ff2c566e72b45712dd11bbb6c0f7cb3"
+    },
+    {
+     "file": "sheet-3.jpg",
+     "bytes": 141156,
+     "sha256": "6050e10aa08efcae2f02a7305e95fc870afa231b84d07cfc0f16b4d2ddbea547"
+    },
+    {
+     "file": "sheet-4.jpg",
+     "bytes": 150324,
+     "sha256": "57aab027821d0e39c6a3434370f1b5a2a852b38ab174c6fa40b79fa20bb8b6ce"
+    },
+    {
+     "file": "sheet-5.jpg",
+     "bytes": 151865,
+     "sha256": "afdfe91a7ead3cad86204df56644a3d2d2e52f4a30127734a6dff75412bf0ef6"
+    },
+    {
+     "file": "sheet-6.jpg",
+     "bytes": 194663,
+     "sha256": "da12d774854e16ed62a1bac7dc1828b9f3a74ac4bbe38f2438b3e43df2f99397"
+    },
+    {
+     "file": "sheet-7.jpg",
+     "bytes": 65870,
+     "sha256": "936dce4b8f2df2ce250a4423e3ef34375a7a0384327301eae4cb1db93039af6e"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3638,
+     "sha256": "b0fd678d71e1d2f02751cf65bd7f5a4dc4e58e51db91e1ab328d909df8b9f4f7"
+    }
+   ]
+  },
+  {
+   "dir": "physics-playground-fixed",
+   "bytes": 11056805,
+   "files": 106,
+   "top_deliverables": [
+    {
+     "file": "batchD-report.md",
+     "bytes": 4186,
+     "sha256": "e60ec51d1aed4727e0e0730f2cc3433b889f6f9e3200fd1b048d9c398b094fdd"
+    },
+    {
+     "file": "batchD-quaternius-sheet.jpg",
+     "bytes": 75106,
+     "sha256": "765440cf5ef10e7b34de1182b5a381836f09908ca75bcb693ddd4e813839d4b0"
+    },
+    {
+     "file": "batchB-sheet.jpg",
+     "bytes": 134401,
+     "sha256": "08fb3f90ec240d9b65208d46bd08fe02d7236b9b7c002d4895d941a26ccbed54"
+    },
+    {
+     "file": "batchA-report.md",
+     "bytes": 7629,
+     "sha256": "48c1bbbaec83bb801e49b1474f3071cde9640857707e8f3f859451a27e625fb0"
+    },
+    {
+     "file": "batchB-report.md",
+     "bytes": 8255,
+     "sha256": "5aa68006c332ffcc5c139f3fc81f3e815d363fc5eb7b98700179d423780e06df"
+    },
+    {
+     "file": "batchD2-sheet.jpg",
+     "bytes": 159521,
+     "sha256": "172f7c3718c187837377b87a4281622c27f596d71cf0d50f83d7beb5198194a3"
+    },
+    {
+     "file": "batchD2-report.md",
+     "bytes": 5077,
+     "sha256": "effbc5daf20da232e45f2beb2b04ce8b471780d8efe27d2a2f5d8d680c49a5e1"
+    },
+    {
+     "file": "batchC-sheet.jpg",
+     "bytes": 178389,
+     "sha256": "68d91bedf81062a5989ce535db705fd63cedc60c87ac86f100af06aeb3ef785b"
+    },
+    {
+     "file": "batchC-report.md",
+     "bytes": 4459,
+     "sha256": "f1eb50ab6237a04b7f72771c0fed80836e5dc735e5abadc217c04d40bbbb36ac"
+    },
+    {
+     "file": "sheet-1.jpg",
+     "bytes": 146896,
+     "sha256": "fdea12437faf4eb093acfd58af64617a64853136af9fb86b15cb118da6a30d7e"
+    },
+    {
+     "file": "sheet-2.jpg",
+     "bytes": 126909,
+     "sha256": "c659eafbbbf5563ce180b78b78cd15fcc4c7a724d8d7b69d800a4fdbf0df8bc9"
+    },
+    {
+     "file": "sheet-3.jpg",
+     "bytes": 116976,
+     "sha256": "62cc9789dc0d3b4376419b0f9e5fca85c4628e5ecc7dabc3d262791d282720df"
+    },
+    {
+     "file": "sheet-4.jpg",
+     "bytes": 144927,
+     "sha256": "9531010974f062c48520a18de88acc8d24619da1be79001f748202c45cc9343a"
+    },
+    {
+     "file": "sheet-5.jpg",
+     "bytes": 138935,
+     "sha256": "2bad7b9b5699a58a9bd573b36f1e237410d64810585f01ad4ee3345f7f0e4364"
+    },
+    {
+     "file": "sheet-6.jpg",
+     "bytes": 157329,
+     "sha256": "660bc192123819b34c8d485d62c6f52745989d66178c757f2f81fc7bd17b5601"
+    },
+    {
+     "file": "sheet-7.jpg",
+     "bytes": 53352,
+     "sha256": "f55561c57e3598555899ade6492678384631eacaf00b67ecc177e1858c42c9ef"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 1064,
+     "sha256": "41954d08b79e5d909cc9c230418b0fe913a11849d7418e274e51f9b4ef5430cc"
+    }
+   ]
+  },
+  {
+   "dir": "pictures",
+   "bytes": 7697609,
+   "files": 14,
+   "top_deliverables": [
+    {
+     "file": "frieren-clothed-face.png",
+     "bytes": 949625,
+     "sha256": "b842b888e1a68eaadec18ecfcae68f5af6c42bf7994ea97a01922c748d9335a3"
+    },
+    {
+     "file": "dani-vega-face.png",
+     "bytes": 623580,
+     "sha256": "643e6cc4192ff6748342f429bc9ee02ff7af599c37fcedd430476a5de154405e"
+    },
+    {
+     "file": "mandy-face.png",
+     "bytes": 116762,
+     "sha256": "36ca4e2e97f50024992c38be7b3ee8e1d47891ed39695972ac206c5ae4df4262"
+    },
+    {
+     "file": "lucia-face.png",
+     "bytes": 693360,
+     "sha256": "f79d337a5ae451cfc6a419bc8afc575f09d1a84fa5becad60a90baf16ef0bc4b"
+    },
+    {
+     "file": "eirie-face-creator.png",
+     "bytes": 648403,
+     "sha256": "3b6de0edae6f96cf3acc37233d67e0d0aef7b486868f1b77e0aba1efc7184b33"
+    },
+    {
+     "file": "mei-face.png",
+     "bytes": 177853,
+     "sha256": "1db577d747e224cef9aa6836528c298c478dd1efab53d6efe43f5d8496b3afb3"
+    },
+    {
+     "file": "megami-fullbody-front.png",
+     "bytes": 398409,
+     "sha256": "795ee5e08d190f626ed1c785568b5e43afb7f88723119dd1e7411ba9a0da9667"
+    },
+    {
+     "file": "megami-fullbody-threequarter.png",
+     "bytes": 398085,
+     "sha256": "d14084ca1e980cca109f8ef80b16c4e49c713b40b2ebc4a382edb77d2cf5c7f2"
+    },
+    {
+     "file": "megami-face.png",
+     "bytes": 771564,
+     "sha256": "2fdee8de7c5b22ebe73c48ce2496c30fe95ee1250953fb5a547596f244f74670"
+    },
+    {
+     "file": "kimiko-fullbody-front.png",
+     "bytes": 371461,
+     "sha256": "ad0b02007f2b7c8911cb98b5db013cede5a53ade51de4e87219f26bac4a8ecf6"
+    },
+    {
+     "file": "kimiko-fullbody-threequarter.png",
+     "bytes": 384157,
+     "sha256": "f73d631d6ddab69f1ca4a575780394211cd9e6a7a669a2c001a2b519ca4fed8b"
+    },
+    {
+     "file": "kimiko-face.png",
+     "bytes": 455756,
+     "sha256": "cf4d6a5824b0e87f13a8c0df1a68cc375cde8f0fcbee442799b5afcdaee0b31d"
+    },
+    {
+     "file": "kimiko-movement.mp4",
+     "bytes": 944839,
+     "sha256": "4dcee42eda906aae575764f4d7001fb8faba07ecc94fab94b36c9054b2bd205f"
+    },
+    {
+     "file": "megami-movement.mp4",
+     "bytes": 763755,
+     "sha256": "859e7c2c1aa9bfc299d622fad84e6c5cabe66b630b1adbd72b3d8a37140a8f0d"
+    }
+   ]
+  },
+  {
+   "dir": "pond-alive",
+   "bytes": 17671966,
+   "files": 18,
+   "top_deliverables": [
+    {
+     "file": "pond-alive.mp4",
+     "bytes": 2550876,
+     "sha256": "cb1541476a85cacb1ee6f5bd717bb086fb7eef020ccf0798b620f437fb288c27"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 165824,
+     "sha256": "019d0d2c070761e6d3be42d7d7c8351801b54147b4ef245c1b459cd52bb89004"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2993,
+     "sha256": "42ef45c24a4ce8c07ec6163cff9f86f4a022723673a9c773845ec1fd32416226"
+    }
+   ]
+  },
+  {
+   "dir": "pond-bare",
+   "bytes": 161043,
+   "files": 2,
+   "top_deliverables": [
+    {
+     "file": "pond-bare.png",
+     "bytes": 160074,
+     "sha256": "3489ca0d354c91ff5235a42a5bd5d2b0c7e7da17c4918db73a59175e59ad5539"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 969,
+     "sha256": "3ff8dd7e1f9b427953dc530793792288b4311b6d3fb8d987e1fc531162064431"
+    }
+   ]
+  },
+  {
+   "dir": "pond-bikini",
+   "bytes": 41082524,
+   "files": 14,
+   "top_deliverables": [
+    {
+     "file": "pond-bikini.png",
+     "bytes": 90789,
+     "sha256": "252d128addee1c98d764cad7168c395c3bb6e7d12e6a7c341546ed344cdd1f17"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 1423,
+     "sha256": "844fc3b0957f31fd5407e126bfc9c6ca9ae14ce0781805dc003a73c69a342ff2"
+    }
+   ]
+  },
+  {
+   "dir": "pond-bikini-fitfix",
+   "bytes": 52555359,
+   "files": 18,
+   "top_deliverables": [
+    {
+     "file": "pond-fitfix-front.png",
+     "bytes": 575502,
+     "sha256": "4d3a7acc6d0a321f6c08b418d7fcf2ff2f6f4b9af812d051ad762299a7dd7980"
+    },
+    {
+     "file": "pond-fitfix-side.png",
+     "bytes": 554101,
+     "sha256": "8a752258474a8bb8977fef6a749fc7e7ae45a9b780345d47f633c08dd080311a"
+    },
+    {
+     "file": "pond-fitfix-back.png",
+     "bytes": 562551,
+     "sha256": "812e6409d4b126cc3cb20a735f0bd02ccd9378edf22fc36ed37ad841d041573e"
+    },
+    {
+     "file": "pond-fitfix-pelvis-side.png",
+     "bytes": 577566,
+     "sha256": "9f57d668e49d91820fdc1a37e01f356337423e8621a3fb48ef75b3ade5ec3e88"
+    },
+    {
+     "file": "pond-fitfix-bust-front.png",
+     "bytes": 591232,
+     "sha256": "8522b1599f5de66e0dd404599933738e11c1816c5fab2cf5e8cb8df12c1e7b82"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2592,
+     "sha256": "99f79ba1a38d02313a06585af3f743300d2419bf48be05e2a8d2a7e8f5d7729e"
+    }
+   ]
+  },
+  {
+   "dir": "pond-bikini-library",
+   "bytes": 34081956,
+   "files": 31,
+   "top_deliverables": [
+    {
+     "file": "library-sheet.jpg",
+     "bytes": 203847,
+     "sha256": "ef6eb3c5332e7f274593fc4adb357780a04d31f14053c63cbc50a508cd634a37"
+    },
+    {
+     "file": "proof-sheet.jpg",
+     "bytes": 167504,
+     "sha256": "c4728b041b196b43f859e5d1b5c3ae1b862e9a56d585bf98c8ac025fc6b0805d"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3313,
+     "sha256": "726977612f366305e8b0590d112b4d1668b2555a7d5ba40ff1ccf5be70300949"
+    }
+   ]
+  },
+  {
+   "dir": "pond-bikini-options",
+   "bytes": 15535324,
+   "files": 16,
+   "top_deliverables": [
+    {
+     "file": "options-sheet.jpg",
+     "bytes": 148773,
+     "sha256": "3ce5cf1c6f0a87149b4fd26c87f24013e7dba944929cb0f65986f1ae65a77c8a"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 4685,
+     "sha256": "e9eab313949d0d3706b171856b59b4a9fb2407797293e5c747cb248d82c53152"
+    }
+   ]
+  },
+  {
+   "dir": "pond-bikini-skimpy",
+   "bytes": 112580531,
+   "files": 42,
+   "top_deliverables": [
+    {
+     "file": "pond-bikini-v1-saved.png",
+     "bytes": 90789,
+     "sha256": "252d128addee1c98d764cad7168c395c3bb6e7d12e6a7c341546ed344cdd1f17"
+    },
+    {
+     "file": "pond-mei-micro-front.png",
+     "bytes": 271111,
+     "sha256": "c4a33dc8bdcc4a67935f86312242c8d900942bb900e2c6b08fb572846f4f958f"
+    },
+    {
+     "file": "pond-mei-micro-side.png",
+     "bytes": 258028,
+     "sha256": "4cd3dbe25b76f4699fca65fbfbbe437eebd3f217f8345b133bc05f428a3ebe59"
+    },
+    {
+     "file": "pond-mei-micro-back.png",
+     "bytes": 266930,
+     "sha256": "ea21e7eed7fe678bc47a2b74e7009d97b7ca225a7f4e60f3ea677e9408e7a31a"
+    },
+    {
+     "file": "pond-vicki-gstring-front.png",
+     "bytes": 281766,
+     "sha256": "e0dbaebfcde5faf4cca00c48bee5a25afe77388dd087d2f77af4a37a7dced885"
+    },
+    {
+     "file": "pond-vicki-gstring-side.png",
+     "bytes": 264422,
+     "sha256": "214411682f10035c9d7a155378cf43174c7e253e67042dd2bc9f4fdf2c9b161b"
+    },
+    {
+     "file": "pond-vicki-gstring-back.png",
+     "bytes": 272742,
+     "sha256": "a275b7bce7a4597924a35c0ac1f864a5b3b51113d4d7b1ad9622b550fb1daf13"
+    },
+    {
+     "file": "pond-mandy-gstring-front.png",
+     "bytes": 279867,
+     "sha256": "67caec1d8308210af19faff35fee09b1696371f2b8afbd50df7b21a9c4fd41d3"
+    },
+    {
+     "file": "pond-mandy-gstring-side.png",
+     "bytes": 263957,
+     "sha256": "e31ce75e4a821f321a491665cf7f69d77f2831b5cd68c9790f637784cebbb16c"
+    },
+    {
+     "file": "pond-mandy-gstring-back.png",
+     "bytes": 272822,
+     "sha256": "55435c8ce86d9a92b17c59070c6fed5a67aa32f08b3842e2ddc230d877c2afbd"
+    },
+    {
+     "file": "pond-bikini-final-front.png",
+     "bytes": 280608,
+     "sha256": "2c8c2b48885ec4a63674cd270144b161cd3de27be3bbcfba599cf6b808a9585f"
+    },
+    {
+     "file": "pond-bikini-final-side.png",
+     "bytes": 264837,
+     "sha256": "84c31647612204a638867fa47a3e4a9f3cac6dd94cacdb147508e5cbaf02e0de"
+    },
+    {
+     "file": "pond-bikini-final-back.png",
+     "bytes": 272794,
+     "sha256": "8309291719464b6796f36036f380e187f29b4ce8f98d8212e8a9e418057946cf"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 1635,
+     "sha256": "0233cb700835b0697dc8296cc0df06ef9168db985017fcb033bd4ef7425f2212"
+    }
+   ]
+  },
+  {
+   "dir": "pond-bikini-topfix",
+   "bytes": 125086878,
+   "files": 44,
+   "top_deliverables": [
+    {
+     "file": "pond-topfix-front.png",
+     "bytes": 577765,
+     "sha256": "6d517dce17e4a27b670ee745fd45b5d38da094968295761a3a8d04290c36f3eb"
+    },
+    {
+     "file": "pond-topfix-side.png",
+     "bytes": 553720,
+     "sha256": "de627fe15030493485db8a8ad09ff79a086a6068fb124cb04a77d7ff767ff60b"
+    },
+    {
+     "file": "pond-topfix-back.png",
+     "bytes": 562909,
+     "sha256": "23d248ec573ea1c39ff6aacbe9a25f19b6e4b3d8ecc23baef489f37226264cb2"
+    },
+    {
+     "file": "pond-topfix-pelvis-side.png",
+     "bytes": 578938,
+     "sha256": "7845870049ae95d89a5de0801fec4e1ef7872fc286df7409f33780d48b34db27"
+    },
+    {
+     "file": "pond-topfix-bust-front.png",
+     "bytes": 587480,
+     "sha256": "4799610b431329f02ce3053dcb0ef9f8d8eae69a0e54cf9ce026d85d3f82a09f"
+    },
+    {
+     "file": "pond-topfix-bust-side.png",
+     "bytes": 581757,
+     "sha256": "9d8157fce36e30a2de5ebd92390e5ed2d3b9e9be940572f28429c770ec9d6fec"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2192,
+     "sha256": "72023c19a9ca3149ea77de5dfa0489cace0f82c5d2e3021a281b61c14225037c"
+    },
+    {
+     "file": "pond-bob-front.png",
+     "bytes": 574175,
+     "sha256": "e3d29ae1bacae4ce005d06b3d20153ccf1fce57d66cf75e9a85c414360f8272c"
+    },
+    {
+     "file": "pond-bob-side.png",
+     "bytes": 547920,
+     "sha256": "9570def13b9de15acd6feb782f9083e5fc96873dfa9d3da7fb0f80e3a18b1265"
+    },
+    {
+     "file": "pond-bob-back.png",
+     "bytes": 552321,
+     "sha256": "a379db56a69304b3f43b8a260f406b6b835256267bbae25c2a749056c9b8582e"
+    },
+    {
+     "file": "pond-bob-pelvis-side.png",
+     "bytes": 561761,
+     "sha256": "1c48a9cc9ecc4632b5cc7d7a61392b9c26e30a29978224aba58ba23998d8140a"
+    },
+    {
+     "file": "pond-bob-bust-front.png",
+     "bytes": 581613,
+     "sha256": "f06ed5a655e54a935de4b2ab60c3fae48d72b9acf9164656a0c433c8e65d5071"
+    },
+    {
+     "file": "pond-bob-bust-side.png",
+     "bytes": 558411,
+     "sha256": "977384fd53f23089a4d6e6e5b2314b71ebadddbcf18e5d88da089abd2cbbf994"
+    }
+   ]
+  },
+  {
+   "dir": "pond-boots-fix",
+   "bytes": 11087461,
+   "files": 8,
+   "top_deliverables": [
+    {
+     "file": "pond-bare-bootsfixed.png",
+     "bytes": 87137,
+     "sha256": "eb83ef766f85de51b37b1888212627bc2cc7482b816092e97a7df7592e7c0bc2"
+    },
+    {
+     "file": "pond-boots-closeup.png",
+     "bytes": 102012,
+     "sha256": "5aea269329d11b0a46f7f3687d19762ece955938ec5f1f2a48a8c4edc8aabfd5"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 1219,
+     "sha256": "04cbf7663d19b502c53dcd6207a01e3e08ac30be57ee9ec52c646475cb76481a"
+    }
+   ]
+  },
+  {
+   "dir": "pond-cloth-physics",
+   "bytes": 1385233,
+   "files": 21,
+   "top_deliverables": [
+    {
+     "file": "pond-cloth-physics.mp4",
+     "bytes": 1041125,
+     "sha256": "9f8dd2db9ad673a69035aaaa3380b79d75a0ac4aee760599292fef9fbb22affe"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 163018,
+     "sha256": "294c56eee28398529bd9ba47b0cfb51fb18e92a6548ee5dd0ab91ae8cc6cc631"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3181,
+     "sha256": "963ef2dbbbc4204fb9f0656d970588154d6a304a1c820db7e885dff14f0219c7"
+    }
+   ]
+  },
+  {
+   "dir": "pond-cloth-physics-v2",
+   "bytes": 3659833,
+   "files": 18,
+   "top_deliverables": [
+    {
+     "file": "still_00_rest.png",
+     "bytes": 233832,
+     "sha256": "dc2e5ce7926eca5ba8c6b0353c3ab89e3f1e816ce5cb6e7b2e711f97bfb5406b"
+    },
+    {
+     "file": "still_01_panel_peel.png",
+     "bytes": 244869,
+     "sha256": "a5a9b754a160057e4fda884a9a3ca091421e1dc4a8bc7e8618168ae2ab4ca01a"
+    },
+    {
+     "file": "still_02_panel_back.png",
+     "bytes": 236861,
+     "sha256": "6f2f5e30d2d0a49a47fa9aeacf12b69cb3256614e37b5d4f7fef833bcdfd3291"
+    },
+    {
+     "file": "still_03_cups_down.png",
+     "bytes": 254241,
+     "sha256": "8e30a5a80faabf8a492e387492fd851913299af7d7e417fec5f480117119478f"
+    },
+    {
+     "file": "still_04_cups_up.png",
+     "bytes": 253645,
+     "sha256": "d24903825beaa079a59862a2d8bd94e43a6221fc9803d2209800f5b56b942df7"
+    },
+    {
+     "file": "still_05_gstring.png",
+     "bytes": 228723,
+     "sha256": "6eee37ec2a273b351b5c44484356b20285cd16c8ca4f8e45537f5fa8d8d59f6e"
+    },
+    {
+     "file": "still_06_poke.png",
+     "bytes": 227793,
+     "sha256": "ae456cf26643d157d1e274e3c0d945f691c149f8c4b27d02baa5c724019f7135"
+    },
+    {
+     "file": "still_07_untie.png",
+     "bytes": 243998,
+     "sha256": "22813f7db746b70c4a40307c7ca6576ef714c76add1f390c938189e160bf6a37"
+    },
+    {
+     "file": "still_08_tear.png",
+     "bytes": 249879,
+     "sha256": "95fb67c6d14ec60965cf01d58609cc2b54155e799a469e813e4e7603d48efc30"
+    },
+    {
+     "file": "pond-cloth-physics-v2.mp4",
+     "bytes": 1245999,
+     "sha256": "90d9e3bd7a350857964857bdce2123922a6d56840efc64fa27c91ba6c0b18e48"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 142905,
+     "sha256": "a17ffa30faa68d5885c872ffd8a1c9fb9c8b9a8efe99325b785f447d8cbc01be"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2978,
+     "sha256": "e8a6e06380bfd67d15b63db15b57d80ec23b45b78d1f9c072050d7e677e453e8"
+    }
+   ]
+  },
+  {
+   "dir": "pond-cloth-physics-v3",
+   "bytes": 3040227,
+   "files": 20,
+   "top_deliverables": [
+    {
+     "file": "still_00_rest.png",
+     "bytes": 172986,
+     "sha256": "f60a5753208f37ed6a0d055e79500a32e983eedbe230e02405d4366c5fd5ac95"
+    },
+    {
+     "file": "still_01_panel_peel.png",
+     "bytes": 181860,
+     "sha256": "e171e7caf0ded0da33e1988ad186e0bc64cf061bb674c4a47741446541f06603"
+    },
+    {
+     "file": "still_02_panel_back.png",
+     "bytes": 176219,
+     "sha256": "4c85310e9a7f9043a2d008f4a62d2180843fecdf0f45f6cbec1efdd20416f20f"
+    },
+    {
+     "file": "still_03_cups_down.png",
+     "bytes": 185044,
+     "sha256": "83cef357bd029b0068587e16290d20ce3b010d49ed74f0b2778991257260c9bd"
+    },
+    {
+     "file": "still_04_cups_up.png",
+     "bytes": 182315,
+     "sha256": "c594cf69b3d27885b9efc855bf3425d467ca86eeba6a6557201da79a1077ef5d"
+    },
+    {
+     "file": "still_05_gstring.png",
+     "bytes": 169580,
+     "sha256": "4b7b658aaa791e084645a32413eb9e738e847c541d94ab2b7e824725e127a431"
+    },
+    {
+     "file": "still_06_poke.png",
+     "bytes": 169016,
+     "sha256": "5d8537ac94f52e9e38dcd3ec17f929ca671c7087133c76b6c361feb2f6fd7478"
+    },
+    {
+     "file": "still_07_untie.png",
+     "bytes": 178247,
+     "sha256": "2f0f1c048e5d3538d1d880b5273ef030facec2aeac64be083a95f887f7a6791c"
+    },
+    {
+     "file": "still_08_tear.png",
+     "bytes": 183561,
+     "sha256": "d43f51336e681de012630f17f5dad85285d1fde3fdcdf7d9bb41cd51b0f0ed71"
+    },
+    {
+     "file": "pond-cloth-physics-v3.mp4",
+     "bytes": 1181694,
+     "sha256": "52851aa57d90d6306c9ec087610616a211ca2530378cbbf283ce64ecac6a1f5e"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 143242,
+     "sha256": "3ac1e765b7833150d21671cde6d93e40d1a90d3e55bc14a4309ef7475a6ca429"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2623,
+     "sha256": "d71ac58b8a5b57b813445cf09fd03262d2e23153c68209919ba68757df6eb86f"
+    }
+   ]
+  },
+  {
+   "dir": "pond-cloth-physics-v4",
+   "bytes": 32567830,
+   "files": 121,
+   "top_deliverables": [
+    {
+     "file": "still_00_rest.png",
+     "bytes": 172810,
+     "sha256": "6bab73844cc772c433a5944f25beefd99d1b4482ec97ad9f40eec574aaf74175"
+    },
+    {
+     "file": "still_01_panel_peel.png",
+     "bytes": 184077,
+     "sha256": "c9f6faebf484ff1766897ae32734bb0ccc63cc011b622fce7582d0d18d21a996"
+    },
+    {
+     "file": "still_02_panel_back.png",
+     "bytes": 177273,
+     "sha256": "2f084d93036a99e205532fb717eb4667297e6baaa7e8e3cdf5a44c7ada81e92d"
+    },
+    {
+     "file": "pond-cloth-physics-v4.mp4",
+     "bytes": 1187294,
+     "sha256": "962be0c7d343701fc5de9084346d32cb276250ab6d46012e3e6752543a62fcb3"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 143544,
+     "sha256": "c8c9951174199290efcc1505dd215c6160b82812e7e951371042407748a544e5"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3658,
+     "sha256": "495a928af834106b9425f6613e3d8ea8d916c92051cc3f08362f986a3d51f8ed"
+    }
+   ]
+  },
+  {
+   "dir": "pond-cloth-physics-v5",
+   "bytes": 8311862,
+   "files": 48,
+   "top_deliverables": [
+    {
+     "file": "MATERIALS_LIBRARY.md",
+     "bytes": 1461,
+     "sha256": "897fd81f5d88c795c3600438f5351086478ae4a95644bf8354b8a61f1c586105"
+    },
+    {
+     "file": "pond-cloth-physics-v5.mp4",
+     "bytes": 1169857,
+     "sha256": "98cf715450dcebeed09aa2a61b39334afc1ffdba2095670e8fb2ffe30e297b91"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 141265,
+     "sha256": "54ecab1c71b575b93cfa0d1bb7d06bf5bce1f0f7354f6d5f5a6ac29bb97b530a"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3685,
+     "sha256": "88148caf11798dde0d77ad51989e6aaad3befdc6f6b89a5d8dc3910aed501491"
+    },
+    {
+     "file": "pond-materials-presets.mp4",
+     "bytes": 139274,
+     "sha256": "129697af2b14dd3c134bf257231fa1d799631a74833e36dc020deedd08658828"
+    }
+   ]
+  },
+  {
+   "dir": "pond-deeper",
+   "bytes": 31210024,
+   "files": 47,
+   "top_deliverables": [
+    {
+     "file": "still_00_idle_talk.png",
+     "bytes": 291734,
+     "sha256": "0fbd0616b8db0b4603c4496cf1c758ee7b17b7ee0ab5dd4b6a75f6b053b4953a"
+    },
+    {
+     "file": "still_01_count_fingers.png",
+     "bytes": 305832,
+     "sha256": "3d26bde610ca5d597739c30ffdac5688ce0f609fa2e322b6ca4d272db3a322de"
+    },
+    {
+     "file": "still_02_pinch.png",
+     "bytes": 302936,
+     "sha256": "fc7b0270bea244ae6f8244a7d01aa7d854310af4723bdcbf21ab2eec400a0043"
+    },
+    {
+     "file": "still_03_grip.png",
+     "bytes": 302333,
+     "sha256": "31940a2de3204ff1fe3c214e7f031caa8e290a23a86ae52fbc8a8e914609c5dd"
+    },
+    {
+     "file": "still_04_hair_flip.png",
+     "bytes": 298424,
+     "sha256": "7cd309cba8da07fc6facc162c8243c525831174475fcb88910dc57e3952062e0"
+    },
+    {
+     "file": "still_05_heel_raise.png",
+     "bytes": 278726,
+     "sha256": "91db4fb061c318900f8503178b3161cd3d4d10a5e26f182ac6e3d631448acd4f"
+    },
+    {
+     "file": "still_06_point_toe.png",
+     "bytes": 270659,
+     "sha256": "aa9a2868d0b5f5ad247e78117d5f630376c0e4306cc8b0090ee77a3ba79497e0"
+    },
+    {
+     "file": "still_07_foot_roll.png",
+     "bytes": 271514,
+     "sha256": "75b2f40e5ff6eef7076cc0422f9be35a7afbe7220be8b7a12faefb9fa8eb0c1d"
+    },
+    {
+     "file": "still_08_step_fwd.png",
+     "bytes": 271599,
+     "sha256": "a84dec2549d27ade4ae3779fb121a9121171d1ffef5df9b95e9218ba400fc98b"
+    },
+    {
+     "file": "still_09_pivot.png",
+     "bytes": 265578,
+     "sha256": "8135553d4f570b7fa614468138d0404aa74242ff53086a326eaeb6851ea8f17d"
+    },
+    {
+     "file": "still_10_stretch_bend.png",
+     "bytes": 266878,
+     "sha256": "ad6dc40da24fb6189bee3d402f85e3a54b45101d957aa8c41963bf915c23003e"
+    },
+    {
+     "file": "still_11_dance_sway.png",
+     "bytes": 274707,
+     "sha256": "d52bf80eea109be6eb9224de0413a0db8c412b846d27a795f50d9aa2ec7c8bf0"
+    },
+    {
+     "file": "stills-sheet.jpg",
+     "bytes": 267126,
+     "sha256": "aa2fdcc36b8be02cf058e13df99fc545feb61f1ef5da271de42ec9b98dbb4f62"
+    },
+    {
+     "file": "POND_IDENTITY.json",
+     "bytes": 6288,
+     "sha256": "fe9ac153351bae07d5a145f1d632c1577d81619dadecd9ba9656963691c600c1"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3967,
+     "sha256": "e94d95e2317d0bea423f1a80eaeb302d286255b5fd1c7cf26da6b5a820df5e70"
+    },
+    {
+     "file": "pond-deeper.mp4",
+     "bytes": 5910455,
+     "sha256": "2276f50f6a6a92fe2111c52e231eea8d1142cd5fed84a532f8aea652162baadd"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 716610,
+     "sha256": "e26b4b8e9802a5197ec24e4e6df1f4e7c8a476b4ac07adbb14daaa75710e46cc"
+    }
+   ]
+  },
+  {
+   "dir": "pond-default-hair",
+   "bytes": 1676501,
+   "files": 5,
+   "top_deliverables": [
+    {
+     "file": "pond-bob-front.png",
+     "bytes": 574175,
+     "sha256": "e3d29ae1bacae4ce005d06b3d20153ccf1fce57d66cf75e9a85c414360f8272c"
+    },
+    {
+     "file": "pond-bob-side.png",
+     "bytes": 547920,
+     "sha256": "9570def13b9de15acd6feb782f9083e5fc96873dfa9d3da7fb0f80e3a18b1265"
+    },
+    {
+     "file": "pond-bob-back.png",
+     "bytes": 552321,
+     "sha256": "a379db56a69304b3f43b8a260f406b6b835256267bbae25c2a749056c9b8582e"
+    },
+    {
+     "file": "registry.muse-github-snapshot-sync.json",
+     "bytes": 522,
+     "sha256": "bd41cfa7649f5e2427672eedfc8dd04863a5903a0f8e7de2eeb631db91cd4503"
+    }
+   ]
+  },
+  {
+   "dir": "pond-fit",
+   "bytes": 137671,
+   "files": 9,
+   "top_deliverables": [
+    {
+     "file": "REPORT.md",
+     "bytes": 3872,
+     "sha256": "8a8bb96cac150293a2d4d3c8c88b2417e65b93414ef5dafc95a7231f6dce1cf1"
+    },
+    {
+     "file": "measurements.json",
+     "bytes": 5391,
+     "sha256": "c0326085e152007c6bb44256fee368f659a43307b1c45985e19bb68a18f32c40"
+    },
+    {
+     "file": "pond-alternate-outfit.png",
+     "bytes": 114333,
+     "sha256": "19e67722b49a79193046a0bed9ac5836d0630e0bfc3aa1676cb97a7bc5001993"
+    },
+    {
+     "file": "fit-template.json",
+     "bytes": 1008,
+     "sha256": "a3c25e1ce09803bcc15e3a064616531c7b61b611fb77a4788f2398b6c39a7206"
+    }
+   ]
+  },
+  {
+   "dir": "pond-personality",
+   "bytes": 3115980,
+   "files": 28,
+   "top_deliverables": [
+    {
+     "file": "POND_IDENTITY.json",
+     "bytes": 4264,
+     "sha256": "93342e9d507c17632178c469030679e5446292f7d547751ce8d7fb6e91e35d7c"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 3309,
+     "sha256": "162d29e5355adfccac5fea2371a8e2431a1fcc29c437a28a0f735871c69ea045"
+    },
+    {
+     "file": "pond-personality.mp4",
+     "bytes": 1014156,
+     "sha256": "f1a61f076d4fb7ebf85f677779afffa7405e224c55e92742385c98df43eca080"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 187370,
+     "sha256": "a60110580afc03ed7fccfb17588621b56e9ff269f6acb67dc12ca34869e82f86"
+    }
+   ]
+  },
+  {
+   "dir": "pond-undress",
+   "bytes": 5953668,
+   "files": 46,
+   "top_deliverables": [
+    {
+     "file": "still_00_idle_talk.png",
+     "bytes": 178050,
+     "sha256": "f9c622e5e2e070d57ba035a66a708684190b24bba7a6b057b83c66ed628ab383"
+    },
+    {
+     "file": "still_01_untie_neck.png",
+     "bytes": 173544,
+     "sha256": "7ee4cb4a38b597357816812343a937466af7d88748c6897e107d630ed1e3c5f5"
+    },
+    {
+     "file": "still_02_cups_down.png",
+     "bytes": 178956,
+     "sha256": "d2276f9944e17c1b11a5700df01408425ac6a563305606a3cbde762b4bea4df6"
+    },
+    {
+     "file": "still_03_top_at_waist.png",
+     "bytes": 183064,
+     "sha256": "b5376d2c02de21156247fc4a553436227b0170e8513b318be86cdd0ab85e569b"
+    },
+    {
+     "file": "still_04_bottoms_slipping.png",
+     "bytes": 179070,
+     "sha256": "01f415f1e747e0ffe0b3dd10377c0b001ddb05260d8bd229521fdfee293d683f"
+    },
+    {
+     "file": "still_05_bottoms_down.png",
+     "bytes": 179525,
+     "sha256": "3266a58cd4147e07ba299f6f19d74f24c37b333eb73791e4e8daf3131d0bd1cb"
+    },
+    {
+     "file": "still_06_bottoms_up.png",
+     "bytes": 182190,
+     "sha256": "d3b594e015b7792e27b1c9534ab78146f01a7fd705442bd83cb2448f34533c03"
+    },
+    {
+     "file": "still_07_cups_back.png",
+     "bytes": 177032,
+     "sha256": "3371e7792c7a88f5d5b9d8a41697e20f3645aaae59d651fef8011fe5f2fb85d1"
+    },
+    {
+     "file": "still_08_retie.png",
+     "bytes": 172655,
+     "sha256": "1d48331efddf1bc35a0d314a590f82e7ae7e3ab940d4c1139ebbb97178ccc4ad"
+    },
+    {
+     "file": "still_09_final_wave.png",
+     "bytes": 178191,
+     "sha256": "502987e242359054beacd91f5375e62db7ff7a36c6bc9c18ea29222616b150df"
+    },
+    {
+     "file": "stills-sheet.jpg",
+     "bytes": 216686,
+     "sha256": "14ed939de28e1fe423e16f2a9f341d8d9ac6292eabc92e478b85824098ca0ba4"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 4774,
+     "sha256": "010fc68e512aba6c74907565e5c048125483555adda4603157e882d73579b46e"
+    },
+    {
+     "file": "pond-undress.mp4",
+     "bytes": 1178126,
+     "sha256": "5887b99fee0349487aeb2034b78e753f7d20060b583ef27bc794646ae0b6bd52"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 179715,
+     "sha256": "5a0e1398534c8d4cff44070a91b080348cd5b7c9a849156fe6b67a994c225bb1"
+    }
+   ]
+  },
+  {
+   "dir": "qhala-variants",
+   "bytes": 547468,
+   "files": 8,
+   "top_deliverables": [
+    {
+     "file": "REPORT.md",
+     "bytes": 2107,
+     "sha256": "81700c39fe04dc4e32aed76f397875b7abcff86a82b6694d8f78d532404dbd9f"
+    },
+    {
+     "file": "angry-fangs.png",
+     "bytes": 64188,
+     "sha256": "5333accaf13ef9c522d01183dd87f82b85e9a6896c36201b0d1fa4069155fcc7"
+    },
+    {
+     "file": "default.png",
+     "bytes": 63987,
+     "sha256": "3a4aa934bfc28ac990b8e3f435be44307cabd7e5bc5d14e9e646051f56e42803"
+    },
+    {
+     "file": "smile-catmouth.png",
+     "bytes": 64108,
+     "sha256": "454b943bf63d9bb771f8bf0b3aa3424ee6b462bd7245f9680ac0e05d2380c29f"
+    },
+    {
+     "file": "tail-thick.png",
+     "bytes": 64802,
+     "sha256": "3608aeef22fef43dc4aa6e3c50c85df688c00b7477a875cfdb848290154c4526"
+    },
+    {
+     "file": "thicc.png",
+     "bytes": 72029,
+     "sha256": "1455b4321aa93948b879c728e75d97b528aadb53b35d01eb34ecfa14f1a145e6"
+    },
+    {
+     "file": "waist-slim-abs.png",
+     "bytes": 64107,
+     "sha256": "7ae459882fe94f78918fc7b0ac175facf3b21d5e350d23c2b7afec0f6932ee7b"
+    },
+    {
+     "file": "contact-sheet.jpg",
+     "bytes": 152140,
+     "sha256": "b7d6831dc81e3e77564438f92172c238177ec80f82bfc4c178c0bfa0c35fba89"
+    }
+   ]
+  },
+  {
+   "dir": "ryusan-megami-fix",
+   "bytes": 55781670,
+   "files": 10,
+   "top_deliverables": [
+    {
+     "file": "ryusan-fixed.png",
+     "bytes": 190051,
+     "sha256": "68a6340dc16f8876ddab66db26dc8936cd1575c7ffb47b59efff784f73882c7c"
+    },
+    {
+     "file": "megami-fixed.png",
+     "bytes": 283518,
+     "sha256": "4ee9b65e350bb07efee293c97ade05d1e3c5121942994782104d44416e27764f"
+    },
+    {
+     "file": "kiriko-fixed.png",
+     "bytes": 211677,
+     "sha256": "fc1afa9be3446991e72046fc8013706f49b21136c9f201879897d3bc15c3e70e"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 2908,
+     "sha256": "38115735fbd3bddcf1bbdba6fad299ab5ef27930a48aef75bd0ff45dad178eeb"
+    },
+    {
+     "file": "sheet-1-fixed.jpg",
+     "bytes": 156664,
+     "sha256": "38d00e3aff544cc3a8d6e1d244fcc86622fcb2a94d349bcab8c3ccef7480de8a"
+    }
+   ]
+  },
+  {
+   "dir": "sync-direction-a",
+   "bytes": 276066,
+   "files": 8,
+   "top_deliverables": [
+    {
+     "file": "models.json",
+     "bytes": 40722,
+     "sha256": "b066544dee108e258267928e7e31e12b9ce69cda417605fb81a7fd03500303cc"
+    },
+    {
+     "file": "rig-status.json",
+     "bytes": 8869,
+     "sha256": "72cbc00a744056b325cc231c2c5ffc5738a8b28e35ad340fd13de001fede4bc2"
+    },
+    {
+     "file": "on-disk.json",
+     "bytes": 18434,
+     "sha256": "adb9bb6f22d6214bf6453a44fbd5a8501c71ec217a62906dca97fd310fa23b80"
+    },
+    {
+     "file": "megami-manifest.json",
+     "bytes": 166,
+     "sha256": "2ac55336ada4afb4789716104e92cf3a6bef54ccd3975f0fef6005ce44037cdd"
+    },
+    {
+     "file": "kimiko-manifest.json",
+     "bytes": 170,
+     "sha256": "0984da5c5d0069ec119f76ddfaa8f50fa3607fe90830679b6595bc3b60bed502"
+    },
+    {
+     "file": "AGENT_COMMS.md",
+     "bytes": 161326,
+     "sha256": "c53955d7ebdc6182f1331c2c6896cfd4c7ca937f1faae406379a104cab438bc9"
+    },
+    {
+     "file": "SYNC_REGISTRY_2026-12-15.md",
+     "bytes": 21956,
+     "sha256": "161e6d58f5f724e19e42078655316e82421b1ac177160d26ee734ad108b0b821"
+    }
+   ]
+  },
+  {
+   "dir": "tobi-fix",
+   "bytes": 15787850,
+   "files": 10,
+   "top_deliverables": [
+    {
+     "file": "tobi-hero-front.png",
+     "bytes": 157439,
+     "sha256": "167ae1e64d0677d4ff3f0968b9f6b65c9572d6c3b322c379f7e8f74cc968638a"
+    },
+    {
+     "file": "tobi-hero-face.png",
+     "bytes": 231974,
+     "sha256": "e67c7617afbdaa66957d0528b0ccc4606bb412119f240397387540fb4a2a79d8"
+    },
+    {
+     "file": "tobi-base-front.png",
+     "bytes": 160386,
+     "sha256": "94509ccb521f8c550c989b21f3f4740a22d7d2028cd1dcbda2cd87af1dd729b1"
+    },
+    {
+     "file": "tobi-base-face.png",
+     "bytes": 239957,
+     "sha256": "15a2b7d54b055051d31edaa77608582100dbf127bbe75dbb2ecea3850a026a20"
+    },
+    {
+     "file": "REPORT.md",
+     "bytes": 4855,
+     "sha256": "7071311ea648ca35b4c378b375c720b7a7968e6cd6257f7d1a39f359af8c496b"
+    }
+   ]
+  }
+ ],
+ "total_bytes": 2112913596
+}

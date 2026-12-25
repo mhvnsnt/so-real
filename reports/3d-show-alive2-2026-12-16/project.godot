@@ -1,0 +1,7 @@
+[application]
+config/name="alive2"
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+[rendering]
+renderer/rendering_method="gl_compatibility"

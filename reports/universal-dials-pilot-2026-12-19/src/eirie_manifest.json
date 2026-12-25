@@ -1,0 +1,21 @@
+{
+ "name": "creator_pilot_eirie_dials254.glb",
+ "bytes": 43271260,
+ "sha256": "133431f840d4e90bc0f972075fed871af8202a0367f857b440c5dc4f6721cae4",
+ "chunks": [
+  {
+   "file": "part000.b64",
+   "raw_bytes": 25165824,
+   "b64_bytes": 33554432,
+   "raw_sha256": "f29628de84596f3484847534ea9b15852c68ef11d8b70af87aec6a4bbba4335b",
+   "b64_sha256": "b2b2850a155a1b08c5359a270388c2f2a6b1c2e6f14ba29d805c3ead0422a6c2"
+  },
+  {
+   "file": "part001.b64",
+   "raw_bytes": 18105436,
+   "b64_bytes": 24140584,
+   "raw_sha256": "a54668e19691f2e28fed33829278d9fd0da1a5ecd7313b6124fcb7a5060cf344",
+   "b64_sha256": "f7f2fc3e6064b8d26d5cf1dc6acc877f2c34978f08a47d015fe3e65795fbefe8"
+  }
+ ]
+}

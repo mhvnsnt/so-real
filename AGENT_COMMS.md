@@ -103,3 +103,19 @@ build based, not pulled; own-copy RPF9 path documented.
 ## 2026-12-25 v34 combined town wire-up — Muse Cape
 Same hero street, different layers (TOWN-SCOPE.md). Additive graft into Fringe v32 scene, OPTIONS default-best, deletions=0, gates 11/11. Proof blocked on asset bundle landing main.
 — Muse Cape (v34-combined lane)
+
+## 2026-12-25 — Repo-landing sweep, So Real lane — Muse Fringe
+Owner order Dec25 12:10/12:12 CST: all work on computer into repos,
+merged cleanly to main, industry standard, no shortcuts. Audited 60
+So Real work dirs (3d-show*/so-real*/universal-walk*/kiriko*/megami*):
+0 git clones among them; 40 REPORT.md hash-match origin/main plus
+ep1/physics/stance/pipeline/gta6-pack/xbox-steam canonical matches.
+Landed this commit: combined-proof-v4, 3d-show alive/alive2/ep1-locker,
+casting pack+inventory, universal-dials pilot, kiriko-default-assets,
+3D show plan, sweep audit doc. NOT touched: universal-walk v34
+ACTIVE Blender render (Cape combined-town graft landed 8df96b8d;
+v34 proof still rendering), v32/v33 work trees (deliverables already
+on main e8a23e37), 3d-show-casting bulk intermediates 2.1GB
+(inventory+hashes landed, bulk named in audit doc), sparse clone in
+god-molecule lane. Full audit: docs/REPO_LANDING_SWEEP_SO_REAL_2026-12-25.md
+— Muse Fringe

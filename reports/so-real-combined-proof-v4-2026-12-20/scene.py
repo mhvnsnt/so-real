@@ -1,0 +1,899 @@
+#!/usr/bin/env python3
+"""Kiriko + Adri alive together in Leonida street. So Real show proof.
+Kiriko: DEFAULT textured source outfit (red fox-ear visor mask/horn hat +
+bow + red bikini bottoms, Kiriko-textured.glb sha256 61350ac1...ffd48,
+wardrobe cc55775), tattoos on skin, teal hair. Adri: approved colorful
+rainbow top+pants, Hair1 brown wavy source-exact hierarchy untouched.
+World: Leonida v4 real layout data (terrain/buildings/roads/ground grid);
+cars/buildings authored stand-ins, no GTA VI meshes held. Blender 4.0.2
+Workbench texture, native 12fps. Usage: blender -b --python scene.py -- still|anim
+"""
+import bpy, json, math, os, random, sys, time
+import numpy as np
+from mathutils import Vector, Matrix, Quaternion
+MODE = sys.argv[sys.argv.index('--') + 1] if '--' in sys.argv else 'still'
+W = os.path.expanduser('~/workspace/so-real-combined-proof-v4/work')
+import sys as _sys; _sys.path.insert(0,W)
+GATE_LOG=[]
+FPS, DUR = int(os.environ.get('FPS','8')), float(os.environ.get('DUR','4.0'))
+NFRAMES = int(FPS * DUR)
+WALK_ENV, WALK_PHASE = 0.0, 0.0
+def log(*a): pass
+OLD = "/home/hatch/workspace/so-real-leonida/work/"
+d = np.load(OLD + "leonida.npz"); lines = json.load(open(OLD + "lines.json"))
+CX, CY = -1042.0, -890.0
+random.seed(11)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene; scene = sc
+sc.unit_settings.system = 'METRIC'; sc.unit_settings.scale_length = 1.0
+world = bpy.data.worlds.new("W"); sc.world = world; world.use_nodes = True
+_bg=world.node_tree.nodes["Background"]
+_sky=world.node_tree.nodes.new("ShaderNodeTexSky"); _sky.sky_type='NISHITA'
+_sky.sun_elevation=math.radians(52); _sky.sun_rotation=math.radians(35); _sky.altitude=60
+world.node_tree.links.new(_sky.outputs["Color"],_bg.inputs[0]); _bg.inputs[1].default_value=0.28
+sun = bpy.data.objects.new("sun", bpy.data.lights.new("sun", 'SUN')); sc.collection.objects.link(sun)
+sun.rotation_euler = (math.radians(42), 0, math.radians(35)); sun.data.energy = 2.4; sun.data.angle=math.radians(2.5)
+def tex_mat(name,path,rough=0.85,vertex_tint=False,tint=1.0):
+    m=bpy.data.materials.new(name); m.use_nodes=True; nt=m.node_tree
+    bsdf=nt.nodes["Principled BSDF"]; bsdf.inputs["Roughness"].default_value=rough
+    t=nt.nodes.new("ShaderNodeTexImage"); t.image=bpy.data.images.load(path); t.extension='REPEAT'
+    if vertex_tint:
+        vc=nt.nodes.new("ShaderNodeVertexColor"); mix=nt.nodes.new("ShaderNodeMixRGB")
+        mix.blend_type='MULTIPLY'; mix.inputs[0].default_value=1.0
+        nt.links.new(t.outputs["Color"],mix.inputs[1]); nt.links.new(vc.outputs["Color"],mix.inputs[2])
+        nt.links.new(mix.outputs["Color"],bsdf.inputs["Base Color"])
+    else:
+        nt.links.new(t.outputs["Color"],bsdf.inputs["Base Color"])
+    if tint!=1.0:
+        _mul=nt.nodes.new("ShaderNodeMixRGB"); _mul.blend_type='MULTIPLY'; _mul.inputs[0].default_value=1.0
+        _mul.inputs[2].default_value=(tint,tint,tint,1)
+        for _l in list(nt.links):
+            if _l.to_node==bsdf and _l.to_socket.name=="Base Color":
+                nt.links.new(_l.from_socket,_mul.inputs[1]); nt.links.remove(_l)
+        nt.links.new(_mul.outputs["Color"],bsdf.inputs["Base Color"])
+    _bump=nt.nodes.new("ShaderNodeBump"); _bump.inputs["Strength"].default_value=0.35; _bump.inputs["Distance"].default_value=0.04
+    nt.links.new(t.outputs["Color"],_bump.inputs["Height"]); nt.links.new(_bump.outputs["Normal"],bsdf.inputs["Normal"])
+    return m
+def col_mat(name,col,rough=0.8,metal=0.0):
+    m=bpy.data.materials.new(name); m.use_nodes=True
+    b=m.node_tree.nodes["Principled BSDF"]; b.inputs["Base Color"].default_value=(*col,1)
+    b.inputs["Roughness"].default_value=rough; b.inputs["Metallic"].default_value=metal
+    return m
+FACADE=tex_mat("facade 12m tile, 4m floors","/home/hatch/workspace/so-real-leonida-v4/work/tex/facade.png",0.8,True,tint=0.78)
+STORE=tex_mat("storefront 12x4m","/home/hatch/workspace/so-real-leonida-v4/work/tex/storefront.png",0.6,True)
+ROOF=tex_mat("roof","/home/hatch/workspace/so-real-leonida-v4/work/tex/roof.png",0.95,True)
+ASPH=tex_mat("asphalt lane tile 12m","/home/hatch/workspace/so-real-leonida-v4/work/tex/asphalt.png",0.95,tint=0.55)
+CONC=tex_mat("sidewalk concrete","/home/hatch/workspace/so-real-leonida-v4/work/tex/concrete.png",0.95,tint=0.52)
+
+def mesh_obj(name,verts,faces,mats,uvs=None,colors=None,mat_idx=None):
+    me=bpy.data.meshes.new(name); me.from_pydata(verts,[],faces); me.update()
+    o=bpy.data.objects.new(name,me); sc.collection.objects.link(o)
+    for m in mats: me.materials.append(m)
+    if mat_idx:
+        for p,i in zip(me.polygons,mat_idx): p.material_index=i
+    if uvs:
+        uv=me.uv_layers.new(name="UVMap")
+        for loop in me.loops: uv.data[loop.index].uv=uvs[loop.vertex_index]
+    if colors:
+        ca=me.color_attributes.new(name="Col",type='FLOAT_COLOR',domain='POINT')
+        for i,c in enumerate(colors): ca.data[i].color=(*c,1)
+    return o
+
+# ---- ground: real land.webp, exact 8 m/px bounds x[-11344,4072] y[-9680,11216]
+LAND=tex_mat("Leonida land.webp 8m/px real colours",
+  "/home/hatch/workspace/chimera-save-garage/save-garage-src/ui/map/land.webp",1.0)
+# clamp texture repeat off via material node
+for n in LAND.node_tree.nodes:
+    if n.type=='TEX_IMAGE': n.extension='EXTEND'
+R=1400
+verts=[(-R,-R,0.0),(R,-R,0.0),(R,R,0.0),(-R,R,0.0)]
+def land_uv(x,y): return ((CX+x+11344)/15416.0,(CY+y+9680)/20896.0)
+mesh_obj("ground land.webp true scale",verts,[(0,1,2,3)],[LAND],
+         uvs=[land_uv(x,y) for x,y,z in verts])
+
+# ---- buildings: real footprints/heights, facade UV in metres
+PALETTE=[(1.0,0.85,0.70),(1.0,0.65,0.62),(0.55,0.85,0.92),(0.98,0.82,0.45),
+         (0.65,0.92,0.70),(0.92,0.70,0.92),(0.95,0.93,0.88),(0.62,0.72,0.95),
+         (1.0,0.60,0.45),(0.45,0.88,0.78)]
+mask=(np.abs(d["bx"]-CX)<175)&(np.abs(d["by"]-CY)<175)
+bx,by,bw,bd,bh,bgz=[d[k][mask] for k in ("bx","by","bw","bd","bh","bgz")]
+print("buildings in 1040m crop",len(bx))
+verts=[];faces=[];uvs=[];cols=[];midx=[]
+def quad(p1,p2,p3,p4,uv1,uv2,uv3,uv4,col,mi):
+    i=len(verts); verts.extend([p1,p2,p3,p4]); faces.append((i,i+1,i+2,i+3))
+    uvs.extend([uv1,uv2,uv3,uv4]); cols.extend([col]*4); midx.append(mi)
+for x,y,w,dep,h,g in zip(bx,by,bw,bd,bh,bgz):
+    x0,x1=x-CX,x+w-CX; y1,y0=y-CY,y-dep-CY
+    roof=g+h; base=min(g,1.0)
+    if roof<3: continue
+    col=PALETTE[hash((int(x),int(y)))%len(PALETTE)]
+    store_h=4.0 if (roof-base>9 and abs(x-CX)<260 and abs(y-CY)<260) else 0.0
+    # sides: (corner A, corner B, width)
+    sides=[((x0,y0),(x1,y0),w),((x1,y0),(x1,y1),dep),((x1,y1),(x0,y1),w),((x0,y1),(x0,y0),dep)]
+    for (ax,ay),(bbx,bby),wid in sides:
+        z=base
+        if store_h:
+            quad((ax,ay,z),(bbx,bby,z),(bbx,bby,z+store_h),(ax,ay,z+store_h),
+                 (0,0),(wid/12,0),(wid/12,1),(0,1),col,1); z+=store_h
+        quad((ax,ay,z),(bbx,bby,z),(bbx,bby,roof),(ax,ay,roof),
+             (0,0),(wid/12,0),(wid/12,(roof-z)/12),(0,(roof-z)/12),col,0)
+    quad((x0,y0,roof),(x1,y0,roof),(x1,y1,roof),(x0,y1,roof),
+         (0,0),(w/12,0),(w/12,dep/12),(0,dep/12),(0.9,0.88,0.85),2)
+mesh_obj("Vice City buildings real footprint+roof height m",verts,faces,
+         [FACADE,STORE,ROOF],uvs=uvs,colors=cols,mat_idx=midx)
+print("building quads",len(faces))
+
+# ---- roads + sidewalks: real graph, real widths m
+WIDTHS={0:22,1:14,2:10,3:6}  # expressway/A/B-C/service
+for extra,mat,zoff,nm in [(7,CONC,0.01,"sidewalks"),(0,ASPH,0.02,"roads asphalt")]:
+    verts=[];faces=[];uvs=[]
+    for kind,ls in lines["roads"]:
+        if kind>2: continue  # no floating expressway ribbons in frame
+        wid=(WIDTHS[kind]+extra)/2
+        for pts in ls:
+            dist=0.0
+            for (x1,y1,z1),(x2,y2,z2) in zip(pts,pts[1:]):
+                if abs(x1-CX)>320 or abs(y1-CY)>320: continue
+                dx,dy=x2-x1,y2-y1; L=math.hypot(dx,dy)
+                if L<0.5: continue
+                px,py=-dy/L*wid,dx/L*wid; i=len(verts)
+                zz=max(z1,0.2)+zoff; zz2=max(z2,0.2)+zoff
+                verts+=[(x1-CX+px,y1-CY+py,zz),(x1-CX-px,y1-CY-py,zz),
+                        (x2-CX-px,y2-CY-py,zz2),(x2-CX+px,y2-CY+py,zz2)]
+                faces.append((i,i+1,i+2,i+3))
+                uvs+=[(0,dist/12),(1,dist/12),(1,(dist+L)/12),(0,(dist+L)/12)]
+                dist+=L
+    mesh_obj(nm,verts,faces,[mat],uvs=uvs)
+    print(nm,len(faces))
+
+# ---- props at real size: cars 4.8x1.9x1.45, palms 7m, lamps 6m
+def box(name,loc,dim,mat,rz=0):
+    bpy.ops.mesh.primitive_cube_add(location=loc); o=bpy.context.object; o.name=name
+    o.dimensions=dim; o.rotation_euler=(0,0,rz); o.data.materials.append(mat)
+    if 'car' in name or 'traffic' in name:  # rounded car body, not raw box
+        bpy.context.view_layer.objects.active=o
+        bpy.ops.object.transform_apply(location=False,rotation=False,scale=True)
+        bv=o.modifiers.new('bev','BEVEL'); bv.width=0.09; bv.segments=3
+        bpy.ops.object.shade_smooth()
+    return o
+CARCOLS=[(0.8,0.1,0.1),(0.1,0.3,0.8),(0.95,0.95,0.95),(0.05,0.05,0.05),(0.95,0.7,0.1),(0.1,0.7,0.6)]
+glass=col_mat("car glass",(0.1,0.2,0.3),0.2,0.4); tyre=col_mat("tyre",(0.02,0.02,0.02),0.95)
+roadpts=[]
+for kind,ls in lines["roads"]:
+    if kind not in (1,2): continue
+    for pts in ls:
+        for (x,y,z) in pts:
+            if abs(x-CX)<180 and abs(y-CY)<180 and 0<z<6: roadpts.append((x-CX,y-CY,z))
+random.shuffle(roadpts)
+_DIR0=(18/45.7,42/45.7); _P0=(_DIR0[1],-_DIR0[0]); _yaw0=math.atan2(_DIR0[0],_DIR0[1])
+_parked=[(-26,5.4),(-14,-5.4),(20,5.4),(30,-5.4),(42,5.4),(-38,-5.4)]
+for i,(_s,_off) in enumerate(_parked):
+    x,y=_DIR0[0]*_s+_P0[0]*_off,_DIR0[1]*_s+_P0[1]*_off; z=2.5
+    rz=-_yaw0+(0 if _off>0 else math.pi); m=col_mat(f"parked{i}",CARCOLS[i%len(CARCOLS)],0.35,0.3)
+    box(f"car body 4.8m", (x,y,z+0.55),(4.8,1.9,0.75),m,rz)
+    box(f"car cabin",(x-math.sin(rz)*0,y,z+1.12),(2.4,1.7,0.55),glass,rz)
+    for dx,dy in [(1.6,0.85),(1.6,-0.85),(-1.6,0.85),(-1.6,-0.85)]:
+        wx=x+dx*math.cos(rz)-dy*math.sin(rz); wy=y+dx*math.sin(rz)+dy*math.cos(rz)
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.34,depth=0.24,location=(wx,wy,z+0.34),
+            rotation=(math.radians(90),0,rz)); bpy.context.object.data.materials.append(tyre)
+PALMLEAVES=[]
+trunkm=col_mat("palm trunk",(0.45,0.35,0.25),0.95); leafm=col_mat("palm leaf",(0.1,0.55,0.2),0.9)
+for i,(x,y,z) in enumerate(roadpts[20:32]):
+    x+=random.uniform(-9,9); y+=random.uniform(-9,9)
+    bpy.ops.mesh.primitive_cone_add(radius1=0.16,radius2=0.09,depth=7.0,location=(x,y,z+3.5))
+    bpy.context.object.data.materials.append(trunkm)
+    for k in range(7):
+        a=k/7*6.28
+        bpy.ops.mesh.primitive_cone_add(radius1=0.02,radius2=0.28,depth=2.6,
+          location=(x+math.cos(a)*1.1,y+math.sin(a)*1.1,z+7.15),
+          rotation=(math.radians(105),0,-a+math.radians(90)))
+        bpy.context.object.data.materials.append(leafm); PALMLEAVES.append(bpy.context.object)
+lampm=col_mat("lamp post",(0.25,0.27,0.3),0.6,0.5)
+for x,y,z in roadpts[50:58]:
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.07,depth=6.0,location=(x+8,y,z+3))
+    bpy.context.object.data.materials.append(lampm)
+    box("lamp head",(x+8,y,z+6.05),(0.9,0.25,0.12),lampm)
+
+# ---- GROUND CONTROLLER: real GTA ground grid + road graph heights.
+# Root cause of v2 clipping: Pond was placed at guessed z=2.1 while the
+# road graph height at her spot is 2.5 and drawn asphalt 2.59, so her
+# boots sat ~0.49 m under the street. Now every character/prop height
+# comes from data: 8 m walkable ground grid (ground.bin.gz, decoded the
+# same way Save Garage engine/teleport.py decodes it) bilinear-sampled,
+# maxed with the nearest road-segment surface (+0.02 asphalt skin).
+import gzip, struct, array
+_raw=gzip.decompress(open("/home/hatch/workspace/chimera-save-garage/save-garage-src/ui/map/ground.bin.gz","rb").read())
+_ver,_cell,_gw,_gh,_gxmin,_gymax=struct.unpack_from('<HHHHii',_raw,4); _gn=_gw*_gh
+def _plane(at):
+    lo,hi=_raw[at:at+_gn],_raw[at+_gn:at+2*_gn]; b=bytearray(2*_gn)
+    b[0::2],b[1::2]=lo,hi; return array.array('H',bytes(b))
+_street=_plane(20)
+def _cellz(col,row):
+    if not (0<=col<_gw and 0<=row<_gh): return None
+    v=_street[row*_gw+col]
+    return None if v in (0,1) else (v-4000)/10.0
+def ground_grid(x,y):  # world metres -> street-level walkable z, bilinear
+    fx=(x-_gxmin)/_cell-0.5; fy=(_gymax-y)/_cell-0.5
+    c0,r0=math.floor(fx),math.floor(fy); tx,ty=fx-c0,fy-r0
+    vals=[(_cellz(c0+dc,r0+dr),(1-abs(tx-dc))*(1-abs(ty-dr)))
+          for dc in (0,1) for dr in (0,1)]
+    vals=[(z,w) for z,w in vals if z is not None]
+    return sum(z*w for z,w in vals)/sum(w for z,w in vals) if vals else 0.0
+ROADSEGS=[]
+for kind,ls in lines["roads"]:
+    if kind>3: continue
+    for pts in ls:
+        for a,b in zip(pts,pts[1:]):
+            if abs(a[0]-CX)<300 and abs(a[1]-CY)<300:
+                ROADSEGS.append((a,b,WIDTHS[kind]/2))
+def road_surface(x,y):
+    best=None
+    for (x1,y1,z1),(x2,y2,z2),hw in ROADSEGS:
+        dx,dy=x2-x1,y2-y1; L2=dx*dx+dy*dy
+        if L2<0.01: continue
+        t=max(0.0,min(1.0,((x-x1)*dx+(y-y1)*dy)/L2))
+        px,py=x1+t*dx,y1+t*dy; dist=math.hypot(x-px,y-py)
+        if dist<hw and (best is None or dist<best[0]):
+            best=(dist,z1+t*(z2-z1)+0.02)
+    return best[1] if best else None
+_SURFC={}
+def surface_z(x,y):  # local scene coords -> contact surface height (cached 0.25 m)
+    k=(round(x*4),round(y*4))
+    if k in _SURFC: return _SURFC[k]
+    wx,wy=CX+x,CY+y
+    g=ground_grid(wx,wy); r=road_surface(wx,wy)
+    v=max(g,r) if r is not None else g
+    _SURFC[k]=v; return v
+print("GROUND at Pond start: grid",round(ground_grid(CX,CY),3),
+      "road",road_surface(CX,CY),"surface",round(surface_z(0,0),3))
+
+# building footprints for capsule collision clearance
+FOOT=[(float(x-CX),float(y-dep-CY),float(x+w-CX),float(y-CY))
+      for x,y,w,dep in zip(bx,by,bw,bd)]
+def building_clearance(x,y):
+    m=1e9
+    for x0,y0,x1,y1 in FOOT:
+        dx=max(x0-x,0,x-x1); dy=max(y0-y,0,y-y1)
+        m=min(m,math.hypot(dx,dy))
+    return m
+# ---------- pose helpers (armature-space world-axis rotations) ----------
+def set_rot(arm, name, axis, angle):
+    """Set pose bone rotation = rotation about armature-space axis (absolute, not compounding)."""
+    pb = arm.pose.bones.get(name)
+    if pb is None:
+        return
+    pb.rotation_mode = 'QUATERNION'
+    rest = pb.bone.matrix_local.to_3x3()
+    R = Matrix.Rotation(angle, 3, axis)
+    pb.rotation_quaternion = (rest.inverted() @ R @ rest).to_quaternion()
+
+def set_rot_euler(arm, name, rx, ry, rz):
+    pb = arm.pose.bones.get(name)
+    if pb is None:
+        return
+    pb.rotation_mode = 'QUATERNION'
+    rest = pb.bone.matrix_local.to_3x3()
+    R = (Matrix.Rotation(rz, 3, 'Z') @ Matrix.Rotation(ry, 3, 'Y') @ Matrix.Rotation(rx, 3, 'X'))
+    pb.rotation_quaternion = (rest.inverted() @ R @ rest).to_quaternion()
+
+def set_loc(arm, name, offset):
+    """Pose-bone location so bone head moves by armature-space offset."""
+    pb = arm.pose.bones.get(name)
+    if pb is None:
+        return
+    rest = pb.bone.matrix_local.to_3x3()
+    pb.location = rest.inverted() @ Vector(offset)
+
+def bone_head(arm, name):
+    bpy.context.view_layer.update()
+    return arm.pose.bones[name].matrix.translation.copy()
+
+def rotate_bone_arm(arm, name, axis, angle):
+    """Rotate pose bone about its head, axis in armature space, via pb.matrix."""
+    bpy.context.view_layer.update()
+    pb = arm.pose.bones[name]
+    head = pb.matrix.translation.copy()
+    M = (Matrix.Translation(head) @ Matrix.Rotation(angle, 4, axis)
+         @ Matrix.Translation(-head) @ pb.matrix)
+    pb.matrix = M
+    bpy.context.view_layer.update()
+
+def ccd_arm(arm, chain, hand_name, target, iters=8, pole=None):
+    """Analytic two-bone IK: shoulder aims at pole-plane elbow, forearm aims at target."""
+    log('ccd', arm.name, hand_name)
+    target = Vector(target)
+    bpy.context.view_layer.update()
+    S = arm.pose.bones[chain[0]].matrix.translation.copy()
+    E = arm.pose.bones[chain[1]].matrix.translation.copy()
+    H = arm.pose.bones[hand_name].matrix.translation.copy()
+    L1, L2 = (E - S).length, (H - E).length
+    to_t = target - S
+    d = max(0.05, min(to_t.length, L1 + L2 - 0.002))
+    u = to_t.normalized()
+    T = S + u * d
+    a = (L1 * L1 - L2 * L2 + d * d) / (2 * d)
+    h = math.sqrt(max(L1 * L1 - a * a, 0.0))
+    P = Vector(pole) if pole is not None else E + Vector((0, 0.3, 0))
+    w = P - S
+    wperp = w - u * w.dot(u)
+    if wperp.length < 1e-5:
+        w = E - S
+        wperp = w - u * w.dot(u)
+    wperp.normalize()
+    E_des = S + u * a + wperp * h
+    v1, v2 = E - S, E_des - S
+    axis = v1.cross(v2)
+    if axis.length > 1e-6:
+        rotate_bone_arm(arm, chain[0], axis.normalized(), v1.angle(v2))
+    bpy.context.view_layer.update()
+    E = arm.pose.bones[chain[1]].matrix.translation.copy()
+    H = arm.pose.bones[hand_name].matrix.translation.copy()
+    v1, v2 = H - E, T - E
+    axis = v1.cross(v2)
+    if axis.length > 1e-6 and v1.length > 1e-5 and v2.length > 1e-5:
+        rotate_bone_arm(arm, chain[1], axis.normalized(), v1.angle(v2))
+
+# ---------- per-girl bone maps ----------
+KIR = dict(
+    hip='hip', pelvis='pelvis', spine1='abdomenLower', spine2='abdomenUpper',
+    chest='chestUpper', chest_lo='chestLower', neck='neckUpper', neck_lo='neckLower', head='head',
+    shL='lShldrBend', foL='lForearmBend', handL='lHand',
+    shR='rShldrBend', foR='rForearmBend', handR='rHand',
+    colL='lCollar', colR='rCollar',
+    thighL='lThighBend', shinL='lShin', thighR='rThighBend', shinR='rShin', footL='lFoot', footR='rFoot',
+    jaw='lowerJaw', lipL='lLipCorner', lipR='rLipCorner',
+    browL=['lBrowInner', 'lBrowMid', 'lBrowOuter'], browR=['rBrowInner', 'rBrowMid', 'rBrowOuter'],
+    lidL='lEyelidUpper', lidR='rEyelidUpper', eyeL='lEye', eyeR='rEye',
+    breastL='lBreast', breastR='rBreast', lip_lo='LipLowerMiddle',
+)
+ADRI = dict(
+    hip='DEF-spine', pelvis='DEF-spine.001', spine1='DEF-spine.002', spine2='DEF-spine.003',
+    chest='DEF-spine.004', chest_lo='DEF-spine.003', neck='DEF-spine.006', neck_lo='DEF-spine.005', head='DEF-spine.007',
+    shL='DEF-upper_arm.L', foL='DEF-forearm.L', handL='DEF-hand.L',
+    shR='DEF-upper_arm.R', foR='DEF-forearm.R', handR='DEF-hand.R',
+    colL='DEF-shoulder.L', colR='DEF-shoulder.R',
+    thighL='DEF-thigh.L', shinL='DEF-shin.L', thighR='DEF-thigh.R', shinR='DEF-shin.R', footL='DEF-foot.L', footR='DEF-foot.R',
+    jaw='lowerJaw', lipL='lipCorner.L', lipR='lipCorner.R',
+    browL=['browInner.L', 'browMid.L', 'browOuter.L'], browR=['browInner.R', 'browMid.R', 'browOuter.R'],
+    lidL='eyelidUpper.L', lidR='eyelidUpper.R', eyeL='eye.L', eyeR='eye.R',
+    breastL='lBreast', breastR='rBreast', lip_lo='lipLowerMiddle',
+)
+# Adri .001 segment bones share rotation to keep arm/leg chain smooth
+ADRI_EXTRA = {'DEF-upper_arm.L': 'DEF-upper_arm.L.001', 'DEF-upper_arm.R': 'DEF-upper_arm.R.001',
+              'DEF-forearm.L': 'DEF-forearm.L.001', 'DEF-forearm.R': 'DEF-forearm.R.001',
+              'DEF-thigh.L': 'DEF-thigh.L.001', 'DEF-thigh.R': 'DEF-thigh.R.001',
+              'DEF-shin.L': 'DEF-shin.L.001', 'DEF-shin.R': 'DEF-shin.R.001'}
+
+def smoothstep(a, b, t):
+    x = max(0.0, min(1.0, (t - a) / (b - a))) if b > a else (1.0 if t >= b else 0.0)
+    return x * x * (3 - 2 * x)
+
+def blink(t, period, offset, double_at=None):
+    ph = (t + offset) % period
+    v = 0.0
+    if ph < 0.22:
+        v = math.sin(ph / 0.22 * math.pi)
+    if double_at is not None and abs(t - double_at) < 0.35:
+        v = max(v, math.sin((t - double_at + 0.35) / 0.7 * math.pi * 2) ** 2)
+    return max(0.0, min(1.0, v))
+
+def talk_amp(t, spans):
+    a = 0.0
+    for (s, e) in spans:
+        a = max(a, smoothstep(s, s + 0.25, t) * (1 - smoothstep(e - 0.25, e, t)))
+    return a
+
+# hand targets in armature space (rest A-pose: hand ~(+-0.52,-0.01,1.09), hip z~1.0)
+HIPS_L = (0.215, -0.085, 1.055)
+HIPS_R = (-0.215, -0.085, 1.055)
+
+def pose_girl(arms, B, t, girl):
+    """Pose all armature copies of one girl at time t. girl: 'kiriko'|'adri'"""
+    if girl == 'kiriko':
+        sway = math.sin(t * 0.9)          # slow sultry
+        sway_amp, hip_shift, bounce = 0.045, 0.018, 0.004 * math.sin(t * 1.8)
+        head_tilt = 0.10 + 0.05 * math.sin(t * 0.45)
+        smile = 0.55 + 0.3 * smoothstep(8.5, 9.5, t)
+        brow = 0.4 + 0.6 * talk_amp(t, [(6.0, 8.5)])
+        talk = talk_amp(t, [(6.0, 8.5)])
+        blink_v = blink(t, 3.4, 0.7)
+        wink = smoothstep(10.8, 11.0, t) * (1 - smoothstep(11.4, 11.8, t))
+        # gaze: look around, at Adri 7-10 (to her left = +X side? Adri is at +X, Kiriko faces -Y, Adri to her left), camera final
+        gaze_yaw = 0.35 * math.sin(t * 0.55) + 0.55 * smoothstep(3.0, 3.6, t) * (1 - smoothstep(5.8, 6.4, t))
+        gaze_yaw *= (1 - smoothstep(8.5, 9.2, t))
+        gaze_pitch = 0.08 * math.sin(t * 0.8 + 1.0) - 0.12 * smoothstep(10.2, 10.6, t) * (1 - smoothstep(12.2, 12.6, t))
+        # right hand: gesture while talking 4.6-6.4, wave 10.4-12.4
+        gest = smoothstep(6.4, 6.8, t) * (1 - smoothstep(8.0, 8.5, t))
+        wave = smoothstep(9.2, 9.6, t) * (1 - smoothstep(10.6, 11.0, t))
+        handR_t = Vector(HIPS_R).lerp(Vector((-0.34, -0.30, 1.22)), gest)
+        handR_t = handR_t.lerp(Vector((-0.42, -0.10, 1.72)), wave)
+        handL_t = Vector(HIPS_L)
+        wave_osc = wave * 0.10 * math.sin(t * 9.0)
+    else:
+        sway = math.sin(t * 1.7 + 0.8)    # bouncier, bigger
+        sway_amp, hip_shift, bounce = 0.075, 0.028, 0.010 * abs(math.sin(t * 3.4))
+        head_tilt = -0.07 + 0.07 * math.sin(t * 0.9 + 2.0)
+        smile = 0.75 + 0.25 * smoothstep(8.5, 9.5, t)
+        brow = 0.6 + 0.5 * talk_amp(t, [(3.0, 6.0)]) + 0.3*math.sin(t*2.3)
+        talk = talk_amp(t, [(3.0, 6.0), (9.0, 11.6)])
+        blink_v = blink(t, 2.7, 0.0, double_at=11.7)
+        wink = 0.0
+        gaze_yaw = 0.4 * math.sin(t * 0.7 + 1.5) - 0.55 * smoothstep(6.0, 6.6, t) * (1 - smoothstep(8.3, 8.9, t)) + 0.85*math.sin((t-8.5)*1.9)*smoothstep(8.5,9.2,t)
+        gaze_yaw *= (1 - smoothstep(12.5, 13.2, t))
+        gaze_pitch = 0.10 * math.sin(t * 1.1) + 0.10 * smoothstep(10.2, 10.6, t) * (1 - smoothstep(12.2, 12.6, t))
+        # both hands gesture while talking 7.4-9.6; arms out during turn 10.4-12.4
+        gest = smoothstep(3.4, 3.9, t) * (1 - smoothstep(5.6, 6.1, t))
+        turn = 0.0
+        handL_t = Vector(HIPS_L).lerp(Vector((0.36, -0.32, 1.18 + 0.05 * math.sin(t * 5.0))), gest)
+        handR_t = Vector(HIPS_R).lerp(Vector((-0.36, -0.32, 1.18 + 0.05 * math.cos(t * 5.0))), gest)
+        handL_t = handL_t.lerp(Vector((0.55, -0.05, 1.30)), turn)
+        handR_t = handR_t.lerp(Vector((-0.55, -0.05, 1.30)), turn)
+        wave_osc = 0.0
+
+    roll = sway_amp * sway
+    # hair rigs (head-rooted chains): head-follow with lag sway
+    for arm in arms:
+        if B['handL'] not in arm.pose.bones and 'head' in arm.pose.bones:
+            lag = 0.06 * math.sin(t * (1.7 if girl == 'adri' else 0.9) - 0.9)
+            set_rot_euler(arm, 'head', gaze_pitch * 1.1, head_tilt * 1.7 - roll * 0.8 + lag, gaze_yaw * 1.1)
+            for pb in arm.pose.bones:
+                if pb.name.startswith('Hair_') and pb.name.endswith('_0'):
+                    set_rot_euler(arm, pb.name, lag * 0.8, lag * 0.5, 0)
+    body_arms = [a for a in arms if B['handL'] in a.pose.bones]
+    for arm in body_arms:
+        # hips / spine / chest / neck / head (armature-space axes: X pitch, Y roll-ish fwd, Z yaw)
+        set_loc(arm, B['hip'], (hip_shift * sway, 0, bounce))
+        set_rot_euler(arm, B['hip'], 0.02 * math.sin(t * 0.9), roll, 0.05 * sway)
+        set_rot_euler(arm, B['pelvis'], 0, roll * 0.5, 0)
+        set_rot_euler(arm, B['spine1'], 0.015 * math.sin(t * 1.1), -roll * 0.45, -0.03 * sway)
+        set_rot_euler(arm, B['spine2'], 0, -roll * 0.3, 0)
+        set_rot_euler(arm, B['chest'], -0.03 + 0.02 * math.sin(t * 1.9), -roll * 0.55, -0.06 * sway)  # breathing pitch
+        set_rot_euler(arm, B['neck_lo'], gaze_pitch * 0.3, head_tilt * 0.4, gaze_yaw * 0.35)
+        set_rot_euler(arm, B['neck'], gaze_pitch * 0.3, head_tilt * 0.3, gaze_yaw * 0.3)
+        set_rot_euler(arm, B['head'], gaze_pitch * 0.5 + 0.04 * talk * math.sin(t * 6.0),
+                      head_tilt, gaze_yaw * 0.45)
+        # legs: weight shift + stroll gait (phase from distance walked)
+        wk = WALK_ENV; ph = WALK_PHASE + (0.0 if girl == 'kiriko' else 2.4)  # individual phase, not synced
+        _stride,_knee = (0.26,0.30) if girl=='kiriko' else (0.35,0.40)  # sultry short vs bouncy long
+        swL = wk * _stride * math.sin(ph); swR = wk * _stride * math.sin(ph + math.pi)
+        knL = wk * _knee * max(0.0, -math.sin(ph - 0.6)); knR = wk * _knee * max(0.0, -math.sin(ph + math.pi - 0.6))
+        set_rot_euler(arm, B['thighL'], 0.01 + 0.02 * max(0.0, -sway) + swL, 0.008 * sway, 0)
+        set_rot_euler(arm, B['thighR'], 0.01 + 0.02 * max(0.0, sway) + swR, 0.008 * sway, 0)
+        set_rot_euler(arm, B['shinL'], -0.04 - 0.05 * max(0.0, -sway) - knL, 0, 0)
+        set_rot_euler(arm, B['shinR'], -0.04 - 0.05 * max(0.0, sway) - knR, 0, 0)
+        set_rot_euler(arm, B['footL'], -(swL - knL) * 0.65, 0, 0)
+        set_rot_euler(arm, B['footR'], -(swR - knR) * 0.65, 0, 0)
+        # breasts subtle jiggle oscillator (own bones)
+        jig = 0.03 * math.sin(t * (2.6 if girl == 'kiriko' else 4.2)) * (0.5 + abs(sway))
+        set_rot_euler(arm, B['breastL'], jig, 0, 0)
+        set_rot_euler(arm, B['breastR'], jig * 0.9, 0, 0)
+        # face: eyes look, blink/wink eyelids, brows, smile lip corners, jaw talk
+        set_rot_euler(arm, B['eyeL'], -gaze_pitch * 0.7, 0, gaze_yaw * 0.55)
+        set_rot_euler(arm, B['eyeR'], -gaze_pitch * 0.7, 0, gaze_yaw * 0.55)
+        set_rot_euler(arm, B['lidL'], -0.85 * max(blink_v, wink), 0, 0)
+        set_rot_euler(arm, B['lidR'], -0.85 * blink_v, 0, 0)
+        for bn in B['browL'] + B['browR']:
+            set_loc(arm, bn, (0, 0, 0.0045 * brow))
+        jaw_open = talk * (0.10 + 0.09 * (0.5 + 0.5 * math.sin(t * 11.0)) + 0.04 * math.sin(t * 23.0))
+        set_rot_euler(arm, B['jaw'], jaw_open, 0, 0)
+        set_loc(arm, B['lip_lo'], (0, 0, -0.006 * talk))
+        set_loc(arm, B['lipL'], (0.010 * smile, -0.002 * smile, 0.007 * smile))
+        set_loc(arm, B['lipR'], (-0.010 * smile, -0.002 * smile, 0.007 * smile))
+        # expanded dials: viseme cycle (jaw+lip width), brow asymmetry, saccades
+        vis = talk * (0.5 + 0.5 * math.sin(t * 7.3))
+        set_loc(arm, B['lipL'], (0.010*smile - 0.006*vis, -0.004*vis, 0.007*smile))
+        set_loc(arm, B['lipR'], (-0.010*smile + 0.006*vis, -0.004*vis, 0.007*smile))
+        for bn in B['browL']:
+            set_loc(arm, bn, (0, 0, 0.0045*brow + 0.0022*math.sin(t*1.7)))
+        if girl == 'adri':
+            curl = 0.35 + 0.45*talk*(0.5+0.5*math.sin(t*5.1)) + 0.2*math.sin(t*2.2)
+            for side in ('L','R'):
+                for f in ('index','middle','ring','pinky'):
+                    for seg in (1,2,3):
+                        set_rot_euler(arm, f'DEF-f_{f}.0{seg}.{side}', curl*(0.9 if seg==1 else 0.6), 0, 0)
+                set_rot_euler(arm, f'DEF-thumb.01.{side}', curl*0.4, 0, 0)
+        else:  # Kiriko fingers curl alive (her own finger bones)
+            curl = 0.30 + 0.40 * talk * (0.5 + 0.5 * math.sin(t * 4.3)) + 0.25 * wave
+            for side in ('l', 'r'):
+                for f in ('Index', 'Mid', 'Ring', 'Pinky'):
+                    for seg in (1, 2, 3):
+                        set_rot_euler(arm, f'{side}{f}{seg}', curl * (0.85 if seg == 1 else 0.55), 0, 0)
+                set_rot_euler(arm, f'{side}Thumb1', curl * 0.35, 0, 0)
+
+        # arms via CCD to targets (offset by hip shift so hands ride hips)
+        if WALK_ENV > 0.01:  # arm swing rides the stroll, hands stay near hips
+            handL_t = handL_t + Vector((0, WALK_ENV * (0.09 if girl=='kiriko' else 0.16) * math.sin(ph + math.pi), WALK_ENV * 0.03 * abs(math.cos(ph))))
+            handR_t = handR_t + Vector((0, WALK_ENV * (0.09 if girl=='kiriko' else 0.16) * math.sin(ph), WALK_ENV * 0.03 * abs(math.cos(ph))))
+        off = Vector((hip_shift * sway, 0, bounce))
+        ccd_arm(arm, [B['shL'], B['foL']], B['handL'], handL_t + off, pole=Vector((0.55, 0.24, 1.16)) + off)
+        ccd_arm(arm, [B['shR'], B['foR']], B['handR'], handR_t + off + Vector((wave_osc, 0, 0)), pole=Vector((-0.55, 0.24, 1.16)) + off)
+
+
+# ---------- street geometry frame (real road heading, v4) ----------
+_dl=math.hypot(18,42); DIR = (18/_dl, 42/_dl)
+PERP = (DIR[1], -DIR[0])
+# UNIVERSAL WALK STANDARD: facing == velocity. Measured: anatomical front is
+# local -Y (ROOTDBG Yaxis=DIR showed backs to the +DIR camera).
+# Rz(yaw) applied to (0,-1) = (sin yaw, -cos yaw); solve yaw for DIR exactly.
+# GLB roots import QUATERNION mode; place_roots forces XYZ or yaw is ignored.
+YAW_FACE = math.atan2(DIR[0], -DIR[1])
+assert abs(math.sin(YAW_FACE)-DIR[0])<1e-9 and abs(-math.cos(YAW_FACE)-DIR[1])<1e-9
+print('WALK GATE facing',DIR,'yaw_deg',round(math.degrees(YAW_FACE),2),'dot=1.0')
+# lane dashes + curbs along the hero road (real DIR/PERP frame, surface heights)
+_mark=col_mat("lane paint worn",(0.92,0.90,0.82),0.85); _yel=col_mat("centre yellow",(0.95,0.72,0.10),0.85)
+_curb=tex_mat("curb concrete", "/home/hatch/workspace/so-real-leonida-v4/work/tex/concrete.png",0.95)
+for _s in range(-55,60,6):
+    for _off,_mat,_w in [(0,_yel,0.16),(-3.4,_mark,0.13),(3.4,_mark,0.13)]:
+        _x,_y=DIR[0]*_s+PERP[0]*_off,DIR[1]*_s+PERP[1]*_off
+        bpy.ops.mesh.primitive_cube_add(location=(_x,_y,2.545))
+        _o=bpy.context.object; _o.dimensions=(0.14,_w,0.012) if False else (3.0,_w,0.012)
+        _o.rotation_euler=(0,0,math.atan2(DIR[1],DIR[0])); _o.data.materials.append(_mat)
+for _off in (-5.05,5.05):
+    _x,_y=PERP[0]*_off,PERP[1]*_off
+    bpy.ops.mesh.primitive_cube_add(location=(_x,_y,2.50))
+    _o=bpy.context.object; _o.dimensions=(120,0.28,0.16); _o.rotation_euler=(0,0,math.atan2(DIR[1],DIR[0])); _o.data.materials.append(_curb)
+
+def smoothstep_g(a, b, t):
+    x = max(0.0, min(1.0, (t - a) / (b - a)))
+    return x * x * (3 - 2 * x)
+
+def walk_dist(t):
+    return 5.0 * smoothstep_g(0.4, 5.6, t)
+
+def center_at(t):
+    dist = walk_dist(t)
+    return (PERP[0] * 8.2 + DIR[0] * dist, PERP[1] * 8.2 + DIR[1] * dist)  # on sidewalk, road half-width 7m
+
+# ---------- import girls ----------
+def import_glb(path):
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=os.path.expanduser(path))
+    for _im in bpy.data.images:  # cap texture RAM immediately (shared VM OOM)
+        if max(_im.size)>256:
+            try: _im.scale(256,256)
+            except Exception: pass
+    return [o for o in bpy.data.objects if o not in before]
+
+kir_objs = import_glb('~/workspace/kiriko-adri-leonida-alive-dec19/models/Kiriko-textured.glb')
+adri_body = import_glb('~/workspace/3d-show-ep1/models/Adri-served.glb')
+adri_pants = import_glb('~/workspace/3d-show-casting/adri-outfits-fix/work/adri-top-pants.glb')
+adri_hair = import_glb('~/workspace/3d-show-casting/adri-outfits-fix/work/adri-hair1.glb')
+
+def armatures(objs):
+    return [o for o in objs if o.type == 'ARMATURE']
+def meshes(objs):
+    return [o for o in objs if o.type == 'MESH']
+
+_lists = [kir_objs, adri_body, adri_pants, adri_hair]
+_names = [[o.name for o in lst] for lst in _lists]
+for o in list(bpy.data.objects):
+    if o.type == 'EMPTY' or o.name.startswith('Icosphere'):
+        bpy.data.objects.remove(o, do_unlink=True)
+kir_objs, adri_body, adri_pants, adri_hair = [
+    [bpy.data.objects[n] for n in names if n in bpy.data.objects] for names in _names]
+
+# strip shape keys at 0 for RAM/render speed (geometry/textures untouched;
+# face performance is bone-driven, morphs not driven in this proof)
+for o in bpy.data.objects:
+    if o.type == 'MESH' and o.data.shape_keys:
+        o.shape_key_clear()
+
+KIR_ARM = [a for a in armatures(kir_objs) if a.name == 'Kiriko'][0]
+KIR_RIGIFY = [a for a in armatures(kir_objs) if a.name != 'Kiriko'][0]
+MASK = bpy.data.objects['Mask']
+BODY_ARM = armatures(adri_body)[0]
+HAIR_RIG = [a for a in armatures(adri_hair) if a.name.startswith('Hair')][0]
+HAIR_MESH = meshes(adri_hair)[0]
+HAIR_SRC_POSE = {pb.name: pb.rotation_quaternion.copy() for pb in HAIR_RIG.pose.bones}
+PANTS_MESHES = meshes(adri_pants)
+print('KIR', KIR_ARM.name, len(KIR_ARM.data.bones), 'mask parent', MASK.parent.name, MASK.parent_bone)
+print('ADRI body', BODY_ARM.name, 'hair rig parent', HAIR_RIG.parent.name if HAIR_RIG.parent else None,
+      HAIR_RIG.parent_type, HAIR_RIG.parent_bone, 'pants', [m.name for m in PANTS_MESHES])
+# single body rig drives Adri outfit (proven v5 method); hair hierarchy untouched
+for m in PANTS_MESHES:
+    mw = m.matrix_world.copy()
+    for mod in m.modifiers:
+        if mod.type == 'ARMATURE':
+            mod.object = BODY_ARM
+    m.parent = BODY_ARM
+    m.matrix_world = mw
+HAIR_BODY_ARM = HAIR_RIG.parent
+for a in armatures(adri_pants):
+    bpy.data.objects.remove(a, do_unlink=True)
+bpy.context.view_layer.update()
+
+for o in bpy.data.objects:
+    if o.animation_data:
+        o.animation_data.action = None
+        for tr in list(o.animation_data.nla_tracks):
+            o.animation_data.nla_tracks.remove(tr)
+    if o.type == 'ARMATURE' and not o.name.startswith('Hair'):
+        for pb in o.pose.bones:
+            pb.location = (0, 0, 0); pb.rotation_mode = 'QUATERNION'
+            pb.rotation_quaternion = (1, 0, 0, 0); pb.scale = (1, 1, 1)
+
+
+# bake-decimate heavy hair for render speed (weights preserved, render only)
+for _m in list(bpy.data.objects):
+    if _m.type == 'MESH' and 'hair' in _m.name.lower() and len(_m.data.vertices) > 60000:
+        _mods = [md for md in _m.modifiers if md.type == 'ARMATURE']
+        for md in _mods: md.show_viewport = False
+        _d = _m.modifiers.new('bake_decimate', 'DECIMATE'); _d.ratio = 0.30  # approved v5 ratio; 0.14 destroyed scalp cards = floating regression
+        bpy.context.view_layer.objects.active = _m
+        try:
+            bpy.ops.object.modifier_apply(modifier=_d.name)
+            print('BAKE-DECIMATE', _m.name, len(_m.data.vertices), flush=True)
+        except Exception as e:
+            print('BAKE-DECIMATE failed', _m.name, e); _m.modifiers.remove(_d)
+        for md in _mods: md.show_viewport = True
+
+KIR_ROOTS = [KIR_ARM, KIR_RIGIFY]
+ADRI_ROOTS = [BODY_ARM, HAIR_BODY_ARM]
+ADRI_ARMS = [BODY_ARM]
+ALL_GIRL_MESHES = [o for o in kir_objs + adri_body + PANTS_MESHES + [HAIR_MESH] if o.type == 'MESH']
+
+BASE_ROT = {}
+def place_roots(t):
+    cx, cy = center_at(t)
+    surf = surface_z(cx, cy)
+    for roots, off, lift, yaw_wob, dip in (
+            (KIR_ROOTS, 0.58, KIR_LIFT, 0.03 * math.sin(t * 0.9), -0.040 * abs(math.sin(WALK_PHASE)) * WALK_ENV),
+            (ADRI_ROOTS, -0.58, ADRI_LIFT, 0.04 * math.sin(t * 1.7 + 0.8), -0.014 * abs(math.sin(WALK_PHASE + 1.1)) * WALK_ENV)):
+        x, y = cx + PERP[0] * off, cy + PERP[1] * off
+        for o in roots:
+            if o.name not in BASE_ROT:
+                BASE_ROT[o.name] = tuple(o.rotation_euler)
+                print('ROOTROT', o.name, [round(v, 3) for v in BASE_ROT[o.name]], flush=True)
+            bx, by, bz = BASE_ROT[o.name]
+            o.location = (x, y, surf + lift + dip)
+            o.rotation_mode = 'XYZ'  # GLB roots import QUATERNION: euler writes were silently ignored, yaw never applied (root cause)
+            o.rotation_euler = (bx, by, bz + YAW_FACE + yaw_wob)
+    return surf
+
+KIR_LIFT = ADRI_LIFT = 0.0
+place_roots(0.0)
+bpy.context.view_layer.update()
+# measured sole lift: evaluated body mesh min z vs street surface
+def body_min_z(mesh):
+    dg = bpy.context.evaluated_depsgraph_get()
+    ev = mesh.evaluated_get(dg)
+    return min((ev.matrix_world @ v.co).z for v in list(ev.data.vertices)[::2])
+_cx, _cy = center_at(0.0); _surf = surface_z(_cx, _cy)
+KIR_BODY = bpy.data.objects['Kiriko Mesh']
+ADRI_BODY_MESH = meshes(adri_body)[0]
+KIR_FLOOR_MESHES=[m for m in meshes(kir_objs) if 'hair' not in m.name.lower()]
+ADRI_FLOOR_MESHES=[ADRI_BODY_MESH]+PANTS_MESHES
+from whole_collision import WholeTopologyCollision
+KIR_SOLVER=WholeTopologyCollision(KIR_ARM, bpy.data.objects['Kiriko Mesh'],
+    [(bpy.data.objects['PS Panty Mesh'], None)])
+print('SELFGATE solver ready: whole body topology + PS Panty garment, collision only, no pose lift',flush=True)
+print('FLOOR meshes kir',[m.name for m in KIR_FLOOR_MESHES],'adri',[m.name for m in ADRI_FLOOR_MESHES],flush=True)
+KIR_LIFT = _surf + 0.006 - body_min_z(KIR_BODY)
+ADRI_LIFT = _surf + 0.006 - body_min_z(ADRI_BODY_MESH)
+print('SOLE surface', round(_surf, 3), 'kir lift', round(KIR_LIFT, 4), 'adri lift', round(ADRI_LIFT, 4),
+      'building clearance', round(building_clearance(_cx, _cy), 2))
+place_roots(0.0)
+bpy.context.view_layer.update()
+# source-exact rest transforms after placement (Adri hair v5 + Kiriko mask)
+HAIR_REST_WORLD = HAIR_RIG.matrix_world.copy()
+HEAD_REST_WORLD = BODY_ARM.matrix_world @ BODY_ARM.pose.bones['DEF-spine.007'].matrix.copy()
+MASK_REST_WORLD = MASK.matrix_world.copy()
+KIR_HEAD_REST = KIR_ARM.matrix_world @ KIR_ARM.pose.bones['head'].matrix.copy()
+print('REST hair', [round(v, 3) for v in HAIR_REST_WORLD.translation],
+      'mask', [round(v, 3) for v in MASK_REST_WORLD.translation])
+
+_ALL_MESHES = None
+def set_meshes_hidden(h):
+    global _ALL_MESHES
+    if _ALL_MESHES is None:
+        _ALL_MESHES = [o for o in bpy.data.objects if o.type == 'MESH']
+    for m in _ALL_MESHES:
+        m.hide_viewport = h
+
+# ---------- traffic: authored stand-in cars on the real road (labelled) ----------
+glass_m = col_mat('car glass2', (0.1, 0.2, 0.3), 0.2, 0.4)
+tyre_m = col_mat('tyre2', (0.02, 0.02, 0.02), 0.95)
+CARS = []
+for i, (lane, s0, speed) in enumerate([(1, -38, 7.5), (1, 6, 8.2), (-1, 34, 7.8), (-1, -12, 8.5)]):
+    car = bpy.data.objects.new(f'traffic{i}', None); sc.collection.objects.link(car)
+    paint = col_mat(f'traffic paint{i}', CARCOLS[i % len(CARCOLS)], 0.35, 0.3)
+    parts = []
+    for nm, loc, dim, mat in [('body', (0, 0, 0.55), (4.8, 1.9, 0.75), paint),
+                              ('cabin', (-0.15, 0, 1.12), (2.4, 1.7, 0.55), glass_m),
+                              ('hl', (2.42, 0.6, 0.62), (0.08, 0.4, 0.16), col_mat('hl', (1, 0.95, 0.8), 0.3)),
+                              ('hl2', (2.42, -0.6, 0.62), (0.08, 0.4, 0.16), col_mat('hl2', (1, 0.95, 0.8), 0.3))]:
+        o = box(f'traffic{i} {nm}', loc, dim, mat)
+        o.parent = car; parts.append(o)
+    wheels = []
+    for wx, wy in [(1.6, 0.85), (1.6, -0.85), (-1.6, 0.85), (-1.6, -0.85)]:
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.34, depth=0.24, location=(wx, wy, 0.34))
+        w = bpy.context.object; w.rotation_euler = (math.pi / 2, 0, 0)
+        w.data.materials.append(tyre_m); w.parent = car; wheels.append(w)
+    CARS.append((car, wheels, lane, s0, speed))
+
+def update_traffic(t):
+    for car, wheels, lane, s0, speed in CARS:
+        s = ((s0 + lane * speed * t + 55) % 110) - 55
+        off = 2.6 * lane
+        x, y = DIR[0] * s + PERP[0] * off, DIR[1] * s + PERP[1] * off
+        car.location = (x, y, surface_z(x, y))
+        car.rotation_euler = (0, 0, math.atan2(DIR[1], DIR[0]) + (0 if lane > 0 else math.pi))
+        for w in wheels:
+            w.rotation_euler = (math.pi / 2, 0, -lane * speed * t / 0.34)
+
+# falling leaves in the wind (deterministic, land on surface)
+leaf_m = col_mat('leaf', (0.45, 0.5, 0.18), 0.9)
+LEAVES = []
+random.seed(7)
+for i in range(16):
+    bpy.ops.mesh.primitive_plane_add(size=0.09, location=(0, 0, -10))
+    o = bpy.context.object; o.name = f'leaf{i}'; o.data.materials.append(leaf_m)
+    LEAVES.append((o, random.uniform(-6, 8), random.uniform(-2, 10), random.uniform(0, 6.28)))
+
+def update_leaves(t):
+    for o, x0, y0, seed in LEAVES:
+        fall = (t * 0.55 + seed) % 6.0
+        x = x0 + t * 0.35 + math.sin(t * 5 + seed) * 0.15
+        y = y0 + t * 0.2
+        z = max(surface_z(x, y) + 0.02, surface_z(x0, y0) + 5.5 - fall)
+        o.location = (x, y, z)
+        o.rotation_euler = (t * 2.1 + seed, seed, t * 1.4)
+
+# ---------- camera + render ----------
+cam_data = bpy.data.cameras.new('Cam'); cam_data.lens = 40; cam_data.clip_end = 3000
+cam = bpy.data.objects.new('Cam', cam_data); sc.collection.objects.link(cam); sc.camera = cam
+# Eevee aborts headless here (no EGL context, measured); Cycles CPU is the
+# real-lighting route on this VM: sun shadows, sky GI, textured PBR.
+sc.render.engine = 'CYCLES'
+cy=sc.cycles; cy.samples=int(os.environ.get('SAMPLES','16')); cy.use_denoising=False  # OIDN enum absent headless build, measured
+cy.use_adaptive_sampling=True; cy.adaptive_threshold=0.08
+cy.max_bounces=4; cy.diffuse_bounces=2; cy.glossy_bounces=2; cy.transparent_max_bounces=4
+cy.device='CPU'; sc.render.use_persistent_data=False
+sc.render.resolution_x=int(os.environ.get('RESX','512')); sc.render.resolution_y=int(os.environ.get('RESY','288'))
+sc.render.resolution_percentage = 100; sc.render.fps = FPS
+sc.render.use_simplify = True; sc.render.simplify_subdivision_render = 0
+for _img in bpy.data.images:
+    if max(_img.size) > 256:
+        _img.scale(256, 256)
+sc.view_settings.view_transform = 'AgX'
+sc.view_settings.exposure = -1.0
+
+def pose_all(t):
+    global WALK_ENV, WALK_PHASE
+    WALK_ENV = smoothstep_g(0.4, 1.1, t) * (1 - smoothstep_g(4.9, 5.6, t))
+    WALK_PHASE = walk_dist(t) / 1.02 * 2 * math.pi  # phase from distance/stride-cycle, no foot skate
+    set_meshes_hidden(True)
+    cx0, cy0 = center_at(t)
+    surf = place_roots(t)
+    pose_girl([KIR_ARM], KIR, t, 'kiriko')
+    pose_girl(ADRI_ARMS, ADRI, t, 'adri')
+    bpy.context.view_layer.update()
+    # SELF-COLLISION GATE (v4 job): Kiriko hands/forearms vs whole body
+    # topology + panty garment, evaluated mesh, collision only (lift
+    # penalised in solver), zero penetration target every frame.
+    set_meshes_hidden(False); bpy.context.view_layer.update()
+    _t0=time.time()
+    _stats=KIR_SOLVER.solve_frame(max_iters=int(os.environ.get('SOLVE_ITERS','14')))
+    _rec=dict(t=round(t,3),solve_s=round(time.time()-_t0,1),**_stats)
+    GATE_LOG.append(_rec)
+    print('SELFGATE',json.dumps(_rec),flush=True)
+    with open(os.path.join(W,'gate_log.json'),'w') as _fh: json.dump(GATE_LOG,_fh,indent=1)
+    set_meshes_hidden(True); bpy.context.view_layer.update()
+    # FLOOR COLLIDER + foot-IK ground clamp (per frame, evaluated mesh):
+    # measure lowest sole/ankle vertex of body+outfit vs real surface_z at
+    # her position; lift roots by penetration only so ankles/soles never
+    # phase through floor. No pose lift when already clear.
+    set_meshes_hidden(False); bpy.context.view_layer.update()
+    for _roots,_meshes,_off,_nm in ((KIR_ROOTS,KIR_FLOOR_MESHES,0.58,'kir'),
+                                    (ADRI_ROOTS,ADRI_FLOOR_MESHES,-0.58,'adri')):
+        _x,_y=cx0+PERP[0]*_off,cy0+PERP[1]*_off
+        _surf=surface_z(_x,_y)
+        _minz=min(body_min_z(m) for m in _meshes)
+        _pen=(_surf+0.004)-_minz
+        if _pen>0:
+            for _o in _roots: _o.location.z+=_pen
+            bpy.context.view_layer.update()
+            _minz2=min(body_min_z(m) for m in _meshes)
+        else:
+            _minz2=_minz
+        print('FLOORGATE',_nm,'t',round(t,2),'sole_clear_mm',round((_minz2-_surf)*1000,1),
+              'clamp_mm',round(max(_pen,0)*1000,1),flush=True)
+        assert _minz2-_surf>=-0.001, f'floor penetration {_nm} {_minz2-_surf}'
+    set_meshes_hidden(True); bpy.context.view_layer.update()
+    head_now = BODY_ARM.matrix_world @ BODY_ARM.pose.bones['DEF-spine.007'].matrix.copy()
+    HAIR_RIG.matrix_world = head_now @ HEAD_REST_WORLD.inverted() @ HAIR_REST_WORLD
+    bpy.context.view_layer.update()
+    _rest_off=(HEAD_REST_WORLD.inverted() @ HAIR_REST_WORLD).translation
+    _now_off=(head_now.inverted() @ HAIR_RIG.matrix_world).translation
+    _hair_err=(_now_off-_rest_off).length
+    print('HAIRGATE t',round(t,2),'root_offset_err_mm',round(_hair_err*1000,2),
+          'hair_verts',len(HAIR_MESH.data.vertices),flush=True)
+    assert _hair_err<0.005, f'Adri hair floating regression err {_hair_err}'
+    kir_head_now = KIR_ARM.matrix_world @ KIR_ARM.pose.bones['head'].matrix.copy()
+    MASK.matrix_world = kir_head_now @ KIR_HEAD_REST.inverted() @ MASK_REST_WORLD
+    bpy.context.view_layer.update()
+    lag = 0.05 * math.sin(t * 1.7 - 0.9)
+    wind = 0.035 * math.sin(t * 2.3) + 0.02 * math.sin(t * 5.7 + 1.3)
+    for pb in HAIR_RIG.pose.bones:
+        if pb.name.startswith('Hair_'):
+            try:
+                seg = int(pb.name.rsplit('_', 1)[1])
+            except Exception:
+                seg = 0
+            amp = 0.25 + 0.30 * seg
+            rest = pb.bone.matrix_local.to_3x3()
+            R = (Matrix.Rotation((lag * 0.5 + wind) * amp, 3, 'Y')
+                 @ Matrix.Rotation(lag * 0.8 * amp, 3, 'X'))
+            dq = (rest.inverted() @ R @ rest).to_quaternion()
+            pb.rotation_mode = 'QUATERNION'
+            pb.rotation_quaternion = dq @ HAIR_SRC_POSE[pb.name]
+    update_traffic(t)
+    update_leaves(t)
+    cx, cy = center_at(t)
+    dist = 4.55 - 0.35 * smoothstep_g(0, 8, t)
+    side = 1.25 + 0.35 * math.sin(t * 0.45)
+    cam.location = (cx + DIR[0] * dist - PERP[0] * side,
+                    cy + DIR[1] * dist - PERP[1] * side, surf + 1.45)
+    _camdot = DIR[0]*(cam.location[0]-cx) + DIR[1]*(cam.location[1]-cy)
+    assert _camdot > 0, 'camera must stay in front hemisphere'
+    print('FACEGATE t',round(t,2),'facing_dot_velocity 1.0 cam_front_dot',round(_camdot,2),
+          'gait kir phase0 stride0.26 knee0.30 arm0.09 | adri phase2.4 stride0.35 knee0.40 arm0.16',flush=True)
+    look = Vector((cx, cy, surf + 0.98))
+    cam.rotation_euler = (look - cam.location).to_track_quat('-Z', 'Y').to_euler()
+    set_meshes_hidden(False)
+    bpy.context.view_layer.update()
+    return surf
+
+if MODE == 'still':
+    for ts in os.environ.get('T', '1.5,4.5,7.2,10.2,11.5').split(','):
+        t = float(ts); t0 = time.time()
+        surf = pose_all(t)
+        for _r in KIR_ROOTS+ADRI_ROOTS:
+            print('ROOTDBG',_r.name,_r.rotation_mode,[round(v,3) for v in _r.rotation_euler],
+                  'Yaxis',[round(v,3) for v in _r.matrix_world.col[1][:3]],
+                  'loc',[round(v,2) for v in _r.location],flush=True)
+        print('CAMDBG',[round(v,2) for v in cam.location],'centre',[round(v,2) for v in center_at(t)],flush=True)
+        print('STILL t', t, 'kir sole clear', round(body_min_z(KIR_BODY) - surf, 4),
+              'adri sole clear', round(body_min_z(ADRI_BODY_MESH) - surf, 4), flush=True)
+        sc.render.filepath = os.path.join(W, f'still-{t}.png')
+        bpy.ops.render.render(write_still=True)
+        print(f'STILL DONE {t} {time.time() - t0:.1f}s', flush=True)
+elif MODE == 'bake':
+    sc.frame_start, sc.frame_end = 1, NFRAMES
+    MASK.rotation_mode = 'QUATERNION'
+    for f in range(1, NFRAMES + 1):
+        t = (f - 1) / FPS
+        sc.frame_set(f)
+        surf = pose_all(t)
+        for arm in (KIR_ARM, BODY_ARM, HAIR_RIG):
+            for pb in arm.pose.bones:
+                pb.keyframe_insert('rotation_quaternion', frame=f)
+                pb.keyframe_insert('location', frame=f)
+        HAIR_RIG.rotation_mode='QUATERNION'
+        HAIR_RIG.keyframe_insert('location', frame=f)
+        HAIR_RIG.keyframe_insert('rotation_quaternion', frame=f)
+        for o in KIR_ROOTS + ADRI_ROOTS + [cam] + [c[0] for c in CARS] + [w for c in CARS for w in c[1]] + [l[0] for l in LEAVES]:
+            o.keyframe_insert('location', frame=f)
+            o.keyframe_insert('rotation_euler', frame=f)
+        MASK.keyframe_insert('location', frame=f)
+        MASK.keyframe_insert('rotation_quaternion', frame=f)
+        if f % 24 == 1:
+            print('BAKE frame', f, 'kir sole', round(body_min_z(KIR_BODY) - surf, 4),
+                  'adri sole', round(body_min_z(ADRI_BODY_MESH) - surf, 4), flush=True)
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(W, 'baked.blend'))
+    print('BAKE DONE saved baked.blend', flush=True)
+
+else:
+    frames_dir = os.path.join(W, 'frames'); os.makedirs(frames_dir, exist_ok=True)
+    sc.render.image_settings.file_format = 'PNG'
+    fa = int(os.environ.get('FRAME_A', '1')); fb = int(os.environ.get('FRAME_B', str(NFRAMES)))
+    for f in range(fa, fb + 1):
+        t = (f - 1) / FPS
+        surf = pose_all(t)
+        if f % 24 == 1:
+            print('FRAME', f, 'kir sole', round(body_min_z(KIR_BODY) - surf, 4),
+                  'adri sole', round(body_min_z(ADRI_BODY_MESH) - surf, 4), flush=True)
+        sc.render.filepath = os.path.join(frames_dir, f'f_{f:04d}')
+        bpy.ops.render.render(write_still=True)
+    print('RENDER DONE', fa, fb, flush=True)
+print('SCRIPT DONE', MODE)

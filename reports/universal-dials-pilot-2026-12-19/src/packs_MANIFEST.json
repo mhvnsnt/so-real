@@ -1,0 +1,616 @@
+{
+ "date": "2026-12-18",
+ "chunk_raw_bytes": 25165824,
+ "encoding": "base64 per chunk, decode each .b64 then concatenate in order",
+ "packs": [
+  {
+   "name": "60-faceshifter-genesis-8-female.zip",
+   "bytes": 1716491,
+   "sha256": "027d52251fee2dce36bdeb90200ad308731cf33d68fec93c6a09c31970efcb38",
+   "chunks": [
+    {
+     "file": "part000.b64",
+     "raw_bytes": 1716491,
+     "b64_bytes": 2288656,
+     "raw_sha256": "027d52251fee2dce36bdeb90200ad308731cf33d68fec93c6a09c31970efcb38",
+     "b64_sha256": "7e06712f46bdf816fd3cf2fda86497e78b53ddce8bfc259a7a54edb72d2cff5c"
+    }
+   ]
+  },
+  {
+   "name": "61-itf-merchant-morphs-vol1-g8f.zip",
+   "bytes": 48235,
+   "sha256": "43ac8105b3066d562ca27e0a2d97e3829f343e79c449e074c1e97928f74124d0",
+   "chunks": [
+    {
+     "file": "part000.b64",
+     "raw_bytes": 48235,
+     "b64_bytes": 64316,
+     "raw_sha256": "43ac8105b3066d562ca27e0a2d97e3829f343e79c449e074c1e97928f74124d0",
+     "b64_sha256": "4c82f0158592d3ecb9456c514883c4e5ff9add023203059b4b89368a3deac15d"
+    }
+   ]
+  },
+  {
+   "name": "62-spirited-girl-genesis-9.zip",
+   "bytes": 656089317,
+   "sha256": "93333c541c33a95b2c48bfe8fca9807db703ba2596bb86cf3a0529d4a315b765",
+   "chunks": [
+    {
+     "file": "part000.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "d32ff0fcf090ce4e43929c0d853990c663b282ca799fa1d089a2b4c36156e450",
+     "b64_sha256": "05b1846fb4f09f90ce01164f641694466254a75d252cbf9afb5fa4660f05164b"
+    },
+    {
+     "file": "part001.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "c0710eff304329f413b481d51e18b073ed89e5bce4c4f554794809bf364736da",
+     "b64_sha256": "e5f196c6182661a7adfcc3e99bbb34607dfbad27f89c85cc3b05186f1a57358d"
+    },
+    {
+     "file": "part002.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "92c53da8d70e4760a55fc6d93a79a40fb1a0ef9bf5a616e6e53746c2d61d2ecf",
+     "b64_sha256": "07642b43b83e240f44b82906e17d875eec0f013a3e15df1da386cc611e89c8df"
+    },
+    {
+     "file": "part003.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "16f4195a074e7db63fb69dfa9cbc0ab56ec1ce34b093d7daac12775e582eb240",
+     "b64_sha256": "c5cb1d3eb82d255f13a42ffae1d5257d33d1004d2288ecc76a5ac4d655f08e24"
+    },
+    {
+     "file": "part004.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "6f15fb058e8a212271ff1b5f047636e33ff958a8706112a00c559f5b0ef7b4ab",
+     "b64_sha256": "284642d48bb30c0f211123d0c798a4669a012951083c99d7ccfaa1c35bb6221f"
+    },
+    {
+     "file": "part005.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "094cc3e75c3d46dc8cca181d82d41ed147f2b12bbb6eea3ad350ebf928b61b37",
+     "b64_sha256": "9321724be682410cab07fe1c97549ccd16b83961bb008d2b731c1b4e8fa52232"
+    },
+    {
+     "file": "part006.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "ac849d28469ac29c7502835c63804532261438978e4bc8a593c641d21a873d82",
+     "b64_sha256": "239e80b9112bf1e7e039b1da21051983eb403d3366e40349832a268ef3e63c62"
+    },
+    {
+     "file": "part007.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "9f8ffc5e7e911f0471bdea832f2035678a0766785917f64579e2fbb389f06d88",
+     "b64_sha256": "4f1210b6865c29fea35b5cd9dd51a13ab50bb364eb07b551853f8c5544ba229e"
+    },
+    {
+     "file": "part008.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "b80487b595af49bc5c90e9b22472c34684fb22850a2e252f0db6024f184f913c",
+     "b64_sha256": "546717c2b0e673dbdff80f75c13bafd30f90a0527c1c458920b310295dde6341"
+    },
+    {
+     "file": "part009.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "70546586f4b68f74980460063af9f12f5fbad0627da888b18297d38d744176ea",
+     "b64_sha256": "e5ac4b21d21cddbf6cfa10433ae1cd2da58e5c5cdeba2d5ad60c17749c4de815"
+    },
+    {
+     "file": "part010.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "435ba959bd68e933d9532a461cd1407283230076abe006de6996208294960488",
+     "b64_sha256": "3e566a99272e73e0f2b58f971526794ae365a7cc111138b707cb3a17fd18c6e5"
+    },
+    {
+     "file": "part011.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "8192894d18eec6b522c393eeed94e8d489c3555ac61b8f0b20e0ad68f8277f41",
+     "b64_sha256": "9622c4de70a9cff32fd04813ba7d681f269b797b85345f620e121deb60ae7063"
+    },
+    {
+     "file": "part012.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "7a16834f2f57c9f7735ed7f71bc20fd4d50c839a6e7fc151281ed65d3a4de506",
+     "b64_sha256": "a3be69d05cdb9138698c84201292d80124005ec19a38ec215c9b54d70df5c521"
+    },
+    {
+     "file": "part013.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "850a96d8a4476ee3f336656fa448f1afc465e213217ca6c84bf88dffe79f78bb",
+     "b64_sha256": "5ae677de9219b7d57921b9e180b92981613e3bb40f6a685952dfe2e47080bf50"
+    },
+    {
+     "file": "part014.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "3a84dd841eef305f883bce27556878ae4b2cd31941aaad407f0bd6bf84ed41e9",
+     "b64_sha256": "f5815b242e43aa7186b58ad960372dd277adaf1275c647c4e5359d993416ffe1"
+    },
+    {
+     "file": "part015.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "9139f026dfb43a00b05472086aefc83163a3ccd0010bb1054e98a8da49c31443",
+     "b64_sha256": "0a55809f47c6260b01c29352e7e0fbb678afe2ca795f3b1776e4e345c9cbb67d"
+    },
+    {
+     "file": "part016.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "854be9c35bf33b3d50eb79b2d16a4400eb75bb2f4c8c47d8be0d1e2e67a3965e",
+     "b64_sha256": "294ae8eaed8b8866fd6985899a3c2782316e3393a0e6a63a58bfc07e90e613e0"
+    },
+    {
+     "file": "part017.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "c7c9ec6ba5f6f4bb76006acd56e7d1b4cf396877f00870ba78248ea29b0b3e08",
+     "b64_sha256": "9817e010ce64ed151a8bb99ce6bac56d50b073e0eebd8f8704fbe724119df6c5"
+    },
+    {
+     "file": "part018.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "4f6db749efb7b570a8a3b8140c5b94cf982f2d6a6f2538d28902bef0414959c8",
+     "b64_sha256": "8b2cf609d5a8404688fb5a3970ef67b74d2803593ad0120513adf37baec43c60"
+    },
+    {
+     "file": "part019.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "25a6582084948d16c7ce415213115a20d85e793a9c5b7f806eca214c697e6646",
+     "b64_sha256": "4972b6bfaf396e672bdc0f52d7a10213c21781ec2ab332c58022f3a45766fb4a"
+    },
+    {
+     "file": "part020.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "6c3462ac1ba25a0be5895bda8a5d78cd18ddec9181ddf7fa6c1d71dbd0d3b2f2",
+     "b64_sha256": "27b2bc4efacc6ec86b8b126e5664740164da91a4865b5eca2385026114501e9c"
+    },
+    {
+     "file": "part021.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "4a70dbebde1500dad3ed95b8d1b92ca61862d043c53e61549cbd65fc77ca2ab9",
+     "b64_sha256": "c3e81d3fc211dae681309013f49aac47328a28df2db8e8a02dcd99f12e529c00"
+    },
+    {
+     "file": "part022.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "db5dfe4a3022360a22a092344fe5b5985442fab266b25515490f169bd15477cd",
+     "b64_sha256": "f5ba4651984b6dafc26c37a5453feca0d5bbb5cd37385204d98d7a545935617f"
+    },
+    {
+     "file": "part023.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "18a4ba29f70e476e516ee878cd85a776c46dd1961abc1bcefec5bc8aead5de1e",
+     "b64_sha256": "464aed548a4558da9385f71eeb9e4f9558e984e71bfcea99047d797253c50afb"
+    },
+    {
+     "file": "part024.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "af1ca2f28cd461b107f610c3dcdd4a92ede4dc5a60ff0675b8506bd858b907d0",
+     "b64_sha256": "e3485edb82c3c704da7ce7e9d242b49c8e15efc748fbf0ca51f388090de3cb60"
+    },
+    {
+     "file": "part025.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "36159c525953e92dc6cb0b4be6493b957483873cde927dfaa2143fc5328cdfc9",
+     "b64_sha256": "e56e69456b30eb0906977de39516ab27a7bb5bd1b43236b74092e69c81f0c951"
+    },
+    {
+     "file": "part026.b64",
+     "raw_bytes": 1777893,
+     "b64_bytes": 2370524,
+     "raw_sha256": "f44fc5f0f54308b59a9120d1d91c376a68f67471b25f9382efe43293ece9027e",
+     "b64_sha256": "bc75f1d9b8ed3772113943c0d6fab04c0fcb6e9a99e617adf3bb6c161d72bc35"
+    }
+   ]
+  },
+  {
+   "name": "63-modern-ronin-hd-g9.zip",
+   "bytes": 700531223,
+   "sha256": "02a7a35f4afa943eaa6fa9fc7dc72e5cabeecdea8c23ebe0e403613fe28add4a",
+   "chunks": [
+    {
+     "file": "part000.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "3306406928fb205b439e2d28864580f8eee2e7135690577a753f83c4cd104fc3",
+     "b64_sha256": "ae7cdc97ece30a9e37033f572f43aaf6c854ce9561b16ae26dc550f3ca91098d"
+    },
+    {
+     "file": "part001.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "2fffdbe17c403760d0271ec11db1c11c57e473dfcd8704787f526f559e67c100",
+     "b64_sha256": "2db5364e60645315dfa218bfa78f2a3347b0790e346c53a3631e8fb4655e546a"
+    },
+    {
+     "file": "part002.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "12fb5a2c64e418654b31ac7ed4c73b0ea9dc66bf3a223c4c5c490a4860c26964",
+     "b64_sha256": "dadbfc8903fe60855a90d24c2ad215d33568d0e607be87597f1c267712a6b266"
+    },
+    {
+     "file": "part003.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "68e73b879a88f194aea20d2fa2b0f68f1ef80d483af0179b116f44d93722b62d",
+     "b64_sha256": "fdf01cf78f3dea7d0082318aab9ffcfe0f746cb92644cb74ca986113b30a60d4"
+    },
+    {
+     "file": "part004.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "f566d529af9366a92d6bca3b03e7c74f0d1808de8d3dc785e8d39df89f0c97a0",
+     "b64_sha256": "f0283ab34ba98ecb30c98356dc98747c0322c6ee6b8f66d55585cd3c706bcf0c"
+    },
+    {
+     "file": "part005.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "542b64a1fa2a6a59ecb0611f9832ac66b234da80b9306f8202a153eb5ca356f9",
+     "b64_sha256": "fb4247296f60784bb18d2ece37f128befe6a68c9eeafe8860f88c29ac511583d"
+    },
+    {
+     "file": "part006.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "94b855c38514907344727ebc3fc62450126ae5f0880287a47842ad7d5ce6221a",
+     "b64_sha256": "6cd55853dea2c6d13c886b40b609480b6f7d6911db08b19b1e80422bde6bdc3b"
+    },
+    {
+     "file": "part007.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "7cef2f9c2cbecf81a7d3809865b792eb3485bb709c26c0b587223fed704f2684",
+     "b64_sha256": "3493d23710799cdc43715456b203e21817dc8780f208aca3a645aaa5609d8264"
+    },
+    {
+     "file": "part008.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "5eb61b3d54535dfcb8e49e0bae84d5437c4f3aa51438ecb721bc7be1ab3c31e0",
+     "b64_sha256": "0282de56dcc3b123555c4ab56de71c04529637101db33ebc2dbf48d10f2f616e"
+    },
+    {
+     "file": "part009.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "fc0385495be59a699c762789a78507a7b79ee7843297f50d16f9e8da0f0a8089",
+     "b64_sha256": "0858e64fa96d15623221f2de79bfc227a737fc835dcfcee6293c92b44d93a864"
+    },
+    {
+     "file": "part010.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "a2660127b22a8d92b56368ffd2a778a381c3641567bceed76ddbacf73736cae5",
+     "b64_sha256": "b875ce7792909339e6ad64bd0b344540302988ea5c5717602fb9f09ccf6d91e7"
+    },
+    {
+     "file": "part011.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "0bc46ee85902c8332f92f33009d32a676db97a38bcd693feb165b78ffe30f29a",
+     "b64_sha256": "e4e0cca97a138622ab452c2c3f64cd357736bac7fef49a391c31a0ee8812ddd6"
+    },
+    {
+     "file": "part012.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "1441ad6df77797f5ecac88f1e9ada56751779729d49f26f43433c9e2797c315a",
+     "b64_sha256": "f9b73a5e80d0bf3f419741eb132dafcc2ffeaef270d5bc0442ebd0de7c2c8d41"
+    },
+    {
+     "file": "part013.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "d119be261461666fdd655ffa4d49a6560c400a23d7a64d987ba92ceb81d035b4",
+     "b64_sha256": "5207e95f0807f34b67ca0b05925eab75555dbfda04becb4a11fabbff4298de9d"
+    },
+    {
+     "file": "part014.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "720a32f655b20cc7d1183abb5de015e3eabba046ee54cf3a8be5824b25ddbfec",
+     "b64_sha256": "eadb1d8108b77e8d8af4c63428d8500269ef12a3a3e21595a887540e85994a92"
+    },
+    {
+     "file": "part015.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "37cbc82add96721b5cc7f025250d4cf96f0581492068683148bfbe6998bb498b",
+     "b64_sha256": "4b9fa924d7064e4ee17360903c997a65cf8e7a5c262f7f36e6afed183f95d7ee"
+    },
+    {
+     "file": "part016.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "f561fde126c99cfc4f8b654a0712c1fa941a0f3f794122d406067aeb84987629",
+     "b64_sha256": "c876390740e3c7d91107ad0f0caf6acb032e7aa302857a19e0484fad0fdeed7e"
+    },
+    {
+     "file": "part017.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "602dd7e19257bb9a4a04936b69e1f20836f3a446a48d0b3c6e48cac53dee4cad",
+     "b64_sha256": "a170c31d6be363d495795ac42d0c215bdda36c1defb6c50febb1c3677286dcb5"
+    },
+    {
+     "file": "part018.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "0e5bba63177517dbea3e0535405c7af080c5fc4540d15de6635aefa43935073c",
+     "b64_sha256": "0087c49ddacd3801c7e7c243178ee7872d12a35e01127423791a897c883d9851"
+    },
+    {
+     "file": "part019.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "9ecc1043566a470e80f1c5a8baf0968e284bfeb6d88d665b8ed21110049dd766",
+     "b64_sha256": "9ebcea32eaca79306d556783a9a6d60c392bf8e7076fad78fedc16f7b78d25f2"
+    },
+    {
+     "file": "part020.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "7021b90dc8277a90dcfc0236c539c53e5fd8393073edff2c75858c2a182f1826",
+     "b64_sha256": "7d8a521407ce358ea7c0062f917617c08b2a9f3a5148e5049613f29815d046b9"
+    },
+    {
+     "file": "part021.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "258bb975d748bc3f87c4b7eb8ebca511caa176d3a2b9e00246aaa70adc680e1e",
+     "b64_sha256": "ebfced9f84354d043f2e39c38db9cd293144db0a346ba4855576d6c8df84ff2c"
+    },
+    {
+     "file": "part022.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "a1cabb76d117cfd77cb5cdd60d30edec46f09f2c098d35a62732e14839a3dd74",
+     "b64_sha256": "dd426d7fc9153c085848363bde6c2f7b6ab588be39c8cbb99fd07d38420a6dfe"
+    },
+    {
+     "file": "part023.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "590817a83b74338978ed6e695d38698be3bb91efe2ac4d7d831d91d255320f70",
+     "b64_sha256": "335080807f2acac4b8898c3b813b484b88f269a257cfa23ec09d3417559cbeeb"
+    },
+    {
+     "file": "part024.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "ee098234aebfe358c31c278658e9263712c4e0421194cfbb1a5be54238234873",
+     "b64_sha256": "05c1615d08d765eaca80ad54cc33d461ff2088c425b6ec855130c2c052de50ea"
+    },
+    {
+     "file": "part025.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "2d70f383269268eacb56d8b5463b5c6ae303c0a0bf61945b35adc2c5b6ead3fe",
+     "b64_sha256": "b8acca1f82ecdc374bf3ac16e987e99ea6f709bbf0919ce766a2a3ee16665f2b"
+    },
+    {
+     "file": "part026.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "b410e670e33a2caa2e09d70ba77ae0a4e7b64341d19538103598cc79cb5d3e83",
+     "b64_sha256": "972b92656c01553b697e2b7c324e462b3e75de75f0562909c24c577aeb12000d"
+    },
+    {
+     "file": "part027.b64",
+     "raw_bytes": 21053975,
+     "b64_bytes": 28071968,
+     "raw_sha256": "f66c2f8a7f4a7b8e7d7a0c7d44cdde433aecee3bbcdd24c83d945cac41dfc5ac",
+     "b64_sha256": "8fb2e179b3986e23841de29c36a5bd95c64a58bface49fa987960f52f1c30ae1"
+    }
+   ]
+  },
+  {
+   "name": "64-mother-of-dragons-genesis-9.zip",
+   "bytes": 507895600,
+   "sha256": "a6d330d36347f4d49638d46de583fa20e2f1f949d36ac0429c638124e404aecc",
+   "chunks": [
+    {
+     "file": "part000.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "f7cf7b447d344c2ba1612fe87046907a0a3e5e1a4c04231eac5670b0d9fa62ea",
+     "b64_sha256": "b48d4737ac9abad49b8b5334126bcdba64741e1237c6ee6172a2f6509c1de14f"
+    },
+    {
+     "file": "part001.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "b91014b4ae027ef1a48e63f525be86d3721c25f7993f83e5e3ba18af00da1f52",
+     "b64_sha256": "4f0dd5875a06aed4539626badec3b733ed7e1691ad3ba2cc01ed6373002bce77"
+    },
+    {
+     "file": "part002.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "bab6bf75ea4b200f62241a2fca49b599d553b69c8fd35db090babb35b9dff0f3",
+     "b64_sha256": "f2f0fdf9ed7a5ecbd38b73ff0963cc35a5d960377c0cdd53225ff90bfac33562"
+    },
+    {
+     "file": "part003.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "d2537147264ad1af8b854f0661d58c76c6f1a57e001f070b7f22fcd90b2b47c5",
+     "b64_sha256": "63678439de28348f7d876c9c97aed8cdd3476d868f2aab98bee066a487b1e412"
+    },
+    {
+     "file": "part004.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "8d604f4c06599913a0cd38b736846d378e8b4f06f5f24d0be6e358544eaaa7af",
+     "b64_sha256": "5933d2fe0abdbdd67cc318f9334525ef781b201d6a9c0c5f70826d014eb8b708"
+    },
+    {
+     "file": "part005.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "901fe24558089fcdc5d6ca5f7d6eb1f592d7e57a5addcb10e0dea68acececc23",
+     "b64_sha256": "25a033853ced2adc9046428b15418e83e82cca22590cb29a4d270b49ea8e9ff6"
+    },
+    {
+     "file": "part006.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "2809917a69e89d0cd366f934f1e33d125f876d5d24ca06d0e9c65a25596ddd75",
+     "b64_sha256": "b5d3c15dd1baa0910daddb86cf2c5ea461ef07f92f53cc3dcae09553d3cb2b0d"
+    },
+    {
+     "file": "part007.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "11e2fd02e6bbfa93da2467ff0985639df155568ca78a150c388559e716404671",
+     "b64_sha256": "45d653ba3f462cab7bd98e4dbe1296a511f39914b31a418ccaee22d6eca846d5"
+    },
+    {
+     "file": "part008.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "cfbfcbec1f567a0c4521be488292187572e83188cfed52b6dda049f92ab34139",
+     "b64_sha256": "cf9b8820be073cf6a94c00c06a9f70412b837873eee9da7ed74067c165daf122"
+    },
+    {
+     "file": "part009.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "e74f1b1c9c254172691373b6ddbbe7404875e6de561cbc2c8036b423686efbd0",
+     "b64_sha256": "20f3936fcc8cba7fc53c0fcfe69c9e1220fc2e6546ffd7aa80db5c2e66ac4456"
+    },
+    {
+     "file": "part010.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "5c0690a677101e2100c83606b54119216c6e7922daa3cb5fc3f062b59db3a45e",
+     "b64_sha256": "6f5e21774fa72725a7954ee56eab9af5bbb4e0e5924169aee87a16d62f0f1d88"
+    },
+    {
+     "file": "part011.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "f60295045d6213312797400d3bca1ec67b674b548fc30ab4162b6436fe325fc4",
+     "b64_sha256": "c81eac200bb828c70c979b15d19d7a59fa49058274a411df0d8465fc4676c9d2"
+    },
+    {
+     "file": "part012.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "511b933856af6a83da1af9fc8fe7af420b55662d57d173aae1414a945ddef08f",
+     "b64_sha256": "914e1e82f7425293a8b4c1eb68da5f902894211c465006d6aee803c07c151930"
+    },
+    {
+     "file": "part013.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "38f585bdabacf6ecc9a045b4f10941c23fc1d98ff57a1a76a41d2cc095051620",
+     "b64_sha256": "276e42d48235e2ce1e52c2bbac841eaa6e11af0bb9541e3c047356579b32d705"
+    },
+    {
+     "file": "part014.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "7c2fee4d7d0815a8edac07759bce749d55a32a56de6bf05dc18b03cb94e4d7d7",
+     "b64_sha256": "73b6ff49547fe7ce023762f72d94fce7c07969c40099ac60e0893c425db9b5a1"
+    },
+    {
+     "file": "part015.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "83e05bdad58e2dfc3284238d51b477319809d652f49d55755b0967001ce2a49a",
+     "b64_sha256": "d96f42b24a06a767ccea06d7bcd18a3a25e08df5e3a5e1c3f2cc1541b1b7cd61"
+    },
+    {
+     "file": "part016.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "45dd11eaa0f0d2b5e2ada4520aa4da21f609011a65cecdd711097c1787cda35d",
+     "b64_sha256": "e371a440835a76401d6927e003bfd8897c7b3b112597caae77b7876f38d0c400"
+    },
+    {
+     "file": "part017.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "556ba7d2e57c2ba61fa9beab9c8eaf3401d8567976cfece0ba831f64efbf3d2f",
+     "b64_sha256": "6f421f877f95478d687533a3ba12c1aaa4524b060186f03466bd5b3838755e27"
+    },
+    {
+     "file": "part018.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "018c540f0b3c7d94212156c749eadd8cedadc91a5580f08663d86a3bffbdc2f8",
+     "b64_sha256": "dcfb2ad735156699a5a1c9f3e92ee05073ee7239106e823217559674f00c006e"
+    },
+    {
+     "file": "part019.b64",
+     "raw_bytes": 25165824,
+     "b64_bytes": 33554432,
+     "raw_sha256": "6b18052d76940385eb410ffba309eee8ef16f14dc1c63fa574af9c128ab63596",
+     "b64_sha256": "b4693f7d7d9bb7cb1ffa1b8b6562a0ef4f1504d656c53f480f1a533bc676be91"
+    },
+    {
+     "file": "part020.b64",
+     "raw_bytes": 4579120,
+     "b64_bytes": 6105496,
+     "raw_sha256": "f03eb2ac296697234a626fd6be231de2b85a28c3b222f2a4d207a98ec7e51d45",
+     "b64_sha256": "b445fb0cf7b82e0fc81f28966bfe661a341273fc1025f50c7c9b8df97109cf5f"
+    }
+   ]
+  },
+  {
+   "name": "80-sy-200-free-morphs-genesis-8.zip",
+   "bytes": 5494543,
+   "sha256": "716a52307b7d645bfb363e7377d6b5f9c165ebab12744f80ebf1950b813b8ab1",
+   "chunks": [
+    {
+     "file": "part000.b64",
+     "raw_bytes": 5494543,
+     "b64_bytes": 7326060,
+     "raw_sha256": "716a52307b7d645bfb363e7377d6b5f9c165ebab12744f80ebf1950b813b8ab1",
+     "b64_sha256": "766cf27f7e740ca8a188d08e031a68e9934b0e9093a3b849c7c5e5acf44127ce"
+    }
+   ]
+  },
+  {
+   "name": "81-sy-free-morphs-merchant-resource-g9.zip",
+   "bytes": 5226798,
+   "sha256": "a2273d128b2aaf143e8736ae2e111a35efe52ff806a6f68fedc71c7913fff6c7",
+   "chunks": [
+    {
+     "file": "part000.b64",
+     "raw_bytes": 5226798,
+     "b64_bytes": 6969064,
+     "raw_sha256": "a2273d128b2aaf143e8736ae2e111a35efe52ff806a6f68fedc71c7913fff6c7",
+     "b64_sha256": "b15bb34e2b747db14d88892e2fcab0c827a95a73ac50937aab7b9b4e969ada5a"
+    }
+   ]
+  }
+ ]
+}
