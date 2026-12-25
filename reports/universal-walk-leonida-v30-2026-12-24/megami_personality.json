@@ -1,0 +1,64 @@
+{
+ "pack": "so-real Megami (Madame) personality stance/walk/arm/face dials v1, owner Dec24 02:02",
+ "model": "megami-final-combine-v2-cdn.glb repaired served build sha256 bbb1ad5485e7dd38a672ae2f9ada95548590cfb82898113715be7253dcb36af8 (newest afro/tattoos/taller, Western Dec24 skin/facing fix); 0 shipped animations in any held Megami GLB",
+ "walk_source": "authored regal gait layer on idle base in pose_girl (armature-space rotations + CCD hand targets), labelled honest; NOT shipped, NOT GTA, NOT retargeted clip",
+ "character": "regal/confident Madame: tall posture, chin level, slight down gaze, composed smile, slow blink, signature head tilt -0.055rad steadier than Kiriko sultry contrapposto / Adri bright bouncy",
+ "stance_idle": {
+  "weight": "even both legs, feet apart turned out 0.10rad, knees soft 0.05",
+  "handL": "on hip (0.305,-0.105,1.015) elbow out pole (0.62,0.26,1.02)",
+  "handR": "relaxed low (-0.300,-0.150,0.925), elbows dropped, clavicles drop (v21 relaxed), breathing 0.005m @1.45rad/s, sway lag"
+ },
+ "walk": {
+  "cycle_len_m": 1.55,
+  "cadence_spm_at_1.25ms": 97,
+  "vs": "kiriko 111spm/1.35m, adri 103spm/1.45m",
+  "phase_offset_rad": 4.1,
+  "thigh_swing_rad": 0.44,
+  "knee_flex": "0.06 + 0.46*max(0,-sin(ph-0.9)) swing phase",
+  "ankle": "toe-off plantarflex 0.34, heel-strike dorsiflex -0.10, slope align via v20 foot IK",
+  "hip": "roll 0.085rad, yaw 0.10rad, lateral sway 34mm, bob 20mm @2x cycle",
+  "chest_counter_yaw_rad": -0.085,
+  "head_stabilised": true,
+  "foot_ik": "v20 system: heel/toe/lateral probes, contact, lock, two-bone IK, ankle_clear 0.118m",
+  "thigh_swing": "Fourier triangle 0.325rad coeff, peak 0.42rad, linear stance foot travel"
+ },
+ "feminine_arm_layer": {
+  "mechanism": "CCD reachable hand targets + additive shoulder/forearm/wrist rotations phased to gait (idle stance continuous)",
+  "handL_swing_mm": 100,
+  "handL_note": "stays near hip, Madame signature asymmetry",
+  "handR_swing_mm": 320,
+  "handR_note": "full counter-swing opposite left leg, wrist lag via target z bob, soft elbow pole low/back",
+  "asym": 0.69,
+  "finger_curl": "composed 0.13 base, L firmer x1.25 on hip, R x0.85",
+  "clavicle_drop_rad": 0.05,
+  "shoulder_swing_rad": {
+   "R": 0.52,
+   "L": 0.11
+  },
+  "hand_swing_measured_pre_tune_mm": {
+   "L": 117,
+   "R": 208,
+   "note": "shoulder R raised 0.36->0.52rad after measure"
+  }
+ },
+ "face": {
+  "smile": 0.38,
+  "brow": 0.28,
+  "talk_span_s": [
+   1.2,
+   2.2
+  ],
+  "blink_period_s": 3.8,
+  "gaze_yaw_amp_rad": 0.16,
+  "gaze_pitch_rad": 0.06,
+  "jaw_talk": true
+ },
+ "physics": {
+  "breast_jiggle": "own lBreast/rBreast bones, 0.038rad @3.1rad/s gait-phased (heavier/slower than Adri 4.2)",
+  "afro_lag": "hairBack/Front/Left/Right/Top 1-2 bone chains, roots pinned under Head, lag 0.035rad seg1 / x1.7 seg2; approx collider small amp + eye-check vs face/shoulders, residual named in report",
+  "self_collision": "capsule hand/forearm vs hip ellipsoid (0.27,0.20,0.25) thigh r0.135 torso r0.21, collision only, no pose lift",
+  "trio_separation": "lanes kiriko +0.85 / megami 0.0 / adri -0.85, capsule r 0.30/0.30/0.28, TRIOGATE sep+prop clearance >30mm asserted",
+  "floor": "sole +4.0mm drawn surface gate, same as Kiriko/Adri"
+ },
+ "signed": "Muse Fringe"
+}
