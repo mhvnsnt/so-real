@@ -1021,7 +1021,7 @@ if MEG_OUTFIT == 'a2' or MEG_HAIR_MODE == 'flora':
     _meg_bones = set(MEG_ARM.data.bones.keys())
     for _pf in _parts:
         _objs = import_glb(os.path.expanduser(
-            f'~/workspace/universal-walk-leonida-v29/a2-parts/{_pf}.glb'),
+            f'~/workspace/universal-walk-leonida-v30/wh-src/customization/parts/megami-default/{_pf}/{_pf}.glb'),
             cap=int(os.environ.get('GIRL_CAP','768')))
         _pa = next((o for o in _objs if o.type == 'ARMATURE'), None)
         _part_bones = {b.name: b.matrix_local.copy() for b in _pa.data.bones} if _pa else {}
@@ -1089,7 +1089,7 @@ if MEG_HAIR_MODE == 'flora':
     # hierarchy at all. Bone-parent Flora armature to Megami Head with
     # measured delta aligning Flora head joint rest -> Megami Head joint
     # rest. No guessed offset/scale. Follows animated head exact.
-    _fobjs = import_glb(os.path.expanduser('~/workspace/universal-walk-leonida-v29/a2-parts/flora-hair.glb'), cap=int(os.environ.get('GIRL_CAP','768')))
+    _fobjs = import_glb(os.path.expanduser('~/workspace/universal-walk-leonida-v30/wh-src/customization/parts/megami-default/flora-hair/flora-hair.glb'), cap=int(os.environ.get('GIRL_CAP','768')))
     FLORA_ARM = next(o for o in _fobjs if o.type=='ARMATURE')
     FLORA_MESH = next(o for o in _fobjs if o.type=='MESH')
     FLORA_MESH.name='MEG_flora-hair'; MEG_A2_MESHES.append(FLORA_MESH)

@@ -6,7 +6,7 @@ vids=sorted(glob.glob(os.path.join(BASE,'universal-walk-leonida-v30*.mp4')),key=
 assert vids, 'no v22 video'
 video=os.path.basename(vids[-1]); print('landing video',video)
 files=[]
-for name in [video,'contact-sheet.jpg','megami-closeup.jpg','afro-candidates/contact-sheet.jpg']:
+for name in [video,'contact-sheet.jpg','contact-sheet-flora.jpg','megami-flora-closeup.jpg','megami-closeup.jpg','afro-candidates/contact-sheet.jpg']:
     raw=open(os.path.join(BASE,name),'rb').read(); b64=base64.b64encode(raw)
     os.makedirs(os.path.join(BASE,'landing'),exist_ok=True); n=0
     for i in range(0,len(b64),20_000_000):
@@ -41,7 +41,7 @@ for attempt in range(6):
         tree.append({"path":repo_path,"mode":"100644","type":"blob","sha":blob["sha"]})
         print("blob",repo_path,len(raw),blob["sha"][:8],flush=True)
     new_tree=req("POST","/git/trees",{"base_tree":base_tree,"tree":tree})["sha"]
-    commit=req("POST","/git/commits",{"message":f"Leonida v30 Megami walk arms personality Kiriko Adri standard hair wind collision physics trio proof {video}, TRIO+PEDAVOID gates, above v20 floor 2026-12-24 - Muse Fringe","tree":new_tree,"parents":[head]})["sha"]
+    commit=req("POST","/git/commits",{"message":f"Leonida v30 Megami A2 Flora repo parts rerun walk arms personality hair wind collision physics trio proof {video}, TRIO+PEDAVOID gates, above v20 floor 2026-12-24 - Muse Fringe","tree":new_tree,"parents":[head]})["sha"]
     try: req("PATCH","/git/refs/heads/main",{"sha":commit,"force":False})
     except urllib.error.HTTPError as e: print("ref update failed",e.code,"retrying"); continue
     got=req("GET",f"/contents/{DEST}/MANIFEST.json?ref=main")

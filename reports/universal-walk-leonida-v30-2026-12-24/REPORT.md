@@ -48,3 +48,20 @@ Ranked next: 1) owner go-ahead repo A2/Flora parts, rerun Flora proof;
 5) Pond/Eirie + voice.
 
 - Muse Fringe
+
+## Rerun Flora proof (owner go-ahead repo parts, Dec 24)
+A2/Flora parts used from western-heart repo parts
+(wh-src/customization/parts/megami-default/: flora-hair, pantie, garter,
+stockings, sugar-choker, gauntlets-black), scene paths repointed there,
+MEG_OUTFIT=a2 MEG_HAIR=flora. Proof
+universal-walk-leonida-v30-megami-flora-trio12.mp4 frames 10-21,
+1280x720 12fps 1.0s CRF16 sha256 987798ae...ab6f5a, above v20 floor
+SAMPLES2 ATHR0.08 BOUNCES4 OIDN tex512/girl768 QUALITYGATE pass.
+HAIRSEAT-GATE clearance 73.5mm seated; HAIRPHYS wind 0.068-0.107rad
+gusting on Flora own bones roots pinned collision-clamped; sole-lock
++4.0mm all trio. Eye-checked contact-sheet-flora.jpg f10/14/18/21 +
+megami-flora-closeup.jpg: Flora seated long hair moving, A2 stockings/
+garter/pantie on, no grain, feet planted. Defects: Megami back to
+camera face not readable, chunk 12f not 60f, 12fps, no voice, gauntlets
+read wing-like at distance, lashes/tiger eyes owed.
+- Muse Fringe
