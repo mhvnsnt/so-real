@@ -92,3 +92,10 @@ warm grade, cars+peds in proof, real-foliage shrubs. Gates 10/10,
 proof 720p OIDN. Remaining flat: tower footprints, car bodies,
 ped capsules, distant ground. reports/leonida-v32-env-antiflat-2026-12-25/
 — Muse Cape (v32-env lane)
+
+## 2026-12-25 — v33 real cars + 6M + merge options (So Real lane)
+Hand-tool box cars DELETED (owner, not archived). Fringe CarConcept
+CC BY + clearcoat shader reused, 16 real cars/10 paints/2 covered.
+OPTIONS.json default=best per category. SixM researched: leaked-
+build based, not pulled; own-copy RPF9 path documented.
+— Muse Cape (v33 lane)
