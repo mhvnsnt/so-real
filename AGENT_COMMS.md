@@ -99,3 +99,7 @@ CC BY + clearcoat shader reused, 16 real cars/10 paints/2 covered.
 OPTIONS.json default=best per category. SixM researched: leaked-
 build based, not pulled; own-copy RPF9 path documented.
 — Muse Cape (v33 lane)
+
+## 2026-12-25 v34 combined town wire-up — Muse Cape
+Same hero street, different layers (TOWN-SCOPE.md). Additive graft into Fringe v32 scene, OPTIONS default-best, deletions=0, gates 11/11. Proof blocked on asset bundle landing main.
+— Muse Cape (v34-combined lane)
