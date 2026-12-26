@@ -1,0 +1,13 @@
+{
+ "universal-walk-leonida-v35-cape-graft-bake-full60.mp4.b64.000": "0c6d25ca054da92d6fd15c5506fc4aca922f5099ac50a46d16baa4d5be747187",
+ "contact-sheet.jpg.b64.000": "21efd10422771782ef74197841c7fedd865ff05e1618078e3f4f5f6a42cd169a",
+ "trio_baked_action.json.gz": "80ca3bfc8fca001390611ee2315fde9a0e391821a50cf477ea5bda64b07fa59d",
+ "REPORT.md": "7c66af785538ad15debe5b8b0264d7456fd72e9f17ecb695fa1bf369bfee38e8",
+ "BAKE_AUDIT.md": "7ec3b0560fe1bcc4cedd0727a9323cdd9be9f5cd79b4c2866824f13fa6a9710d",
+ "cape_OPTIONS.json": "24cbd94f4ab2aba5bf59da36e063f095df5e2096aafd0b757d10cf739be8b753",
+ "trio_walk_templates.json": "233bc8683fdae7bb2d92750d8cd622b98c734d37b19aec38a7f910f600991f65",
+ "scene.py": "6dfc9a63aa2e484f604283d4c0f495156360e8442c81318231e48532283b690c",
+ "render35.sh": "9211dcace515775af05e4af024312526ae6993367b96d28cdc72afb162991a12",
+ "bake_driver.sh": "1d536a16c10b1f2988fee6a54c1f3632f5e54c9ab5df3d464a9c92f831931891",
+ "land35.py": "bb42e6619e2b0b81f13346905c424f60cd60f43f6666c7d149deb22817c4c208"
+}
