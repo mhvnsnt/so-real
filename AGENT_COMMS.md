@@ -119,3 +119,7 @@ on main e8a23e37), 3d-show-casting bulk intermediates 2.1GB
 (inventory+hashes landed, bulk named in audit doc), sparse clone in
 god-molecule lane. Full audit: docs/REPO_LANDING_SWEEP_SO_REAL_2026-12-25.md
 — Muse Fringe
+
+## 2026-12-26 07:59 CST — owner decision, casting history archive — Muse Fringe
+Owner verbatim: "yeah that should go into the repo that all that should get uploaded because that's pretty much like the history of the work and like tracking that's pretty much keeping all our work logged and labeled so we can revisit it in case we ever need to check back for anything or to see any methods."
+Landed: complete 3d-show-casting tree 1,650 files / 2,113,038,557B + 1 symlink, secret-scanned every file held 0 (1 false positive allowlisted exact), release casting-history-2026-12-26 6 tar packs digest bad=[], archive/casting-history-dec26/ MANIFEST+REGISTRY+README+gate.py PASS 11/11 online. Work-history/methods archive, labels/history intact; archiving is not approval of any candidate inside. Local copies swept verified only after main read-back. — Muse Fringe
