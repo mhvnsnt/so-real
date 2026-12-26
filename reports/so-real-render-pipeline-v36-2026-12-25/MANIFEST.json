@@ -1,0 +1,11 @@
+{
+ "reports/so-real-render-pipeline-v36-2026-12-25/REPORT.md": "9fa164d1f931821a80783d2ae1df1ab0b98f855707b9a344827b83d1c4d0fa2d",
+ "reports/so-real-render-pipeline-v36-2026-12-25/pipeline/render_fast.sh": "95f1ffc1e595305a6e27b7e96152ad7a98e6a77af3e5a4a9d9ae411ea73a6a78",
+ "reports/so-real-render-pipeline-v36-2026-12-25/pipeline/render_baked.sh": "1c63ff487715275eb5fd14a6cbccd5e8c413db3267cc1b9154b39a94f7bd9558",
+ "reports/so-real-render-pipeline-v36-2026-12-25/pipeline/baked_render.py": "138d6e99e107d1c76e1bbe5b095c0a518a3c2114c010cbc3637cc3fb350d3e33",
+ "reports/so-real-render-pipeline-v36-2026-12-25/pipeline/preflight.py": "f16aea29470a71672ba955c3ea689d216e478fcb51887dcd777da41687493e2f",
+ "reports/so-real-render-pipeline-v36-2026-12-25/pipeline/scene_patch.py": "88c322e3e1a11210e648e6b39517bb523d7e73a855bb4e42c4bedccbf9d03a20",
+ "reports/so-real-render-pipeline-v36-2026-12-25/offvm/kaggle_render.py": "1d14454b1f4c2f4a125c134af59a4c2f09c2a8ee90937eb0066a99d42106bbfb",
+ "reports/so-real-render-pipeline-v36-2026-12-25/offvm/README.md": "29e7f3b6c76dddf686c7631d50ab21326ff189b89bfeeba3fa743e6eab4a64ca",
+ "reports/so-real-render-pipeline-v36-2026-12-25/scene.py": "16d0be78189834afe1e44f61787d9bcd7675b33135f5fe72bd8d1097d3dba6a8"
+}
