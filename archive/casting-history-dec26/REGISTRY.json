@@ -1,0 +1,285 @@
+{
+ "archive": "3d-show-casting work-history/methods",
+ "label": "work-history/methods archive, labels/history intact, NOT a new approval of any candidate inside",
+ "owner_decision_dec26_0759_cst": "yeah that should go into the repo that all that should get uploaded because that's pretty much like the history of the work and like tracking that's pretty much keeping all our work logged and labeled so we can revisit it in case we ever need to check back for anything or to see any methods.",
+ "release_tag": "casting-history-2026-12-26",
+ "files": 1650,
+ "bytes": 2113038557,
+ "symlinks": [
+  {
+   "path": "physics-playground-fixed/workA/node_modules",
+   "target": "../.work/node_modules"
+  }
+ ],
+ "secret_scan": "every file scanned; held 0; 1 false positive allowlisted exact (TOKEN from gh subprocess, no value in file)",
+ "parts": [
+  {
+   "asset": "casting-history-dec26-part1.tar",
+   "bytes": 413132800,
+   "sha256": "7e5fba89dc19fd33271a710c182d64373ca5e06b33945de36ab619425ee8c874",
+   "files": 518,
+   "payload_bytes": 412194389
+  },
+  {
+   "asset": "casting-history-dec26-part2.tar",
+   "bytes": 303769600,
+   "sha256": "fd35faa9324d96fbab560e37b2ffbc25d37364bc60d39e5e9d4769d2add156bd",
+   "files": 3,
+   "payload_bytes": 303754034
+  },
+  {
+   "asset": "casting-history-dec26-part3.tar",
+   "bytes": 380108800,
+   "sha256": "3eb553e55a0d46b5e76611890f2debb4df0caa45012e1e54132d37c8e4431cb4",
+   "files": 114,
+   "payload_bytes": 379902303
+  },
+  {
+   "asset": "casting-history-dec26-part4.tar",
+   "bytes": 448409600,
+   "sha256": "2d7863495849b9a9e58dc3157a2c4fd771360e09870eb6c167c0219a59b34761",
+   "files": 430,
+   "payload_bytes": 447632100
+  },
+  {
+   "asset": "casting-history-dec26-part5.tar",
+   "bytes": 450129920,
+   "sha256": "7f9511fd0a04acc9adedf6c98e3d35bad866d66dfbca83bfd1c28859c2a73505",
+   "files": 371,
+   "payload_bytes": 449460190
+  },
+  {
+   "asset": "casting-history-dec26-part6.tar",
+   "bytes": 120483840,
+   "sha256": "1a2cbcd86600b42aa881ccdb5be4876438b29bb812e386906945986c72269db5",
+   "files": 214,
+   "payload_bytes": 120095541
+  }
+ ],
+ "subdirs": {
+  "CASTING_PACK.md": {
+   "files": 1,
+   "bytes": 8355
+  },
+  "adri-hair-actual-v4": {
+   "files": 27,
+   "bytes": 3730862
+  },
+  "adri-hair-attach-v2": {
+   "files": 32,
+   "bytes": 6931620
+  },
+  "adri-hair-collision-v6": {
+   "files": 18,
+   "bytes": 3952315
+  },
+  "adri-hair-fix": {
+   "files": 26,
+   "bytes": 2285934
+  },
+  "adri-hair-source-v3": {
+   "files": 33,
+   "bytes": 6185495
+  },
+  "adri-hair-source-v5": {
+   "files": 18,
+   "bytes": 2441300
+  },
+  "adri-outfits-fix": {
+   "files": 39,
+   "bytes": 36435265
+  },
+  "anatomy-fix": {
+   "files": 50,
+   "bytes": 2157874
+  },
+  "daldri-fix": {
+   "files": 17,
+   "bytes": 4440338
+  },
+  "daree-fix": {
+   "files": 10,
+   "bytes": 35057464
+  },
+  "direction-b": {
+   "files": 60,
+   "bytes": 52521430
+  },
+  "fix2": {
+   "files": 90,
+   "bytes": 129708371
+  },
+  "fullbody": {
+   "files": 134,
+   "bytes": 801734787
+  },
+  "hair-collision-v7": {
+   "files": 35,
+   "bytes": 2168407
+  },
+  "kiriko-adri-alive": {
+   "files": 38,
+   "bytes": 4316129
+  },
+  "kiriko-attire-shellfit": {
+   "files": 23,
+   "bytes": 116740928
+  },
+  "kiriko-collision-v2": {
+   "files": 6,
+   "bytes": 557606
+  },
+  "kiriko-fishnet-patch-v5": {
+   "files": 10,
+   "bytes": 112686323
+  },
+  "kiriko-hand-collision-v3": {
+   "files": 26,
+   "bytes": 860088
+  },
+  "kiriko-inventory": {
+   "files": 5,
+   "bytes": 1195938
+  },
+  "kiriko-selfcollision-v4": {
+   "files": 20,
+   "bytes": 113093262
+  },
+  "kiriko-selfcollision-v7": {
+   "files": 15,
+   "bytes": 34845556
+  },
+  "kiriko-selfcollision-wholemesh": {
+   "files": 23,
+   "bytes": 1188965
+  },
+  "kiriko-source-outfit": {
+   "files": 24,
+   "bytes": 8392460
+  },
+  "landing": {
+   "files": 6,
+   "bytes": 23832400
+  },
+  "physics-inventory": {
+   "files": 74,
+   "bytes": 2617701
+  },
+  "physics-playground-fixed": {
+   "files": 105,
+   "bytes": 11056805
+  },
+  "physics-playground": {
+   "files": 77,
+   "bytes": 10785439
+  },
+  "pictures": {
+   "files": 14,
+   "bytes": 7697609
+  },
+  "pond-alive": {
+   "files": 18,
+   "bytes": 17671966
+  },
+  "pond-bare": {
+   "files": 2,
+   "bytes": 161043
+  },
+  "pond-bikini-fitfix": {
+   "files": 18,
+   "bytes": 52555359
+  },
+  "pond-bikini-library": {
+   "files": 31,
+   "bytes": 34081956
+  },
+  "pond-bikini-options": {
+   "files": 16,
+   "bytes": 15535324
+  },
+  "pond-bikini-skimpy": {
+   "files": 42,
+   "bytes": 112580531
+  },
+  "pond-bikini-topfix": {
+   "files": 44,
+   "bytes": 125086878
+  },
+  "pond-bikini": {
+   "files": 14,
+   "bytes": 41082524
+  },
+  "pond-boots-fix": {
+   "files": 8,
+   "bytes": 11087461
+  },
+  "pond-cloth-physics-v2": {
+   "files": 18,
+   "bytes": 3659833
+  },
+  "pond-cloth-physics-v3": {
+   "files": 20,
+   "bytes": 3040227
+  },
+  "pond-cloth-physics-v4": {
+   "files": 121,
+   "bytes": 32567830
+  },
+  "pond-cloth-physics-v5": {
+   "files": 48,
+   "bytes": 8311862
+  },
+  "pond-cloth-physics": {
+   "files": 21,
+   "bytes": 1385233
+  },
+  "pond-deeper": {
+   "files": 47,
+   "bytes": 31210024
+  },
+  "pond-default-hair": {
+   "files": 5,
+   "bytes": 1676501
+  },
+  "pond-fit": {
+   "files": 9,
+   "bytes": 137671
+  },
+  "pond-personality": {
+   "files": 28,
+   "bytes": 3115980
+  },
+  "pond-undress": {
+   "files": 46,
+   "bytes": 5953668
+  },
+  "qhala-variants": {
+   "files": 8,
+   "bytes": 547468
+  },
+  "ready-now-faces.jpg": {
+   "files": 1,
+   "bytes": 116606
+  },
+  "ryusan-megami-fix": {
+   "files": 10,
+   "bytes": 55781670
+  },
+  "sync-direction-a": {
+   "files": 8,
+   "bytes": 276066
+  },
+  "test-quota": {
+   "files": 1,
+   "bytes": 0
+  },
+  "tobi-fix": {
+   "files": 10,
+   "bytes": 15787850
+  }
+ },
+ "manifest": "MANIFEST.json",
+ "gate": "gate.py (--online verifies release digests)",
+ "restore": "gh release download casting-history-2026-12-26 --repo mhvnsnt/so-real, untar parts in order, verify per-file sha256 vs MANIFEST.json",
+ "by": "Muse Fringe"
+}
