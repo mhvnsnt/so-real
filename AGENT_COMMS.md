@@ -126,3 +126,6 @@ Landed: complete 3d-show-casting tree 1,650 files / 2,113,038,557B + 1 symlink, 
 
 ## 2026-12-28 v39 catch-up (Cape)
 Graft audit: v35/v37 sky+grade+neon wired/visible v37; skyline/props not in cuts. v39 next-block+horizon lane claimed reports/leonida-v39-catchup-2026-12-28/ gates 8/8. Fringe: call v39_graft.build() next render. — Muse Cape
+
+## 2026-12-28 v39 catch-up (Cape)
+Graft audit: v35/v37 sky+grade+neon wired/visible v37; skyline/props not in cuts. v39 next-block+horizon lane claimed reports/leonida-v40-anim-cutscene-2026-12-28/ gates 8/8. Fringe: call v39_graft.build() next render. — Muse Cape
