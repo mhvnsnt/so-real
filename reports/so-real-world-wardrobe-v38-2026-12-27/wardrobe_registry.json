@@ -1,0 +1,189 @@
+{
+ "pack": "So Real world+wardrobe v38",
+ "date": "2026-12-27",
+ "signed": "Muse Fringe",
+ "law": [
+  "default outfits LOCKED never overwritten",
+  "fixes build on secondary outfit only",
+  "one hair system at a time, never stacked",
+  "single body skeleton drives conforming clothing/hair",
+  "no guessed offsets, no per-part own-armature fit, no broken exporter",
+  "source weights/hierarchy untouched unless measured refit gated",
+  "every swap eye-checked front/side/back + walk/idle before approved"
+ ],
+ "characters": {
+  "kiriko": {
+   "base": "Genesis 8 female (Kiriko-textured.glb, 624 joints, 703 morph targets in pack)",
+   "default_outfit": {
+    "name": "Kiriko source default",
+    "status": "LOCKED_APPROVED",
+    "slots": {
+     "hair": "teal source hair",
+     "makeup": "source face/tattoos",
+     "top": null,
+     "bra": null,
+     "bottom": null,
+     "underwear": "source panty",
+     "hosiery": null,
+     "shoes": null,
+     "gloves": null,
+     "jewelry": null,
+     "hat_mask": "red fox-ear visor mask",
+     "accessory": null
+    }
+   },
+   "secondary_outfit": {
+    "name": "Kiriko fix/swap",
+    "status": "SECONDARY_BUILD",
+    "slots": {
+     "hair": "teal source hair",
+     "makeup": "source face/tattoos",
+     "top": "ADD: fitted top (conform, morph-follow)",
+     "bra": "ADD: fitted bra (conform, morph-follow)",
+     "bottom": null,
+     "underwear": "source panty",
+     "hosiery": null,
+     "shoes": null,
+     "gloves": null,
+     "jewelry": null,
+     "hat_mask": "red fox-ear visor mask",
+     "accessory": null
+    }
+   },
+   "alternates": [
+    "Thea Hail refit approved v5 (swappable, not default)"
+   ]
+  },
+  "adri": {
+   "base": "Adri-served.glb 727 joints, Hair1 source rig",
+   "default_outfit": {
+    "name": "Adri rainbow default",
+    "status": "LOCKED_APPROVED",
+    "slots": {
+     "hair": "Hair1 brown wavy source-exact",
+     "makeup": "source face",
+     "top": "rainbow top",
+     "bra": null,
+     "bottom": "rainbow pants",
+     "underwear": null,
+     "hosiery": null,
+     "shoes": null,
+     "gloves": null,
+     "jewelry": null,
+     "hat_mask": null,
+     "accessory": null
+    }
+   },
+   "secondary_outfit": {
+    "name": "Adri fix/swap",
+    "status": "SECONDARY_BUILD",
+    "slots": {
+     "hair": "Hair1 brown wavy source-exact",
+     "makeup": null,
+     "top": "rainbow top",
+     "bra": null,
+     "bottom": "rainbow pants",
+     "underwear": null,
+     "hosiery": null,
+     "shoes": null,
+     "gloves": null,
+     "jewelry": null,
+     "hat_mask": null,
+     "accessory": null
+    }
+   },
+   "alternates": [
+    "rainbow hair option"
+   ]
+  },
+  "megami": {
+   "base": "Megami served build 469-joint parts skeleton, Flora+A2 locked Dec24-25",
+   "default_outfit": {
+    "name": "Megami A2 Roses and Bows",
+    "status": "LOCKED_APPROVED",
+    "slots": {
+     "hair": "Flora waves+bangs",
+     "makeup": "tiger amber eyes + refit lashes",
+     "top": null,
+     "bra": null,
+     "bottom": null,
+     "underwear": "Roses&Bows pantie",
+     "hosiery": "Roses&Bows stockings+garter",
+     "shoes": null,
+     "gloves": "black gauntlets",
+     "jewelry": "Sugar choker",
+     "hat_mask": null,
+     "accessory": null
+    }
+   },
+   "secondary_outfit": {
+    "name": "Megami top/bra fix",
+    "status": "SECONDARY_BUILD",
+    "slots": {
+     "hair": "Flora waves+bangs",
+     "makeup": "tiger amber eyes + refit lashes",
+     "top": "FIX/ADD: fitted top over A2 base",
+     "bra": "FIX/ADD: fitted bra",
+     "bottom": null,
+     "underwear": "Roses&Bows pantie",
+     "hosiery": "Roses&Bows stockings+garter",
+     "shoes": null,
+     "gloves": "black gauntlets",
+     "jewelry": "Sugar choker",
+     "hat_mask": null,
+     "accessory": null
+    }
+   },
+   "alternates": [
+    "A1 Shrine Regalia MEG_OUTFIT=a1",
+    "afro MEG_HAIR=afro (reseat+sheen, exclusive)"
+   ]
+  }
+ },
+ "genesis_sliders": {
+  "registry_held": "718-entry universal G8/G9 dial registry (stance_walk_dials.json Dec23)",
+  "categories": [
+   "body shape",
+   "face shape",
+   "breast/hip/waist",
+   "height/proportions",
+   "expression",
+   "pose ERC (Feet Twist, Legs Out, Arms Up Down, Hand Grasp, asymmetry)"
+  ],
+  "rule": "slider change => clothing/hair morph-follow refit + hand/foot target refit + gates rerun; sliders never create stance/walk"
+ },
+ "makeup_system": {
+  "slots": [
+   "foundation",
+   "blush",
+   "eyeshadow",
+   "eyeliner",
+   "lashes",
+   "lipstick",
+   "brows",
+   "tattoo",
+   "eye_color"
+  ],
+  "method": "texture/decal layers on source UV, lashes geometry refit measured to eye line (v37 gate <18mm), never baked into skin texture"
+ },
+ "fit_pipeline_industry": [
+  "1 source garment on same Genesis generation, bind pose matched",
+  "2 conform: single body skeleton, part-bone->body-bone rest transform (DAZ Transfer Utility / Generation Bridge equivalent)",
+  "3 weight transfer barycentric from body surface, smoothing at seams, straps flush",
+  "4 morph follow: garment morphs generated per body slider delta",
+  "5 clearance shell measured: 2-6mm body garments, straps flush, no tube, no skin hiding/deleting",
+  "6 collision: cloth vs body SDF/BVH, self-collision exact mesh, hair roots pinned + lag + wind",
+  "7 gates: penetration 0 at bind/idle/walk extremes, sole-lock +4.0mm, hair seat, facing=velocity",
+  "8 eye-check front/side/back closeup, owner approval before default"
+ ],
+ "exporter_rules": [
+  "glTF 2.0, one skin per character assembly",
+  "joint names unique, no name-collision remap (v28 Flora head/Head lesson)",
+  "weights normalized, max 4 influences",
+  "morph target names preserved",
+  "no guessed scale/offset transforms",
+  "round-trip reimport + gate rerun before land",
+  "broken exporter output labelled UNUSED, never presented"
+ ],
+ "gta_6m_exact_state": "No readable GTA VI install/RPF in hand; Xbox copy encrypted, no PC. Held: saves/layout/catalogue/schema only, 0 RAGE/meshes/clips. FiveM/GTA V documented systems (navmesh peds, blocking objects, RVO) already wired v25. Pipeline ready for own-copy readable export (SixNG/OpenVI/vicerpf) - no pirated/leaked files used or claimed."
+}

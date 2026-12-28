@@ -1,0 +1,220 @@
+{
+ "models/Adri-served.glb": {
+  "bytes": 4199500,
+  "sha256": "e717a9ae61768a2663bbf48024f59e163065aa8cc91032397c847e016bc13a70",
+  "meshes": [
+   "Adri Mesh"
+  ],
+  "skins": 1,
+  "max_joints": 727,
+  "animations": [
+   "AdriIdle",
+   "AdriWalk",
+   "AUTHORED_idle_60"
+  ],
+  "materials": [
+   "Torso-3",
+   "Face-2",
+   "Lips-2",
+   "Teeth-2.002",
+   "Ears-2",
+   "Legs-2",
+   "EyeSocket-2",
+   "Mouth-2.002",
+   "Arms-3",
+   "Pupils-2",
+   "EyeMoisture-3",
+   "Fingernails-2",
+   "Cornea-2",
+   "Irises-2",
+   "Sclera-2",
+   "Toenails-2",
+   "GP_Torso-1",
+   "GP_Torso_Back-1"
+  ],
+  "morph_targets": 0
+ },
+ "models/Kiriko-textured.glb": {
+  "bytes": 58383256,
+  "sha256": "61350ac11f0f8789484c6bd20666dcd6b9e830ed22b5ec76b849d1b2400ffd48",
+  "meshes": [
+   "Genesis8FemaleEyelashes",
+   "Kiriko Eyebrowns_18680",
+   "Kiriko FInal Hair_217516",
+   "Genesis8Female",
+   "PS Panty_596",
+   "Mask-3"
+  ],
+  "skins": 2,
+  "max_joints": 624,
+  "animations": [],
+  "materials": [
+   "EyeMoisture-5",
+   "Eyelashes-1",
+   "Layer1-1",
+   "Layer2-1",
+   "Main-1",
+   "Bow-1",
+   "HairA-1",
+   "HairB-1",
+   "Torso-5",
+   "Face-3",
+   "Lips-3",
+   "Teeth-3",
+   "Ears-3",
+   "Legs-3",
+   "EyeSocket-3",
+   "Mouth-3",
+   "Arms-4",
+   "Pupils-3",
+   "EyeMoisture-4",
+   "Fingernails-3",
+   "Cornea-3",
+   "Irises-3",
+   "Sclera-3",
+   "Toenails-3",
+   "Torso-6",
+   "Gen-1",
+   "AP_Anus-1",
+   "Torso-8",
+   "Arms-6",
+   "Panty-1",
+   "Helmet-1"
+  ],
+  "morph_targets": 703
+ },
+ "models/adri-hair1.glb": {
+  "bytes": 14915516,
+  "sha256": "cc4b3563763b68688da51910cf410f454e09109566dd3e7f314fee98eb67dd5d",
+  "meshes": [
+   "Hair 1"
+  ],
+  "skins": 2,
+  "max_joints": 727,
+  "animations": [],
+  "materials": [
+   "Hair Bottom-12.002",
+   "Hair Bottom Roots-12.002",
+   "Hair Mid-12.002",
+   "Hair Mid Roots-12.002",
+   "Hair Mid 2-12.002",
+   "Hair Mid 2 Roots-12.002",
+   "Hair Top Roots-12.002",
+   "Hair Top-12.002",
+   "Hair Top Thin-12.002"
+  ],
+  "morph_targets": 0
+ },
+ "models/adri-top-pants.glb": {
+  "bytes": 3064456,
+  "sha256": "56bc256815779f0baf68f62e8ef5ee4f3004ed6bf933d09f495e1ad227de92c9",
+  "meshes": [
+   "Bottom.001",
+   "Top"
+  ],
+  "skins": 3,
+  "max_joints": 727,
+  "animations": [],
+  "materials": [
+   "Pants.002",
+   "Top.001"
+  ],
+  "morph_targets": 0
+ },
+ "parts/flora-hair/flora-hair.glb": {
+  "bytes": 13456256,
+  "sha256": "979b0d54bf415e665fa04e09cfc7fd457074340fbc680c9eee44947f0de8b911",
+  "meshes": [
+   "Flora Hair Genesis 8 Female"
+  ],
+  "skins": 1,
+  "max_joints": 23,
+  "animations": [],
+  "materials": [
+   "Cap-1",
+   "Bangs1-1",
+   "Bangs2-1",
+   "Front1-1",
+   "SideBangs1-1",
+   "Back1-2",
+   "SideBangs2-1",
+   "Front2-1",
+   "Back2-2"
+  ],
+  "morph_targets": 0
+ },
+ "parts/gauntlets-black/gauntlets-black.glb": {
+  "bytes": 2187804,
+  "sha256": "6f3ceb29a087ef5feb01a2539b3ea58a886e4dc7dd76c02244fd6334e355ba13",
+  "meshes": [
+   "24_Material44_0.25_0_0"
+  ],
+  "skins": 1,
+  "max_joints": 469,
+  "animations": [],
+  "materials": [
+   "24_Material44_0.25_0_0"
+  ],
+  "morph_targets": 0
+ },
+ "parts/roses-bows-garter-belt/roses-bows-garter-belt.glb": {
+  "bytes": 14450468,
+  "sha256": "09dcf1a67abd995e8032a94c5e01881cd6d374d5cb1210012e9c477ba52bca8b",
+  "meshes": [
+   "geometry-15"
+  ],
+  "skins": 1,
+  "max_joints": 469,
+  "animations": [],
+  "materials": [
+   "garter-1",
+   "metal-4",
+   "bow garter-1"
+  ],
+  "morph_targets": 0
+ },
+ "parts/roses-bows-pantie/roses-bows-pantie.glb": {
+  "bytes": 5285784,
+  "sha256": "a326d086c5b6d2a57dccfc0e8e5a244d0c87927e07fcbe62ee271dc569db3e49",
+  "meshes": [
+   "geometry-14"
+  ],
+  "skins": 1,
+  "max_joints": 469,
+  "animations": [],
+  "materials": [
+   "bottom-1",
+   "bow bottom-1"
+  ],
+  "morph_targets": 0
+ },
+ "parts/roses-bows-stockings/roses-bows-stockings.glb": {
+  "bytes": 15813048,
+  "sha256": "80b86fc4bb90a0cd1fe6e4c25aaa056791cd4d934c6843fdbe68c11f6df80a67",
+  "meshes": [
+   "geometry-13"
+  ],
+  "skins": 1,
+  "max_joints": 469,
+  "animations": [],
+  "materials": [
+   "Socks-1"
+  ],
+  "morph_targets": 0
+ },
+ "parts/sugar-choker/sugar-choker.glb": {
+  "bytes": 4089292,
+  "sha256": "e6ee55522b7c59d4e5b0da7a694ecc1ad83c611ceb5968878fb5073d42dbb209",
+  "meshes": [
+   "The Choker"
+  ],
+  "skins": 1,
+  "max_joints": 469,
+  "animations": [],
+  "materials": [
+   "leather-1",
+   "metal-5"
+  ],
+  "morph_targets": 0
+ }
+}

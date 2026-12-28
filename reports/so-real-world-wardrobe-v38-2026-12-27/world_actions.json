@@ -1,0 +1,216 @@
+{
+ "pack": "So Real world actions v38",
+ "signed": "Muse Fringe",
+ "actions": {
+  "eat": {
+   "location": "cafe/diner table",
+   "props": [
+    "plate",
+    "fork",
+    "cup"
+   ],
+   "ik_targets": [
+    "hand_to_mouth",
+    "seated pelvis"
+   ],
+   "animation_source": "seated eat clip slot + finger grasp dial",
+   "needs_effect": "hunger+",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "sleep": {
+   "location": "bedroom bed",
+   "props": [
+    "bed",
+    "blanket"
+   ],
+   "ik_targets": [
+    "lying pelvis",
+    "head pillow"
+   ],
+   "animation_source": "lie down/sleep/wake clips",
+   "needs_effect": "energy+",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "interact_talk": {
+   "location": "anywhere",
+   "props": [
+    "phone optional"
+   ],
+   "ik_targets": [
+    "gaze",
+    "gesture hands"
+   ],
+   "animation_source": "talk gesture partials + lip/blink",
+   "needs_effect": "social+",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "drive": {
+   "location": "car driver seat",
+   "props": [
+    "CarConcept + traffic cars"
+   ],
+   "ik_targets": [
+    "hands wheel 9-3",
+    "feet pedals",
+    "seated"
+   ],
+   "animation_source": "enter/exit/drive clips, wheel steering IK",
+   "needs_effect": "travel",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "club_dance": {
+   "location": "club floor",
+   "props": [
+    "DJ booth",
+    "lights"
+   ],
+   "ik_targets": [
+    "full body rhythm",
+    "hair lag"
+   ],
+   "animation_source": "dance clips per personality, beat sync",
+   "needs_effect": "fun+",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "sit": {
+   "location": "bench/chair",
+   "props": [
+    "bench"
+   ],
+   "ik_targets": [
+    "seated pelvis",
+    "feet floor"
+   ],
+   "animation_source": "sit/stand clips",
+   "needs_effect": "rest",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "walk_run": {
+   "location": "street navmesh",
+   "props": [],
+   "ik_targets": [
+    "foot IK ground sensing"
+   ],
+   "animation_source": "trio walk templates locked v34",
+   "needs_effect": "travel",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "shop_clothes": {
+   "location": "clothing store",
+   "props": [
+    "wardrobe mirror"
+   ],
+   "ik_targets": [
+    "try-on pose"
+   ],
+   "animation_source": "wardrobe swap UI slots above",
+   "needs_effect": "outfit",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "makeup_mirror": {
+   "location": "bathroom/studio",
+   "props": [
+    "mirror",
+    "brush"
+   ],
+   "ik_targets": [
+    "hand to face"
+   ],
+   "animation_source": "makeup apply partial",
+   "needs_effect": "look",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "hair_style": {
+   "location": "salon",
+   "props": [
+    "chair",
+    "mirror"
+   ],
+   "ik_targets": [
+    "head still"
+   ],
+   "animation_source": "hair swap exclusive",
+   "needs_effect": "look",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "swim": {
+   "location": "pool/beach",
+   "props": [
+    "water"
+   ],
+   "ik_targets": [
+    "full body"
+   ],
+   "animation_source": "swim clips, cloth wet material",
+   "needs_effect": "fun+",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "phone": {
+   "location": "anywhere",
+   "props": [
+    "phone"
+   ],
+   "ik_targets": [
+    "hand ear/screen",
+    "gaze"
+   ],
+   "animation_source": "phone partials",
+   "needs_effect": "social",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "workout": {
+   "location": "gym",
+   "props": [
+    "weights"
+   ],
+   "ik_targets": [
+    "hands grip",
+    "feet plant"
+   ],
+   "animation_source": "lift clips",
+   "needs_effect": "fitness",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "cook": {
+   "location": "kitchen",
+   "props": [
+    "pan",
+    "stove"
+   ],
+   "ik_targets": [
+    "hand pan",
+    "stir"
+   ],
+   "animation_source": "cook partials",
+   "needs_effect": "hunger+",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  },
+  "shower_bath": {
+   "location": "bathroom",
+   "props": [
+    "tub"
+   ],
+   "ik_targets": [
+    "seated/standing"
+   ],
+   "animation_source": "wash partials, hair wet",
+   "needs_effect": "hygiene+",
+   "blend": "idle<->action smootherstep, foot lock, facing=velocity"
+  }
+ },
+ "systems": {
+  "needs": [
+   "hunger",
+   "energy",
+   "hygiene",
+   "fun",
+   "social"
+  ],
+  "nav": "navmesh + RVO ped/prop avoidance v25",
+  "traffic": "car cruise/brake/accel/suspension/brake flare v15",
+  "collision": "exact-mesh self + prop capsules + foot IK sole-lock",
+  "camera": "front hemisphere faces readable, GTA-style follow",
+  "day_cycle": "HDRI sun, neon night signs v37"
+ },
+ "honest": "Action graph + slots wired as data; eat/sleep/drive/dance clips themselves not yet authored/rendered - next proof is one action scene (club dance or drive) full60."
+}
