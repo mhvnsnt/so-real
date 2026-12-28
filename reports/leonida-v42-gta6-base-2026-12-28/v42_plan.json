@@ -1,0 +1,1246 @@
+{
+ "seed": 20261228,
+ "layout_source": "standin_footprint_proof_only",
+ "buildings": [
+  {
+   "id": "standin footprint -78S",
+   "x": -70.65081280689876,
+   "y": -15.36203487659745,
+   "w": 14.698374386202481,
+   "d": 13.445150818700398,
+   "h": 24.491409907391095,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 24.49,
+   "sign": "HOTEL MAR",
+   "tint": [
+    0.55,
+    0.93,
+    0.96
+   ]
+  },
+  {
+   "id": "standin footprint -59S",
+   "x": -49.78898811937725,
+   "y": -17.916083684180116,
+   "w": 19.16289565154501,
+   "d": 12.120714163463555,
+   "h": 14.055677823412585,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 14.06,
+   "sign": "CLUB VIXEN",
+   "tint": [
+    0.74,
+    0.79,
+    1.0
+   ]
+  },
+  {
+   "id": "standin footprint -37S",
+   "x": -30.80093823526785,
+   "y": -16.0672396026961,
+   "w": 11.418832355791611,
+   "d": 15.012373736900717,
+   "h": 27.534316337648136,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 27.53,
+   "sign": "CAFE SOL",
+   "tint": [
+    0.9,
+    0.6,
+    0.95
+   ]
+  },
+  {
+   "id": "standin footprint -22S",
+   "x": -16.05170941862971,
+   "y": -17.369261062573404,
+   "w": 12.15465879054237,
+   "d": 12.189887157310508,
+   "h": 10.826934215187405,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 10.83,
+   "sign": "BAR AZUL",
+   "tint": [
+    0.99,
+    0.69,
+    0.83
+   ]
+  },
+  {
+   "id": "standin footprint -7S",
+   "x": 0.8382676029932563,
+   "y": -17.578300093294857,
+   "w": 14.942856281524081,
+   "d": 11.38765736501612,
+   "h": 30.964037636686612,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 30.96,
+   "sign": "TACOS",
+   "tint": [
+    0.99,
+    0.86,
+    0.65
+   ]
+  },
+  {
+   "id": "standin footprint +10S",
+   "x": 16.545174666200282,
+   "y": -15.37740988174977,
+   "w": 12.168060891278047,
+   "d": 13.80716222429521,
+   "h": 14.065829828038924,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 14.07,
+   "sign": "PIZZA",
+   "tint": [
+    0.91,
+    0.97,
+    0.64
+   ]
+  },
+  {
+   "id": "standin footprint +26S",
+   "x": 31.41727599215116,
+   "y": -17.685004987699788,
+   "w": 11.388618241747379,
+   "d": 11.782653680281392,
+   "h": 31.87947595566423,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 31.88,
+   "sign": "GYM",
+   "tint": [
+    0.76,
+    1.0,
+    0.82
+   ]
+  },
+  {
+   "id": "standin footprint +43S",
+   "x": 51.85275421218355,
+   "y": -16.112198992558625,
+   "w": 18.204232299686083,
+   "d": 14.560540273843854,
+   "h": 17.357989345495092,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 17.36,
+   "sign": "SALON",
+   "tint": [
+    0.57,
+    0.94,
+    0.95
+   ]
+  },
+  {
+   "id": "standin footprint +64S",
+   "x": 69.98846046679614,
+   "y": -17.33225938047426,
+   "w": 12.301572453585946,
+   "d": 12.325096652788936,
+   "h": 19.488301523969824,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 19.49,
+   "sign": "HOTEL MAR",
+   "tint": [
+    0.72,
+    0.81,
+    1.0
+   ]
+  },
+  {
+   "id": "standin footprint +79S",
+   "x": 86.64089134223863,
+   "y": -15.58001100512811,
+   "w": 15.056691292327187,
+   "d": 13.045030851411678,
+   "h": 36.64049580808477,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 36.64,
+   "sign": "CLUB VIXEN",
+   "tint": [
+    0.88,
+    0.62,
+    0.96
+   ]
+  },
+  {
+   "id": "standin footprint +98S",
+   "x": 107.87695152585619,
+   "y": -16.296437989919355,
+   "w": 19.18284438728857,
+   "d": 11.9812345363415,
+   "h": 32.60687238352209,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 32.61,
+   "sign": "CAFE SOL",
+   "tint": [
+    0.98,
+    0.67,
+    0.85
+   ]
+  },
+  {
+   "id": "standin footprint +121S",
+   "x": 130.20240752517242,
+   "y": -16.676468561398718,
+   "w": 19.17372260582809,
+   "d": 14.29116360075597,
+   "h": 16.513718227337883,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 16.51,
+   "sign": "BAR AZUL",
+   "tint": [
+    1.0,
+    0.85,
+    0.68
+   ]
+  },
+  {
+   "id": "standin footprint +144S",
+   "x": 150.5083337366303,
+   "y": -18.13144725631108,
+   "w": 12.554425315229203,
+   "d": 15.198941511942415,
+   "h": 16.854347579463514,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 16.85,
+   "sign": "TACOS",
+   "tint": [
+    0.92,
+    0.96,
+    0.62
+   ]
+  },
+  {
+   "id": "standin footprint +160S",
+   "x": 166.21681143390776,
+   "y": -16.272404653624616,
+   "w": 12.553608646680836,
+   "d": 12.248961661364433,
+   "h": 29.896769814728756,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 29.9,
+   "sign": "PIZZA",
+   "tint": [
+    0.78,
+    1.0,
+    0.8
+   ]
+  },
+  {
+   "id": "standin footprint +176S",
+   "x": 183.6389729695428,
+   "y": -17.96852827222473,
+   "w": 14.871905286673705,
+   "d": 11.537627884449003,
+   "h": 34.014502963261265,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 34.01,
+   "sign": "GYM",
+   "tint": [
+    0.6,
+    0.95,
+    0.94
+   ]
+  },
+  {
+   "id": "standin footprint +195S",
+   "x": 201.32585509650187,
+   "y": -17.111557961035736,
+   "w": 12.781502507222989,
+   "d": 15.148260440891232,
+   "h": 17.097813267266396,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 17.1,
+   "sign": "SALON",
+   "tint": [
+    0.7,
+    0.83,
+    1.0
+   ]
+  },
+  {
+   "id": "standin footprint +212S",
+   "x": 218.32702922449846,
+   "y": -16.137135668563367,
+   "w": 12.214537996581907,
+   "d": 12.816449819614894,
+   "h": 37.9896269527445,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 37.99,
+   "sign": "HOTEL MAR",
+   "tint": [
+    0.87,
+    0.65,
+    0.97
+   ]
+  },
+  {
+   "id": "standin footprint +230S",
+   "x": 236.43459883781327,
+   "y": -18.39301320975511,
+   "w": 12.37026283790236,
+   "d": 14.733480260324052,
+   "h": 27.916038042139242,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 27.92,
+   "sign": "CLUB VIXEN",
+   "tint": [
+    0.97,
+    0.65,
+    0.87
+   ]
+  },
+  {
+   "id": "standin footprint +245S",
+   "x": 254.93114949899987,
+   "y": -16.157004096287196,
+   "w": 19.406365837721708,
+   "d": 12.799404725666216,
+   "h": 33.84616437094451,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 33.85,
+   "sign": "CAFE SOL",
+   "tint": [
+    1.0,
+    0.83,
+    0.7
+   ]
+  },
+  {
+   "id": "standin footprint -78N",
+   "x": -69.54504542857394,
+   "y": 15.768971831831948,
+   "w": 16.909909142852108,
+   "d": 11.40043217207998,
+   "h": 28.168289792895873,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 28.17,
+   "sign": "BAR AZUL",
+   "tint": [
+    0.94,
+    0.95,
+    0.6
+   ]
+  },
+  {
+   "id": "standin footprint -58N",
+   "x": -50.835384948958506,
+   "y": 17.76219850232039,
+   "w": 13.858408262976415,
+   "d": 13.407448966210595,
+   "h": 15.167114621957325,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 15.17,
+   "sign": "TACOS",
+   "tint": [
+    0.8,
+    1.0,
+    0.78
+   ]
+  },
+  {
+   "id": "standin footprint -39N",
+   "x": -31.05010296944151,
+   "y": 17.627724298944162,
+   "w": 15.416465816269412,
+   "d": 14.487555217358175,
+   "h": 15.795708352009687,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 15.8,
+   "sign": "PIZZA",
+   "tint": [
+    0.62,
+    0.96,
+    0.93
+   ]
+  },
+  {
+   "id": "standin footprint -21N",
+   "x": -14.801856767595869,
+   "y": 18.817326010819166,
+   "w": 11.541570562810994,
+   "d": 11.51266775333943,
+   "h": 30.832573503993213,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 30.83,
+   "sign": "GYM",
+   "tint": [
+    0.68,
+    0.84,
+    1.0
+   ]
+  },
+  {
+   "id": "standin footprint -4N",
+   "x": 5.0721693171406095,
+   "y": 17.007587573881615,
+   "w": 17.79850018391562,
+   "d": 13.111514258551612,
+   "h": 12.6174946564445,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 12.62,
+   "sign": "SALON",
+   "tint": [
+    0.85,
+    0.67,
+    0.98
+   ]
+  },
+  {
+   "id": "standin footprint +17N",
+   "x": 22.95328344405421,
+   "y": 18.04520032632442,
+   "w": 11.847193647879331,
+   "d": 13.267563284104412,
+   "h": 24.699461518388823,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 24.7,
+   "sign": "HOTEL MAR",
+   "tint": [
+    0.96,
+    0.63,
+    0.88
+   ]
+  },
+  {
+   "id": "standin footprint +31N",
+   "x": 37.36169645725607,
+   "y": 15.228005034616976,
+   "w": 11.975223909188268,
+   "d": 11.02293549141698,
+   "h": 14.822274968366663,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 14.82,
+   "sign": "CLUB VIXEN",
+   "tint": [
+    1.0,
+    0.81,
+    0.72
+   ]
+  },
+  {
+   "id": "standin footprint +48N",
+   "x": 58.419259395801745,
+   "y": 15.38787549341284,
+   "w": 19.899131251865384,
+   "d": 13.071863752813503,
+   "h": 34.85272721887098,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 34.85,
+   "sign": "CAFE SOL",
+   "tint": [
+    0.95,
+    0.94,
+    0.58
+   ]
+  },
+  {
+   "id": "standin footprint +71N",
+   "x": 76.86415106396004,
+   "y": 16.71562411216176,
+   "w": 12.722944927286976,
+   "d": 14.865415697616829,
+   "h": 36.400249155211895,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 36.4,
+   "sign": "BAR AZUL",
+   "tint": [
+    0.82,
+    1.0,
+    0.77
+   ]
+  },
+  {
+   "id": "standin footprint +87N",
+   "x": 94.6048023567814,
+   "y": 15.086759275815812,
+   "w": 15.691376505323,
+   "d": 14.529462224580959,
+   "h": 37.660016979917096,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 37.66,
+   "sign": "TACOS",
+   "tint": [
+    0.64,
+    0.97,
+    0.91
+   ]
+  },
+  {
+   "id": "standin footprint +105N",
+   "x": 115.21177371852208,
+   "y": 17.23795646091475,
+   "w": 19.701729710325463,
+   "d": 12.246170282682801,
+   "h": 33.515451843670306,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 33.52,
+   "sign": "PIZZA",
+   "tint": [
+    0.66,
+    0.86,
+    0.99
+   ]
+  },
+  {
+   "id": "standin footprint +130N",
+   "x": 137.67306739572237,
+   "y": 17.190932568281934,
+   "w": 15.921659052812586,
+   "d": 12.767120964281293,
+   "h": 19.907410457867435,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 19.91,
+   "sign": "GYM",
+   "tint": [
+    0.83,
+    0.69,
+    0.99
+   ]
+  },
+  {
+   "id": "standin footprint +152N",
+   "x": 157.56713192147612,
+   "y": 15.60042480603377,
+   "w": 11.867719566138941,
+   "d": 13.41660615597006,
+   "h": 17.0051975737483,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 17.01,
+   "sign": "SALON",
+   "tint": [
+    0.96,
+    0.61,
+    0.9
+   ]
+  },
+  {
+   "id": "standin footprint +168N",
+   "x": 177.0504199106143,
+   "y": 18.318738655050723,
+   "w": 17.155980343708197,
+   "d": 11.582670930244367,
+   "h": 35.50209407657165,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 35.5,
+   "sign": "HOTEL MAR",
+   "tint": [
+    1.0,
+    0.79,
+    0.74
+   ]
+  },
+  {
+   "id": "standin footprint +190N",
+   "x": 196.70914076496732,
+   "y": 15.853153195463916,
+   "w": 12.704959898194378,
+   "d": 11.755734956208652,
+   "h": 20.968005514340405,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 20.97,
+   "sign": "CLUB VIXEN",
+   "tint": [
+    0.96,
+    0.93,
+    0.55
+   ]
+  },
+  {
+   "id": "standin footprint +207N",
+   "x": 215.05510254688278,
+   "y": 18.382714110322993,
+   "w": 15.850336738247517,
+   "d": 12.70000498584099,
+   "h": 22.16139257128111,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 22.16,
+   "sign": "CAFE SOL",
+   "tint": [
+    0.84,
+    1.0,
+    0.74
+   ]
+  },
+  {
+   "id": "standin footprint +228N",
+   "x": 238.00410664163147,
+   "y": 16.897859792861805,
+   "w": 19.77061542804277,
+   "d": 11.020800099519473,
+   "h": 35.543892606424706,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 35.54,
+   "sign": "BAR AZUL",
+   "tint": [
+    0.66,
+    0.98,
+    0.9
+   ]
+  },
+  {
+   "id": "standin footprint +250N",
+   "x": 258.4090791429716,
+   "y": 17.817360722881197,
+   "w": 16.442518447069187,
+   "d": 11.731709581640981,
+   "h": 32.169568077757965,
+   "ground_z": 0.0,
+   "source": "standin_footprint",
+   "base_z": -1.5,
+   "roof_z": 32.17,
+   "sign": "TACOS",
+   "tint": [
+    0.63,
+    0.88,
+    0.99
+   ]
+  }
+ ],
+ "horizon": [
+  {
+   "angle_deg": 0.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 34,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 6.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 71,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 12.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 38,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 19.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 75,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 25.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 42,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 32.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 79,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 38.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 46,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 45.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 83,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 51.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 50,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 57.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 87,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 64.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 54,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 70.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 91,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 77.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 58,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 83.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 95,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 90.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 62,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 96.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 99,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 102.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 66,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 109.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 103,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 115.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 70,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 122.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 37,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 128.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 74,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 135.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 41,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 141.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 78,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 147.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 45,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 154.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 82,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 160.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 49,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 167.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 86,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 173.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 53,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 180.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 90,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 186.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 57,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 192.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 94,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 199.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 61,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 205.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 98,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 212.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 65,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 218.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 102,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 225.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 69,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 231.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 36,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 237.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 73,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 244.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 40,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 250.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 77,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 257.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 44,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 263.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 81,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 270.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 48,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 276.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 85,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 282.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 52,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 289.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 89,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 295.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 56,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 302.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 93,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 308.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 60,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 315.0,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 97,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 321.4,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 64,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 327.9,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 101,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 334.3,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 68,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 340.7,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 35,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 347.1,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 72,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  },
+  {
+   "angle_deg": 353.6,
+   "radius": 460,
+   "w": 30,
+   "d": 24,
+   "h": 39,
+   "ground_z": 0.0,
+   "base_z": -1.5,
+   "source": "distance_silhouette"
+  }
+ ],
+ "districts_kept": [
+  "HOTEL MAR",
+  "CLUB VIXEN",
+  "CAFE SOL",
+  "BAR AZUL"
+ ],
+ "defaults": {
+  "buildings": "gta6_footprint_extrusion_reskin",
+  "signs": "owner_districts_neon",
+  "cars": "fringe_carconcept_clearcoat",
+  "sky": "ours_v33_hdri_glossy"
+ }
+}
