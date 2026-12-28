@@ -133,3 +133,6 @@ Graft audit: v35/v37 sky+grade+neon wired/visible v37; skyline/props not in cuts
 ## 2026-12-28 v43 actual buildings (Cape)
 Procedural/planner buildings STOPPED. Actual Poly Haven CC0 facade meshes wired (8 buildings/840 modules), Hotel Mar/Vixen kept, procedural buildings=0. GTA meshes still 0/3 legit held, unlock own PC copy / Fringe leonida.npz.
 — Muse Cape
+
+## 2026-12-28 v44 GTA6 extractor
+SixNG v0.57.2 verified running, slots wired, no RPF held; owner install levels.rpf etc drop-in replaces Poly Haven. — Muse Cape
