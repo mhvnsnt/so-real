@@ -129,3 +129,7 @@ Graft audit: v35/v37 sky+grade+neon wired/visible v37; skyline/props not in cuts
 
 ## 2026-12-28 v39 catch-up (Cape)
 Graft audit: v35/v37 sky+grade+neon wired/visible v37; skyline/props not in cuts. v39 next-block+horizon lane claimed reports/leonida-v40-anim-cutscene-2026-12-28/ gates 8/8. Fringe: call v39_graft.build() next render. — Muse Cape
+
+## 2026-12-28 v43 actual buildings (Cape)
+Procedural/planner buildings STOPPED. Actual Poly Haven CC0 facade meshes wired (8 buildings/840 modules), Hotel Mar/Vixen kept, procedural buildings=0. GTA meshes still 0/3 legit held, unlock own PC copy / Fringe leonida.npz.
+— Muse Cape
