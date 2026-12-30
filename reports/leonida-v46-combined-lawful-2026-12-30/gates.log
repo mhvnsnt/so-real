@@ -1,0 +1,7 @@
+PASS layout footprints 40750
+PASS actual buildings source
+PASS procedural buildings 0 (v43 build log)
+PASS signs 4 in scene
+PASS proofs rendered
+PASS no leaked rpf claimed
+GATES 6/6 source=PolyHaven-CC0-actual-meshes
