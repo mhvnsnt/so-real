@@ -1,0 +1,75 @@
+{
+ "vehicle": {
+  "x": 71.1,
+  "y": 33.5,
+  "speed": 22.0,
+  "travelled_m": 78.6
+ },
+ "self_collision_mm": {
+  "foreArmL-torso": 85.0,
+  "foreArmR-torso": 85.0,
+  "upperArmL-torso": 15.0,
+  "upperArmR-torso": 15.0,
+  "thighL-thighR": 20.0,
+  "shinL-shinR": 120.0,
+  "foreArmL-pelvis": 116.7,
+  "foreArmR-pelvis": 116.7
+ },
+ "self_collision_min_mm": 15.0,
+ "cloth": {
+  "offset_mm": 4.0,
+  "min_body_clearance_mm": 4.0,
+  "verts": 120
+ },
+ "hair": {
+  "strands": 24,
+  "shoulder_clearance_mm": 70.0
+ },
+ "ragdoll": {
+  "joints": 11,
+  "bones": 10,
+  "max_bone_error_mm": 0.0,
+  "min_z": 0.05
+ },
+ "world_collision": {
+  "proxies": 5,
+  "street_clear": [],
+  "building_hit": [
+   "building"
+  ],
+  "car_hit": [
+   "car"
+  ]
+ },
+ "animation": {
+  "clips": 14,
+  "sequence": [
+   "idle",
+   "walk",
+   "enter_car",
+   "drive_steer",
+   "exit_car",
+   "idle",
+   "eat",
+   "idle",
+   "dance",
+   "club_dance",
+   "idle",
+   "sleep",
+   "idle"
+  ],
+  "final": "idle"
+ },
+ "wardrobe": {
+  "swap_live": true,
+  "slots": [
+   "top",
+   "secondary_top",
+   "bra",
+   "bottom",
+   "hair",
+   "shoes"
+  ],
+  "cloth_reattach": "runtime +4mm frame-sync, no bake"
+ }
+}
