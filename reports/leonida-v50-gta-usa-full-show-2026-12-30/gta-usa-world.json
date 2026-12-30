@@ -1,0 +1,192 @@
+{
+ "scale": {
+  "leonida_land_km2": 86,
+  "leonida_land_sqmi": 33.2,
+  "leonida_land_sqft": 925696294,
+  "los_santos_land_km2": 49.7,
+  "los_santos_land_sqmi": 19.2,
+  "los_santos_land_sqft": 534966346,
+  "florida_land_km2": 138887,
+  "leonida_linear_scale_vs_florida": 0.0249,
+  "leonida_is_1_to": 40,
+  "real_miami_la_straight_mi": 2339,
+  "real_road_mi": 2733,
+  "gta_world_gap_straight_mi": 58.2,
+  "gta_world_road_mi": 68.0,
+  "drive_time_at_60mph_min": 68
+ },
+ "regions": [
+  {
+   "name": "Leonida / Vice City",
+   "anchor_mi": [
+    58.2,
+    0
+   ],
+   "size_km": [
+    10.9,
+    16
+   ],
+   "districts": [
+    "Vice City",
+    "Leonida Keys",
+    "Grassrivers",
+    "Port Gellhorn",
+    "Ambrosia",
+    "Mount Kalaga"
+   ],
+   "personal": [
+    "HOTEL MAR",
+    "CLUB VIXEN",
+    "CAFE SOL",
+    "BAR AZUL"
+   ]
+  },
+  {
+   "name": "Los Santos / Blaine County",
+   "anchor_mi": [
+    0,
+    0
+   ],
+   "size_km": [
+    7.3,
+    10.8
+   ],
+   "districts": [
+    "Los Santos",
+    "Blaine County",
+    "Mount Chiliad",
+    "Alamo Sea"
+   ]
+  },
+  {
+   "name": "Gulf / Texas corridor",
+   "anchor_mi": [
+    32.0,
+    -4
+   ],
+   "districts": [
+    "Highway towns",
+    "Rest stops",
+    "Motels"
+   ],
+   "note": "connector land so drive is travelable, LOD far tier"
+  }
+ ],
+ "lod": [
+  {
+   "tier": "hero",
+   "range_m": "0-300",
+   "detail": "combined-base: characters, clearcoat cars, neon, actual buildings 12m deep"
+  },
+  {
+   "tier": "district",
+   "range_m": "300-2000",
+   "detail": "actual modules, signs, traffic, peds"
+  },
+  {
+   "tier": "region",
+   "range_m": "2-15km",
+   "detail": "footprint extrusions, skyline, road graph"
+  },
+  {
+   "tier": "world",
+   "range_m": "15km+",
+   "detail": "terrain silhouettes, highway ribbon, fog"
+  }
+ ],
+ "episode": {
+  "title": "Episode structure v1",
+  "acts": [
+   {
+    "act": 1,
+    "scene": "Hotel Mar morning",
+    "chars": [
+     "Kiriko",
+     "Adri"
+    ],
+    "anim": [
+     "wake",
+     "walk",
+     "talk-gesture",
+     "door"
+    ],
+    "camera": "wide to close"
+   },
+   {
+    "act": 2,
+    "scene": "Club Vixen / Cafe Sol street",
+    "chars": [
+     "Megami",
+     "Flora"
+    ],
+    "anim": [
+     "walk-pair",
+     "wave",
+     "sit",
+     "eat"
+    ],
+    "camera": "tracking"
+   },
+   {
+    "act": 3,
+    "scene": "Drive Leonida to corridor",
+    "chars": [
+     "Kiriko"
+    ],
+    "anim": [
+     "enter-car",
+     "drive",
+     "steer"
+    ],
+    "camera": "chase + interior"
+   },
+   {
+    "act": 4,
+    "scene": "Texas corridor motel night",
+    "chars": [
+     "Adri",
+     "Dani"
+    ],
+    "anim": [
+     "park",
+     "walk",
+     "talk",
+     "sleep"
+    ],
+    "camera": "slow push"
+   },
+   {
+    "act": 5,
+    "scene": "Los Santos arrival",
+    "chars": [
+     "Kiriko",
+     "Adri",
+     "Megami"
+    ],
+    "anim": [
+     "drive",
+     "exit-car",
+     "group-walk"
+    ],
+    "camera": "aerial to street"
+   }
+  ]
+ },
+ "animations": [
+  "idle",
+  "walk",
+  "run",
+  "talk-gesture",
+  "wave",
+  "sit",
+  "eat",
+  "sleep",
+  "enter-car",
+  "drive",
+  "exit-car",
+  "dance",
+  "door",
+  "group-walk"
+ ],
+ "sources": "Community measured map sizes (PowerPyx/GTADB/Mapping Project), real Miami-LA distance; layout/catalogue held, own-copy extractor slots, CC0 buildings. No leaked files."
+}
