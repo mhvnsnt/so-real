@@ -1,0 +1,53 @@
+{
+ "stacks_with_cloth": [
+  {
+   "item": "cast/kiriko_wardrobe.json + KIRIKO_WARDROBE.md",
+   "type": "wardrobe registry",
+   "attach": "per-garment proxy + runtime sim"
+  },
+  {
+   "item": "Fringe v38 secondary top/bra swappable",
+   "type": "swappable garments",
+   "attach": "runtime sim, swap keeps proxy"
+  },
+  {
+   "item": "Megami GLB (work-v50 megami-dec/a2only)",
+   "type": "character mesh",
+   "attach": "body collision proxy source"
+  },
+  {
+   "item": "Adri hair collision v6 + DIALS_AND_CLOTH_TECHNIQUE",
+   "type": "hair/cloth technique",
+   "attach": "TinyNeDO hair slot"
+  },
+  {
+   "item": "Kiriko/Adri/Megami/Flora cast",
+   "type": "characters",
+   "attach": "universal attach per character"
+  },
+  {
+   "item": "v50 cloth-softbody.json",
+   "type": "config",
+   "attach": "extended by this lane"
+  }
+ ],
+ "not_cloth": [
+  "CarConcept.glb",
+  "covered_car",
+  "modular facades",
+  "island_tree"
+ ],
+ "universal_attach": {
+  "mode": "runtime_simulation_not_baked",
+  "offset_mm": 4.0,
+  "frame_sync": true,
+  "collision_proxy": "per-garment low-res proxy from body mesh, +4.0mm inflated",
+  "solvers": {
+   "portable": "TinyNeDO GPU cloth/hair",
+   "ue5": "MetaCloth/NeDO two-way soft tissue"
+  },
+  "fallback": "baked cache per approved fixed shot only, for render farm/repeat playback",
+  "bake_rule": "bake ONLY approved fixed models/shots; runtime default so wardrobe swaps, wind, movement stay live"
+ },
+ "answer_bake_vs_runtime": "Runtime simulation is the default and is NOT baked into the model. Baking freezes one movement into the mesh/cache and breaks swaps. Bake only after a shot/model is approved and fixed, as a render cache fallback. Attach stays live in the scene."
+}
