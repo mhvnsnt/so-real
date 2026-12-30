@@ -22,7 +22,7 @@ re-attach. Trio, cars and actual buildings remain the approved base.
 
 World: neon blade mirrored-text root cause fixed with explicit basis and
 offset along face normal so the readable front face is outermost on both
-sides; render eye-check recorded below. Actual modular buildings only,
+sides; render eye-check: BAR read correctly in one frame, distant blades still overlap and mirror in the final frame, so neon readability is NOT claimed verified. Actual modular buildings only,
 procedural 0, 2K PBR, HDRI sky and reflections kept, horizon blend kept,
 routes Leonida to Liberty City and Leonida to Los Santos kept.
 
