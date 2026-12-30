@@ -1,0 +1,3239 @@
+{
+ "version": "v56",
+ "scale": "1:40 GTA scale; real Interstate order/geography, distances scaled",
+ "mainland_attachment": {
+  "leonida_florida": "NOT floating: Keys causeway US-1 -> Vice City -> I-95 north + I-75 west + I-10 panhandle to Gulf states; peninsula landmass joins Georgia/Alabama at Jacksonville/Tallahassee/Pensacola",
+  "california": "NOT floating: I-5 coast San Diego-Los Santos-SF-Seattle, I-10 east to Phoenix/Texas/Gulf/Florida, I-15 to Vegas/Salt Lake, I-80 east to Chicago/NYC; Sierra/coast landmass continuous"
+ },
+ "towns": [
+  {
+   "name": "Vice City/Leonida",
+   "state": "FL",
+   "lat": 25.76,
+   "lon": -80.19,
+   "kind": "hero"
+  },
+  {
+   "name": "West Palm Beach",
+   "state": "FL",
+   "lat": 26.71,
+   "lon": -80.05,
+   "kind": "town"
+  },
+  {
+   "name": "Port St Lucie",
+   "state": "FL",
+   "lat": 27.27,
+   "lon": -80.36,
+   "kind": "town"
+  },
+  {
+   "name": "Orlando/Ambrosia",
+   "state": "FL",
+   "lat": 28.54,
+   "lon": -81.38,
+   "kind": "city"
+  },
+  {
+   "name": "Daytona",
+   "state": "FL",
+   "lat": 29.21,
+   "lon": -81.02,
+   "kind": "town"
+  },
+  {
+   "name": "Jacksonville",
+   "state": "FL",
+   "lat": 30.33,
+   "lon": -81.66,
+   "kind": "city"
+  },
+  {
+   "name": "Mount Kalaga/Tallahassee",
+   "state": "FL",
+   "lat": 30.44,
+   "lon": -84.28,
+   "kind": "city"
+  },
+  {
+   "name": "Port Gellhorn/Pensacola",
+   "state": "FL",
+   "lat": 30.42,
+   "lon": -87.22,
+   "kind": "city"
+  },
+  {
+   "name": "Tampa",
+   "state": "FL",
+   "lat": 27.95,
+   "lon": -82.46,
+   "kind": "city"
+  },
+  {
+   "name": "Fort Myers",
+   "state": "FL",
+   "lat": 26.64,
+   "lon": -81.87,
+   "kind": "town"
+  },
+  {
+   "name": "Naples",
+   "state": "FL",
+   "lat": 26.14,
+   "lon": -81.79,
+   "kind": "town"
+  },
+  {
+   "name": "Leonida Keys/Key West",
+   "state": "FL",
+   "lat": 24.56,
+   "lon": -81.78,
+   "kind": "town"
+  },
+  {
+   "name": "Savannah",
+   "state": "GA",
+   "lat": 32.08,
+   "lon": -81.09,
+   "kind": "city"
+  },
+  {
+   "name": "Atlanta",
+   "state": "GA",
+   "lat": 33.75,
+   "lon": -84.39,
+   "kind": "city"
+  },
+  {
+   "name": "Macon",
+   "state": "GA",
+   "lat": 32.84,
+   "lon": -83.63,
+   "kind": "town"
+  },
+  {
+   "name": "Charleston",
+   "state": "SC",
+   "lat": 32.78,
+   "lon": -79.93,
+   "kind": "city"
+  },
+  {
+   "name": "Charlotte",
+   "state": "NC",
+   "lat": 35.23,
+   "lon": -80.84,
+   "kind": "city"
+  },
+  {
+   "name": "Raleigh",
+   "state": "NC",
+   "lat": 35.78,
+   "lon": -78.64,
+   "kind": "city"
+  },
+  {
+   "name": "Richmond",
+   "state": "VA",
+   "lat": 37.54,
+   "lon": -77.44,
+   "kind": "city"
+  },
+  {
+   "name": "Capital City/DC",
+   "state": "DC",
+   "lat": 38.9,
+   "lon": -77.04,
+   "kind": "hero"
+  },
+  {
+   "name": "Baltimore/Stilwater-south",
+   "state": "MD",
+   "lat": 39.29,
+   "lon": -76.61,
+   "kind": "city"
+  },
+  {
+   "name": "Philadelphia",
+   "state": "PA",
+   "lat": 39.95,
+   "lon": -75.16,
+   "kind": "city"
+  },
+  {
+   "name": "Liberty City/NYC",
+   "state": "NY",
+   "lat": 40.71,
+   "lon": -74.01,
+   "kind": "hero"
+  },
+  {
+   "name": "Boston/Commonwealth",
+   "state": "MA",
+   "lat": 42.36,
+   "lon": -71.06,
+   "kind": "city"
+  },
+  {
+   "name": "Bullworth/Providence",
+   "state": "RI",
+   "lat": 41.82,
+   "lon": -71.41,
+   "kind": "town"
+  },
+  {
+   "name": "Portland ME",
+   "state": "ME",
+   "lat": 43.66,
+   "lon": -70.26,
+   "kind": "town"
+  },
+  {
+   "name": "Albany",
+   "state": "NY",
+   "lat": 42.65,
+   "lon": -73.76,
+   "kind": "city"
+  },
+  {
+   "name": "Buffalo",
+   "state": "NY",
+   "lat": 42.89,
+   "lon": -78.88,
+   "kind": "city"
+  },
+  {
+   "name": "Pittsburgh/Carcer",
+   "state": "PA",
+   "lat": 40.44,
+   "lon": -79.99,
+   "kind": "city"
+  },
+  {
+   "name": "Cleveland/Steelport",
+   "state": "OH",
+   "lat": 41.5,
+   "lon": -81.69,
+   "kind": "city"
+  },
+  {
+   "name": "Columbus",
+   "state": "OH",
+   "lat": 39.96,
+   "lon": -83.0,
+   "kind": "city"
+  },
+  {
+   "name": "Cincinnati",
+   "state": "OH",
+   "lat": 39.1,
+   "lon": -84.51,
+   "kind": "city"
+  },
+  {
+   "name": "Detroit/Stilwater",
+   "state": "MI",
+   "lat": 42.33,
+   "lon": -83.05,
+   "kind": "city"
+  },
+  {
+   "name": "Chicago",
+   "state": "IL",
+   "lat": 41.88,
+   "lon": -87.63,
+   "kind": "hero"
+  },
+  {
+   "name": "Milwaukee",
+   "state": "WI",
+   "lat": 43.04,
+   "lon": -87.91,
+   "kind": "city"
+  },
+  {
+   "name": "Minneapolis",
+   "state": "MN",
+   "lat": 44.98,
+   "lon": -93.27,
+   "kind": "city"
+  },
+  {
+   "name": "Fargo/North Yankton",
+   "state": "ND",
+   "lat": 46.88,
+   "lon": -96.79,
+   "kind": "town"
+  },
+  {
+   "name": "Sioux Falls",
+   "state": "SD",
+   "lat": 43.55,
+   "lon": -96.73,
+   "kind": "town"
+  },
+  {
+   "name": "Omaha",
+   "state": "NE",
+   "lat": 41.26,
+   "lon": -95.93,
+   "kind": "city"
+  },
+  {
+   "name": "Des Moines",
+   "state": "IA",
+   "lat": 41.59,
+   "lon": -93.62,
+   "kind": "city"
+  },
+  {
+   "name": "Kansas City",
+   "state": "MO",
+   "lat": 39.1,
+   "lon": -94.58,
+   "kind": "city"
+  },
+  {
+   "name": "St Louis",
+   "state": "MO",
+   "lat": 38.63,
+   "lon": -90.2,
+   "kind": "city"
+  },
+  {
+   "name": "Indianapolis",
+   "state": "IN",
+   "lat": 39.77,
+   "lon": -86.16,
+   "kind": "city"
+  },
+  {
+   "name": "Louisville",
+   "state": "KY",
+   "lat": 38.25,
+   "lon": -85.76,
+   "kind": "city"
+  },
+  {
+   "name": "Nashville",
+   "state": "TN",
+   "lat": 36.16,
+   "lon": -86.78,
+   "kind": "city"
+  },
+  {
+   "name": "Memphis",
+   "state": "TN",
+   "lat": 35.15,
+   "lon": -90.05,
+   "kind": "city"
+  },
+  {
+   "name": "Little Rock",
+   "state": "AR",
+   "lat": 34.75,
+   "lon": -92.29,
+   "kind": "city"
+  },
+  {
+   "name": "New Bordeaux/New Orleans",
+   "state": "LA",
+   "lat": 29.95,
+   "lon": -90.07,
+   "kind": "hero"
+  },
+  {
+   "name": "Baton Rouge",
+   "state": "LA",
+   "lat": 30.45,
+   "lon": -91.15,
+   "kind": "city"
+  },
+  {
+   "name": "Mobile",
+   "state": "AL",
+   "lat": 30.69,
+   "lon": -88.04,
+   "kind": "town"
+  },
+  {
+   "name": "Birmingham",
+   "state": "AL",
+   "lat": 33.52,
+   "lon": -86.8,
+   "kind": "city"
+  },
+  {
+   "name": "Jackson MS",
+   "state": "MS",
+   "lat": 32.3,
+   "lon": -90.18,
+   "kind": "city"
+  },
+  {
+   "name": "Houston",
+   "state": "TX",
+   "lat": 29.76,
+   "lon": -95.37,
+   "kind": "city"
+  },
+  {
+   "name": "San Antonio",
+   "state": "TX",
+   "lat": 29.42,
+   "lon": -98.49,
+   "kind": "city"
+  },
+  {
+   "name": "Austin",
+   "state": "TX",
+   "lat": 30.27,
+   "lon": -97.74,
+   "kind": "city"
+  },
+  {
+   "name": "Dallas-Fort Worth",
+   "state": "TX",
+   "lat": 32.78,
+   "lon": -96.8,
+   "kind": "city"
+  },
+  {
+   "name": "Oklahoma City",
+   "state": "OK",
+   "lat": 35.47,
+   "lon": -97.52,
+   "kind": "city"
+  },
+  {
+   "name": "Tulsa",
+   "state": "OK",
+   "lat": 36.15,
+   "lon": -95.99,
+   "kind": "city"
+  },
+  {
+   "name": "Wichita",
+   "state": "KS",
+   "lat": 37.69,
+   "lon": -97.34,
+   "kind": "city"
+  },
+  {
+   "name": "Denver/Colorado",
+   "state": "CO",
+   "lat": 39.74,
+   "lon": -104.99,
+   "kind": "city"
+  },
+  {
+   "name": "Albuquerque/Santo Ileso",
+   "state": "NM",
+   "lat": 35.08,
+   "lon": -106.65,
+   "kind": "city"
+  },
+  {
+   "name": "El Paso",
+   "state": "TX",
+   "lat": 31.76,
+   "lon": -106.49,
+   "kind": "city"
+  },
+  {
+   "name": "Tucson",
+   "state": "AZ",
+   "lat": 32.22,
+   "lon": -110.97,
+   "kind": "city"
+  },
+  {
+   "name": "Phoenix",
+   "state": "AZ",
+   "lat": 33.45,
+   "lon": -112.07,
+   "kind": "city"
+  },
+  {
+   "name": "Las Venturas/Las Vegas",
+   "state": "NV",
+   "lat": 36.17,
+   "lon": -115.14,
+   "kind": "hero"
+  },
+  {
+   "name": "Los Santos/Los Angeles",
+   "state": "CA",
+   "lat": 34.05,
+   "lon": -118.24,
+   "kind": "hero"
+  },
+  {
+   "name": "San Diego",
+   "state": "CA",
+   "lat": 32.72,
+   "lon": -117.16,
+   "kind": "city"
+  },
+  {
+   "name": "Fresno",
+   "state": "CA",
+   "lat": 36.74,
+   "lon": -119.79,
+   "kind": "city"
+  },
+  {
+   "name": "San Fierro/SF Bay",
+   "state": "CA",
+   "lat": 37.77,
+   "lon": -122.42,
+   "kind": "hero"
+  },
+  {
+   "name": "Sacramento",
+   "state": "CA",
+   "lat": 38.58,
+   "lon": -121.49,
+   "kind": "city"
+  },
+  {
+   "name": "Reno",
+   "state": "NV",
+   "lat": 39.53,
+   "lon": -119.81,
+   "kind": "city"
+  },
+  {
+   "name": "Salt Lake City",
+   "state": "UT",
+   "lat": 40.76,
+   "lon": -111.89,
+   "kind": "city"
+  },
+  {
+   "name": "Boise",
+   "state": "ID",
+   "lat": 43.62,
+   "lon": -116.21,
+   "kind": "city"
+  },
+  {
+   "name": "Portland OR",
+   "state": "OR",
+   "lat": 45.52,
+   "lon": -122.68,
+   "kind": "city"
+  },
+  {
+   "name": "Seattle",
+   "state": "WA",
+   "lat": 47.61,
+   "lon": -122.33,
+   "kind": "hero"
+  },
+  {
+   "name": "Spokane",
+   "state": "WA",
+   "lat": 47.66,
+   "lon": -117.43,
+   "kind": "city"
+  },
+  {
+   "name": "Hope County/Missoula",
+   "state": "MT",
+   "lat": 46.87,
+   "lon": -113.99,
+   "kind": "town"
+  },
+  {
+   "name": "Billings",
+   "state": "MT",
+   "lat": 45.78,
+   "lon": -108.5,
+   "kind": "city"
+  },
+  {
+   "name": "Cheyenne",
+   "state": "WY",
+   "lat": 41.14,
+   "lon": -104.82,
+   "kind": "town"
+  },
+  {
+   "name": "Rapid City",
+   "state": "SD",
+   "lat": 44.08,
+   "lon": -103.23,
+   "kind": "town"
+  },
+  {
+   "name": "Anchorage",
+   "state": "AK",
+   "lat": 61.22,
+   "lon": -149.9,
+   "kind": "city"
+  },
+  {
+   "name": "Honolulu/Oahu",
+   "state": "HI",
+   "lat": 21.31,
+   "lon": -157.86,
+   "kind": "city"
+  }
+ ],
+ "routes": [
+  {
+   "route": "I-95 East Coast",
+   "waypoints": [
+    "Leonida Keys/Key West",
+    "Vice City/Leonida",
+    "West Palm Beach",
+    "Port St Lucie",
+    "Daytona",
+    "Jacksonville",
+    "Savannah",
+    "Charleston",
+    "Raleigh",
+    "Richmond",
+    "Capital City/DC",
+    "Baltimore/Stilwater-south",
+    "Philadelphia",
+    "Liberty City/NYC",
+    "Bullworth/Providence",
+    "Boston/Commonwealth",
+    "Portland ME"
+   ],
+   "legs": [
+    {
+     "from": "Leonida Keys/Key West",
+     "to": "Vice City/Leonida",
+     "real_miles": 129.5,
+     "gta_miles_1_40": 3.24,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Vice City/Leonida",
+     "to": "West Palm Beach",
+     "real_miles": 66.2,
+     "gta_miles_1_40": 1.66,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "West Palm Beach",
+     "to": "Port St Lucie",
+     "real_miles": 43.1,
+     "gta_miles_1_40": 1.08,
+     "drive_min_60mph": 1
+    },
+    {
+     "from": "Port St Lucie",
+     "to": "Daytona",
+     "real_miles": 139.9,
+     "gta_miles_1_40": 3.5,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Daytona",
+     "to": "Jacksonville",
+     "real_miles": 86.4,
+     "gta_miles_1_40": 2.16,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Jacksonville",
+     "to": "Savannah",
+     "real_miles": 125.5,
+     "gta_miles_1_40": 3.14,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Savannah",
+     "to": "Charleston",
+     "real_miles": 83.2,
+     "gta_miles_1_40": 2.08,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Charleston",
+     "to": "Raleigh",
+     "real_miles": 220.0,
+     "gta_miles_1_40": 5.5,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Raleigh",
+     "to": "Richmond",
+     "real_miles": 138.6,
+     "gta_miles_1_40": 3.47,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Richmond",
+     "to": "Capital City/DC",
+     "real_miles": 96.4,
+     "gta_miles_1_40": 2.41,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Capital City/DC",
+     "to": "Baltimore/Stilwater-south",
+     "real_miles": 35.5,
+     "gta_miles_1_40": 0.89,
+     "drive_min_60mph": 1
+    },
+    {
+     "from": "Baltimore/Stilwater-south",
+     "to": "Philadelphia",
+     "real_miles": 89.6,
+     "gta_miles_1_40": 2.24,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Philadelphia",
+     "to": "Liberty City/NYC",
+     "real_miles": 80.2,
+     "gta_miles_1_40": 2.0,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Liberty City/NYC",
+     "to": "Bullworth/Providence",
+     "real_miles": 155.3,
+     "gta_miles_1_40": 3.88,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Bullworth/Providence",
+     "to": "Boston/Commonwealth",
+     "real_miles": 41.4,
+     "gta_miles_1_40": 1.04,
+     "drive_min_60mph": 1
+    },
+    {
+     "from": "Boston/Commonwealth",
+     "to": "Portland ME",
+     "real_miles": 98.5,
+     "gta_miles_1_40": 2.46,
+     "drive_min_60mph": 2
+    }
+   ],
+   "total_real_miles": 1629.3,
+   "total_gta_miles": 40.8
+  },
+  {
+   "route": "I-75 Florida-Midwest",
+   "waypoints": [
+    "Naples",
+    "Fort Myers",
+    "Tampa",
+    "Orlando/Ambrosia",
+    "Jacksonville",
+    "Macon",
+    "Atlanta",
+    "Cincinnati",
+    "Detroit/Stilwater"
+   ],
+   "legs": [
+    {
+     "from": "Naples",
+     "to": "Fort Myers",
+     "real_miles": 34.9,
+     "gta_miles_1_40": 0.87,
+     "drive_min_60mph": 1
+    },
+    {
+     "from": "Fort Myers",
+     "to": "Tampa",
+     "real_miles": 97.5,
+     "gta_miles_1_40": 2.44,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Tampa",
+     "to": "Orlando/Ambrosia",
+     "real_miles": 77.4,
+     "gta_miles_1_40": 1.93,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Orlando/Ambrosia",
+     "to": "Jacksonville",
+     "real_miles": 124.8,
+     "gta_miles_1_40": 3.12,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Jacksonville",
+     "to": "Macon",
+     "real_miles": 208.6,
+     "gta_miles_1_40": 5.22,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Macon",
+     "to": "Atlanta",
+     "real_miles": 76.7,
+     "gta_miles_1_40": 1.92,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Atlanta",
+     "to": "Cincinnati",
+     "real_miles": 369.7,
+     "gta_miles_1_40": 9.24,
+     "drive_min_60mph": 9
+    },
+    {
+     "from": "Cincinnati",
+     "to": "Detroit/Stilwater",
+     "real_miles": 235.9,
+     "gta_miles_1_40": 5.9,
+     "drive_min_60mph": 6
+    }
+   ],
+   "total_real_miles": 1225.5,
+   "total_gta_miles": 30.6
+  },
+  {
+   "route": "I-10 Gulf Coast",
+   "waypoints": [
+    "Jacksonville",
+    "Mount Kalaga/Tallahassee",
+    "Port Gellhorn/Pensacola",
+    "Mobile",
+    "New Bordeaux/New Orleans",
+    "Baton Rouge",
+    "Houston",
+    "San Antonio",
+    "El Paso",
+    "Tucson",
+    "Phoenix",
+    "Los Santos/Los Angeles"
+   ],
+   "legs": [
+    {
+     "from": "Jacksonville",
+     "to": "Mount Kalaga/Tallahassee",
+     "real_miles": 156.4,
+     "gta_miles_1_40": 3.91,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Mount Kalaga/Tallahassee",
+     "to": "Port Gellhorn/Pensacola",
+     "real_miles": 175.2,
+     "gta_miles_1_40": 4.38,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Port Gellhorn/Pensacola",
+     "to": "Mobile",
+     "real_miles": 52.2,
+     "gta_miles_1_40": 1.31,
+     "drive_min_60mph": 1
+    },
+    {
+     "from": "Mobile",
+     "to": "New Bordeaux/New Orleans",
+     "real_miles": 131.4,
+     "gta_miles_1_40": 3.29,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "New Bordeaux/New Orleans",
+     "to": "Baton Rouge",
+     "real_miles": 73.2,
+     "gta_miles_1_40": 1.83,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Baton Rouge",
+     "to": "Houston",
+     "real_miles": 256.7,
+     "gta_miles_1_40": 6.42,
+     "drive_min_60mph": 6
+    },
+    {
+     "from": "Houston",
+     "to": "San Antonio",
+     "real_miles": 188.9,
+     "gta_miles_1_40": 4.72,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "San Antonio",
+     "to": "El Paso",
+     "real_miles": 502.4,
+     "gta_miles_1_40": 12.56,
+     "drive_min_60mph": 13
+    },
+    {
+     "from": "El Paso",
+     "to": "Tucson",
+     "real_miles": 264.4,
+     "gta_miles_1_40": 6.61,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Tucson",
+     "to": "Phoenix",
+     "real_miles": 106.3,
+     "gta_miles_1_40": 2.66,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Phoenix",
+     "to": "Los Santos/Los Angeles",
+     "real_miles": 356.8,
+     "gta_miles_1_40": 8.92,
+     "drive_min_60mph": 9
+    }
+   ],
+   "total_real_miles": 2263.9,
+   "total_gta_miles": 56.6
+  },
+  {
+   "route": "I-4 Central Florida",
+   "waypoints": [
+    "Tampa",
+    "Orlando/Ambrosia",
+    "Daytona"
+   ],
+   "legs": [
+    {
+     "from": "Tampa",
+     "to": "Orlando/Ambrosia",
+     "real_miles": 77.4,
+     "gta_miles_1_40": 1.93,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Orlando/Ambrosia",
+     "to": "Daytona",
+     "real_miles": 51.2,
+     "gta_miles_1_40": 1.28,
+     "drive_min_60mph": 1
+    }
+   ],
+   "total_real_miles": 128.6,
+   "total_gta_miles": 3.2
+  },
+  {
+   "route": "I-20 South",
+   "waypoints": [
+    "Atlanta",
+    "Birmingham",
+    "Jackson MS",
+    "Dallas-Fort Worth",
+    "El Paso"
+   ],
+   "legs": [
+    {
+     "from": "Atlanta",
+     "to": "Birmingham",
+     "real_miles": 139.6,
+     "gta_miles_1_40": 3.49,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Birmingham",
+     "to": "Jackson MS",
+     "real_miles": 213.4,
+     "gta_miles_1_40": 5.34,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Jackson MS",
+     "to": "Dallas-Fort Worth",
+     "real_miles": 387.0,
+     "gta_miles_1_40": 9.67,
+     "drive_min_60mph": 10
+    },
+    {
+     "from": "Dallas-Fort Worth",
+     "to": "El Paso",
+     "real_miles": 570.3,
+     "gta_miles_1_40": 14.26,
+     "drive_min_60mph": 14
+    }
+   ],
+   "total_real_miles": 1310.3,
+   "total_gta_miles": 32.8
+  },
+  {
+   "route": "I-40 Mid-South",
+   "waypoints": [
+    "Raleigh",
+    "Charlotte",
+    "Nashville",
+    "Memphis",
+    "Little Rock",
+    "Oklahoma City",
+    "Albuquerque/Santo Ileso",
+    "Phoenix",
+    "Las Venturas/Las Vegas",
+    "Los Santos/Los Angeles"
+   ],
+   "legs": [
+    {
+     "from": "Raleigh",
+     "to": "Charlotte",
+     "real_miles": 129.5,
+     "gta_miles_1_40": 3.24,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Charlotte",
+     "to": "Nashville",
+     "real_miles": 339.4,
+     "gta_miles_1_40": 8.49,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Nashville",
+     "to": "Memphis",
+     "real_miles": 196.4,
+     "gta_miles_1_40": 4.91,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Memphis",
+     "to": "Little Rock",
+     "real_miles": 129.8,
+     "gta_miles_1_40": 3.25,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Little Rock",
+     "to": "Oklahoma City",
+     "real_miles": 299.7,
+     "gta_miles_1_40": 7.49,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Oklahoma City",
+     "to": "Albuquerque/Santo Ileso",
+     "real_miles": 515.5,
+     "gta_miles_1_40": 12.89,
+     "drive_min_60mph": 13
+    },
+    {
+     "from": "Albuquerque/Santo Ileso",
+     "to": "Phoenix",
+     "real_miles": 329.3,
+     "gta_miles_1_40": 8.23,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Phoenix",
+     "to": "Las Venturas/Las Vegas",
+     "real_miles": 256.2,
+     "gta_miles_1_40": 6.41,
+     "drive_min_60mph": 6
+    },
+    {
+     "from": "Las Venturas/Las Vegas",
+     "to": "Los Santos/Los Angeles",
+     "real_miles": 228.4,
+     "gta_miles_1_40": 5.71,
+     "drive_min_60mph": 6
+    }
+   ],
+   "total_real_miles": 2424.2,
+   "total_gta_miles": 60.6
+  },
+  {
+   "route": "I-85 Southeast",
+   "waypoints": [
+    "Atlanta",
+    "Charlotte",
+    "Raleigh",
+    "Richmond"
+   ],
+   "legs": [
+    {
+     "from": "Atlanta",
+     "to": "Charlotte",
+     "real_miles": 226.5,
+     "gta_miles_1_40": 5.66,
+     "drive_min_60mph": 6
+    },
+    {
+     "from": "Charlotte",
+     "to": "Raleigh",
+     "real_miles": 129.5,
+     "gta_miles_1_40": 3.24,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Raleigh",
+     "to": "Richmond",
+     "real_miles": 138.6,
+     "gta_miles_1_40": 3.47,
+     "drive_min_60mph": 3
+    }
+   ],
+   "total_real_miles": 494.6,
+   "total_gta_miles": 12.4
+  },
+  {
+   "route": "I-65 Heartland",
+   "waypoints": [
+    "Mobile",
+    "Birmingham",
+    "Nashville",
+    "Louisville",
+    "Indianapolis",
+    "Chicago"
+   ],
+   "legs": [
+    {
+     "from": "Mobile",
+     "to": "Birmingham",
+     "real_miles": 208.6,
+     "gta_miles_1_40": 5.21,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Birmingham",
+     "to": "Nashville",
+     "real_miles": 182.4,
+     "gta_miles_1_40": 4.56,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Nashville",
+     "to": "Louisville",
+     "real_miles": 154.9,
+     "gta_miles_1_40": 3.87,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Louisville",
+     "to": "Indianapolis",
+     "real_miles": 107.2,
+     "gta_miles_1_40": 2.68,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Indianapolis",
+     "to": "Chicago",
+     "real_miles": 164.8,
+     "gta_miles_1_40": 4.12,
+     "drive_min_60mph": 4
+    }
+   ],
+   "total_real_miles": 817.9,
+   "total_gta_miles": 20.4
+  },
+  {
+   "route": "I-55 Mississippi",
+   "waypoints": [
+    "New Bordeaux/New Orleans",
+    "Jackson MS",
+    "Memphis",
+    "St Louis",
+    "Chicago"
+   ],
+   "legs": [
+    {
+     "from": "New Bordeaux/New Orleans",
+     "to": "Jackson MS",
+     "real_miles": 162.5,
+     "gta_miles_1_40": 4.06,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Jackson MS",
+     "to": "Memphis",
+     "real_miles": 197.1,
+     "gta_miles_1_40": 4.93,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Memphis",
+     "to": "St Louis",
+     "real_miles": 240.6,
+     "gta_miles_1_40": 6.02,
+     "drive_min_60mph": 6
+    },
+    {
+     "from": "St Louis",
+     "to": "Chicago",
+     "real_miles": 262.3,
+     "gta_miles_1_40": 6.56,
+     "drive_min_60mph": 7
+    }
+   ],
+   "total_real_miles": 862.5,
+   "total_gta_miles": 21.6
+  },
+  {
+   "route": "I-35 Texas-Midwest",
+   "waypoints": [
+    "San Antonio",
+    "Austin",
+    "Dallas-Fort Worth",
+    "Oklahoma City",
+    "Wichita",
+    "Kansas City",
+    "Des Moines",
+    "Minneapolis"
+   ],
+   "legs": [
+    {
+     "from": "San Antonio",
+     "to": "Austin",
+     "real_miles": 74.0,
+     "gta_miles_1_40": 1.85,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Austin",
+     "to": "Dallas-Fort Worth",
+     "real_miles": 182.1,
+     "gta_miles_1_40": 4.55,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Dallas-Fort Worth",
+     "to": "Oklahoma City",
+     "real_miles": 190.4,
+     "gta_miles_1_40": 4.76,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Oklahoma City",
+     "to": "Wichita",
+     "real_miles": 153.7,
+     "gta_miles_1_40": 3.84,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Wichita",
+     "to": "Kansas City",
+     "real_miles": 178.4,
+     "gta_miles_1_40": 4.46,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Kansas City",
+     "to": "Des Moines",
+     "real_miles": 179.3,
+     "gta_miles_1_40": 4.48,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Des Moines",
+     "to": "Minneapolis",
+     "real_miles": 234.9,
+     "gta_miles_1_40": 5.87,
+     "drive_min_60mph": 6
+    }
+   ],
+   "total_real_miles": 1192.8,
+   "total_gta_miles": 29.8
+  },
+  {
+   "route": "I-70 Cross-Country",
+   "waypoints": [
+    "Baltimore/Stilwater-south",
+    "Pittsburgh/Carcer",
+    "Columbus",
+    "Indianapolis",
+    "St Louis",
+    "Kansas City",
+    "Denver/Colorado",
+    "Salt Lake City"
+   ],
+   "legs": [
+    {
+     "from": "Baltimore/Stilwater-south",
+     "to": "Pittsburgh/Carcer",
+     "real_miles": 196.1,
+     "gta_miles_1_40": 4.9,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Pittsburgh/Carcer",
+     "to": "Columbus",
+     "real_miles": 162.3,
+     "gta_miles_1_40": 4.06,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Columbus",
+     "to": "Indianapolis",
+     "real_miles": 168.1,
+     "gta_miles_1_40": 4.2,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Indianapolis",
+     "to": "St Louis",
+     "real_miles": 230.2,
+     "gta_miles_1_40": 5.75,
+     "drive_min_60mph": 6
+    },
+    {
+     "from": "St Louis",
+     "to": "Kansas City",
+     "real_miles": 237.9,
+     "gta_miles_1_40": 5.95,
+     "drive_min_60mph": 6
+    },
+    {
+     "from": "Kansas City",
+     "to": "Denver/Colorado",
+     "real_miles": 557.1,
+     "gta_miles_1_40": 13.93,
+     "drive_min_60mph": 14
+    },
+    {
+     "from": "Denver/Colorado",
+     "to": "Salt Lake City",
+     "real_miles": 370.5,
+     "gta_miles_1_40": 9.26,
+     "drive_min_60mph": 9
+    }
+   ],
+   "total_real_miles": 1922.2,
+   "total_gta_miles": 48.0
+  },
+  {
+   "route": "I-80 Northern Tier",
+   "waypoints": [
+    "Liberty City/NYC",
+    "Cleveland/Steelport",
+    "Chicago",
+    "Des Moines",
+    "Omaha",
+    "Cheyenne",
+    "Salt Lake City",
+    "Reno",
+    "Sacramento",
+    "San Fierro/SF Bay"
+   ],
+   "legs": [
+    {
+     "from": "Liberty City/NYC",
+     "to": "Cleveland/Steelport",
+     "real_miles": 403.4,
+     "gta_miles_1_40": 10.09,
+     "drive_min_60mph": 10
+    },
+    {
+     "from": "Cleveland/Steelport",
+     "to": "Chicago",
+     "real_miles": 307.6,
+     "gta_miles_1_40": 7.69,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Chicago",
+     "to": "Des Moines",
+     "real_miles": 309.4,
+     "gta_miles_1_40": 7.74,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Des Moines",
+     "to": "Omaha",
+     "real_miles": 121.8,
+     "gta_miles_1_40": 3.05,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Omaha",
+     "to": "Cheyenne",
+     "real_miles": 462.1,
+     "gta_miles_1_40": 11.55,
+     "drive_min_60mph": 12
+    },
+    {
+     "from": "Cheyenne",
+     "to": "Salt Lake City",
+     "real_miles": 369.8,
+     "gta_miles_1_40": 9.25,
+     "drive_min_60mph": 9
+    },
+    {
+     "from": "Salt Lake City",
+     "to": "Reno",
+     "real_miles": 426.7,
+     "gta_miles_1_40": 10.67,
+     "drive_min_60mph": 11
+    },
+    {
+     "from": "Reno",
+     "to": "Sacramento",
+     "real_miles": 111.5,
+     "gta_miles_1_40": 2.79,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Sacramento",
+     "to": "San Fierro/SF Bay",
+     "real_miles": 75.4,
+     "gta_miles_1_40": 1.88,
+     "drive_min_60mph": 2
+    }
+   ],
+   "total_real_miles": 2587.7,
+   "total_gta_miles": 64.7
+  },
+  {
+   "route": "I-90 Northern Border",
+   "waypoints": [
+    "Boston/Commonwealth",
+    "Albany",
+    "Buffalo",
+    "Cleveland/Steelport",
+    "Chicago",
+    "Milwaukee",
+    "Minneapolis",
+    "Sioux Falls",
+    "Rapid City",
+    "Billings",
+    "Hope County/Missoula",
+    "Spokane",
+    "Seattle"
+   ],
+   "legs": [
+    {
+     "from": "Boston/Commonwealth",
+     "to": "Albany",
+     "real_miles": 139.0,
+     "gta_miles_1_40": 3.47,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Albany",
+     "to": "Buffalo",
+     "real_miles": 260.2,
+     "gta_miles_1_40": 6.5,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Buffalo",
+     "to": "Cleveland/Steelport",
+     "real_miles": 173.0,
+     "gta_miles_1_40": 4.32,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Cleveland/Steelport",
+     "to": "Chicago",
+     "real_miles": 307.6,
+     "gta_miles_1_40": 7.69,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Chicago",
+     "to": "Milwaukee",
+     "real_miles": 81.4,
+     "gta_miles_1_40": 2.04,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Milwaukee",
+     "to": "Minneapolis",
+     "real_miles": 298.1,
+     "gta_miles_1_40": 7.45,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Minneapolis",
+     "to": "Sioux Falls",
+     "real_miles": 197.6,
+     "gta_miles_1_40": 4.94,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Sioux Falls",
+     "to": "Rapid City",
+     "real_miles": 326.1,
+     "gta_miles_1_40": 8.15,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Rapid City",
+     "to": "Billings",
+     "real_miles": 283.2,
+     "gta_miles_1_40": 7.08,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Billings",
+     "to": "Hope County/Missoula",
+     "real_miles": 272.5,
+     "gta_miles_1_40": 6.81,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Hope County/Missoula",
+     "to": "Spokane",
+     "real_miles": 170.3,
+     "gta_miles_1_40": 4.26,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Spokane",
+     "to": "Seattle",
+     "real_miles": 228.1,
+     "gta_miles_1_40": 5.7,
+     "drive_min_60mph": 6
+    }
+   ],
+   "total_real_miles": 2737.1,
+   "total_gta_miles": 68.4
+  },
+  {
+   "route": "I-94 Upper Midwest",
+   "waypoints": [
+    "Chicago",
+    "Milwaukee",
+    "Minneapolis",
+    "Fargo/North Yankton",
+    "Billings"
+   ],
+   "legs": [
+    {
+     "from": "Chicago",
+     "to": "Milwaukee",
+     "real_miles": 81.4,
+     "gta_miles_1_40": 2.04,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Milwaukee",
+     "to": "Minneapolis",
+     "real_miles": 298.1,
+     "gta_miles_1_40": 7.45,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Minneapolis",
+     "to": "Fargo/North Yankton",
+     "real_miles": 214.1,
+     "gta_miles_1_40": 5.35,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Fargo/North Yankton",
+     "to": "Billings",
+     "real_miles": 563.3,
+     "gta_miles_1_40": 14.08,
+     "drive_min_60mph": 14
+    }
+   ],
+   "total_real_miles": 1156.9,
+   "total_gta_miles": 28.9
+  },
+  {
+   "route": "I-5 West Coast",
+   "waypoints": [
+    "San Diego",
+    "Los Santos/Los Angeles",
+    "Fresno",
+    "San Fierro/SF Bay",
+    "Sacramento",
+    "Portland OR",
+    "Seattle"
+   ],
+   "legs": [
+    {
+     "from": "San Diego",
+     "to": "Los Santos/Los Angeles",
+     "real_miles": 111.0,
+     "gta_miles_1_40": 2.78,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Los Santos/Los Angeles",
+     "to": "Fresno",
+     "real_miles": 205.3,
+     "gta_miles_1_40": 5.13,
+     "drive_min_60mph": 5
+    },
+    {
+     "from": "Fresno",
+     "to": "San Fierro/SF Bay",
+     "real_miles": 161.2,
+     "gta_miles_1_40": 4.03,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "San Fierro/SF Bay",
+     "to": "Sacramento",
+     "real_miles": 75.4,
+     "gta_miles_1_40": 1.88,
+     "drive_min_60mph": 2
+    },
+    {
+     "from": "Sacramento",
+     "to": "Portland OR",
+     "real_miles": 483.4,
+     "gta_miles_1_40": 12.08,
+     "drive_min_60mph": 12
+    },
+    {
+     "from": "Portland OR",
+     "to": "Seattle",
+     "real_miles": 145.4,
+     "gta_miles_1_40": 3.63,
+     "drive_min_60mph": 4
+    }
+   ],
+   "total_real_miles": 1181.7,
+   "total_gta_miles": 29.5
+  },
+  {
+   "route": "I-15 Mountain West",
+   "waypoints": [
+    "San Diego",
+    "Los Santos/Los Angeles",
+    "Las Venturas/Las Vegas",
+    "Salt Lake City",
+    "Boise",
+    "Hope County/Missoula"
+   ],
+   "legs": [
+    {
+     "from": "San Diego",
+     "to": "Los Santos/Los Angeles",
+     "real_miles": 111.0,
+     "gta_miles_1_40": 2.78,
+     "drive_min_60mph": 3
+    },
+    {
+     "from": "Los Santos/Los Angeles",
+     "to": "Las Venturas/Las Vegas",
+     "real_miles": 228.4,
+     "gta_miles_1_40": 5.71,
+     "drive_min_60mph": 6
+    },
+    {
+     "from": "Las Venturas/Las Vegas",
+     "to": "Salt Lake City",
+     "real_miles": 362.6,
+     "gta_miles_1_40": 9.06,
+     "drive_min_60mph": 9
+    },
+    {
+     "from": "Salt Lake City",
+     "to": "Boise",
+     "real_miles": 296.5,
+     "gta_miles_1_40": 7.41,
+     "drive_min_60mph": 7
+    },
+    {
+     "from": "Boise",
+     "to": "Hope County/Missoula",
+     "real_miles": 249.2,
+     "gta_miles_1_40": 6.23,
+     "drive_min_60mph": 6
+    }
+   ],
+   "total_real_miles": 1247.7,
+   "total_gta_miles": 31.2
+  },
+  {
+   "route": "I-84 Northwest",
+   "waypoints": [
+    "Portland OR",
+    "Boise",
+    "Salt Lake City"
+   ],
+   "legs": [
+    {
+     "from": "Portland OR",
+     "to": "Boise",
+     "real_miles": 344.4,
+     "gta_miles_1_40": 8.61,
+     "drive_min_60mph": 9
+    },
+    {
+     "from": "Boise",
+     "to": "Salt Lake City",
+     "real_miles": 296.5,
+     "gta_miles_1_40": 7.41,
+     "drive_min_60mph": 7
+    }
+   ],
+   "total_real_miles": 640.9,
+   "total_gta_miles": 16.0
+  },
+  {
+   "route": "I-25 Rockies",
+   "waypoints": [
+    "Albuquerque/Santo Ileso",
+    "Denver/Colorado",
+    "Cheyenne"
+   ],
+   "legs": [
+    {
+     "from": "Albuquerque/Santo Ileso",
+     "to": "Denver/Colorado",
+     "real_miles": 334.6,
+     "gta_miles_1_40": 8.37,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Denver/Colorado",
+     "to": "Cheyenne",
+     "real_miles": 97.1,
+     "gta_miles_1_40": 2.43,
+     "drive_min_60mph": 2
+    }
+   ],
+   "total_real_miles": 431.7,
+   "total_gta_miles": 10.8
+  },
+  {
+   "route": "I-44 Ozarks",
+   "waypoints": [
+    "St Louis",
+    "Tulsa",
+    "Oklahoma City"
+   ],
+   "legs": [
+    {
+     "from": "St Louis",
+     "to": "Tulsa",
+     "real_miles": 361.0,
+     "gta_miles_1_40": 9.03,
+     "drive_min_60mph": 9
+    },
+    {
+     "from": "Tulsa",
+     "to": "Oklahoma City",
+     "real_miles": 97.8,
+     "gta_miles_1_40": 2.44,
+     "drive_min_60mph": 2
+    }
+   ],
+   "total_real_miles": 458.8,
+   "total_gta_miles": 11.5
+  },
+  {
+   "route": "I-49/29 Plains",
+   "waypoints": [
+    "New Bordeaux/New Orleans",
+    "Little Rock",
+    "Kansas City",
+    "Omaha",
+    "Sioux Falls",
+    "Fargo/North Yankton"
+   ],
+   "legs": [
+    {
+     "from": "New Bordeaux/New Orleans",
+     "to": "Little Rock",
+     "real_miles": 356.1,
+     "gta_miles_1_40": 8.9,
+     "drive_min_60mph": 9
+    },
+    {
+     "from": "Little Rock",
+     "to": "Kansas City",
+     "real_miles": 326.1,
+     "gta_miles_1_40": 8.15,
+     "drive_min_60mph": 8
+    },
+    {
+     "from": "Kansas City",
+     "to": "Omaha",
+     "real_miles": 165.4,
+     "gta_miles_1_40": 4.13,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Omaha",
+     "to": "Sioux Falls",
+     "real_miles": 163.4,
+     "gta_miles_1_40": 4.09,
+     "drive_min_60mph": 4
+    },
+    {
+     "from": "Sioux Falls",
+     "to": "Fargo/North Yankton",
+     "real_miles": 230.1,
+     "gta_miles_1_40": 5.75,
+     "drive_min_60mph": 6
+    }
+   ],
+   "total_real_miles": 1241.1,
+   "total_gta_miles": 31.0
+  },
+  {
+   "route": "US-1 Keys Causeway",
+   "waypoints": [
+    "Vice City/Leonida",
+    "Leonida Keys/Key West"
+   ],
+   "legs": [
+    {
+     "from": "Vice City/Leonida",
+     "to": "Leonida Keys/Key West",
+     "real_miles": 129.5,
+     "gta_miles_1_40": 3.24,
+     "drive_min_60mph": 3
+    }
+   ],
+   "total_real_miles": 129.5,
+   "total_gta_miles": 3.2
+  },
+  {
+   "route": "AK/HI ferry-air links",
+   "waypoints": [
+    "Seattle",
+    "Anchorage"
+   ],
+   "legs": [
+    {
+     "from": "Seattle",
+     "to": "Anchorage",
+     "real_miles": 1434.6,
+     "gta_miles_1_40": 35.86,
+     "drive_min_60mph": 36
+    }
+   ],
+   "total_real_miles": 1434.6,
+   "total_gta_miles": 35.9
+  },
+  {
+   "route": "HI island link",
+   "waypoints": [
+    "Los Santos/Los Angeles",
+    "Honolulu/Oahu"
+   ],
+   "legs": [
+    {
+     "from": "Los Santos/Los Angeles",
+     "to": "Honolulu/Oahu",
+     "real_miles": 2560.3,
+     "gta_miles_1_40": 64.01,
+     "drive_min_60mph": 64
+    }
+   ],
+   "total_real_miles": 2560.3,
+   "total_gta_miles": 64.0
+  }
+ ],
+ "anchor_connections": [
+  {
+   "game": "GTA VI",
+   "place": "Vice City/Leonida",
+   "nearest_town": "Vice City/Leonida",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "GTA VI",
+   "place": "Port Gellhorn",
+   "nearest_town": "Port Gellhorn/Pensacola",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "GTA VI",
+   "place": "Ambrosia",
+   "nearest_town": "Tampa",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 47.6,
+   "gta_miles_1_40": 1.19
+  },
+  {
+   "game": "GTA VI",
+   "place": "Mount Kalaga",
+   "nearest_town": "Jacksonville",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 42.4,
+   "gta_miles_1_40": 1.06
+  },
+  {
+   "game": "GTA VI",
+   "place": "Leonida Keys",
+   "nearest_town": "Leonida Keys/Key West",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 48.7,
+   "gta_miles_1_40": 1.22
+  },
+  {
+   "game": "GTA V/Online",
+   "place": "Los Santos+Blaine",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "GTA San Andreas",
+   "place": "Los Santos/SF/Las Venturas",
+   "nearest_town": "Las Venturas/Las Vegas",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "GTA IV+Episodes",
+   "place": "Liberty City/Alderney",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "GTA III/LCS",
+   "place": "Liberty City 3D",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "GTA Vice City/VCS",
+   "place": "Vice City 80s",
+   "nearest_town": "Vice City/Leonida",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 2.8,
+   "gta_miles_1_40": 0.07
+  },
+  {
+   "game": "GTA V prologue",
+   "place": "North Yankton",
+   "nearest_town": "Fargo/North Yankton",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 189.6,
+   "gta_miles_1_40": 4.74
+  },
+  {
+   "game": "GTA lore",
+   "place": "Carcer City",
+   "nearest_town": "Cleveland/Steelport",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.5,
+   "gta_miles_1_40": 0.01
+  },
+  {
+   "game": "GTA lore",
+   "place": "Capital City",
+   "nearest_town": "Capital City/DC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.5,
+   "gta_miles_1_40": 0.01
+  },
+  {
+   "game": "Bully",
+   "place": "Bullworth",
+   "nearest_town": "Boston/Commonwealth",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 38.0,
+   "gta_miles_1_40": 0.95
+  },
+  {
+   "game": "Manhunt",
+   "place": "Carcer City",
+   "nearest_town": "Cleveland/Steelport",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.5,
+   "gta_miles_1_40": 0.01
+  },
+  {
+   "game": "RDR2",
+   "place": "New Hanover/Lemoyne/etc",
+   "nearest_town": "Little Rock",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 54.4,
+   "gta_miles_1_40": 1.36
+  },
+  {
+   "game": "RDR1",
+   "place": "New Austin/West Elizabeth",
+   "nearest_town": "El Paso",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 205.4,
+   "gta_miles_1_40": 5.14
+  },
+  {
+   "game": "L.A. Noire",
+   "place": "Los Angeles 1947",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Midnight Club LA",
+   "place": "Los Angeles",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Midnight Club 3",
+   "place": "San Diego/Atlanta/Detroit",
+   "nearest_town": "Atlanta",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Midnight Club 2",
+   "place": "Los Angeles",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Watch Dogs",
+   "place": "Chicago",
+   "nearest_town": "Chicago",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Watch Dogs 2",
+   "place": "SF Bay Area",
+   "nearest_town": "San Fierro/SF Bay",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Far Cry 5",
+   "place": "Hope County",
+   "nearest_town": "Billings",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 110.5,
+   "gta_miles_1_40": 2.76
+  },
+  {
+   "game": "Far Cry New Dawn",
+   "place": "Hope County post",
+   "nearest_town": "Billings",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 110.5,
+   "gta_miles_1_40": 2.76
+  },
+  {
+   "game": "The Crew",
+   "place": "United States",
+   "nearest_town": "Wichita",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 160.8,
+   "gta_miles_1_40": 4.02
+  },
+  {
+   "game": "The Crew 2",
+   "place": "United States",
+   "nearest_town": "Wichita",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 160.8,
+   "gta_miles_1_40": 4.02
+  },
+  {
+   "game": "The Crew Motorfest",
+   "place": "Oahu",
+   "nearest_town": "Honolulu/Oahu",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 13.5,
+   "gta_miles_1_40": 0.34
+  },
+  {
+   "game": "Mafia DE",
+   "place": "Lost Heaven",
+   "nearest_town": "Chicago",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Mafia II",
+   "place": "Empire Bay",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Mafia III",
+   "place": "New Bordeaux",
+   "nearest_town": "New Bordeaux/New Orleans",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Godfather Game",
+   "place": "New York",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Godfather II",
+   "place": "NY/Miami/Havana",
+   "nearest_town": "Vice City/Leonida",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Saints Row 1/2",
+   "place": "Stilwater",
+   "nearest_town": "Detroit/Stilwater",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Saints Row 3/4",
+   "place": "Steelport",
+   "nearest_town": "Cleveland/Steelport",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.5,
+   "gta_miles_1_40": 0.01
+  },
+  {
+   "game": "Saints Row 2022",
+   "place": "Santo Ileso",
+   "nearest_town": "Albuquerque/Santo Ileso",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Fallout 3",
+   "place": "Capital Wasteland",
+   "nearest_town": "Capital City/DC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.5,
+   "gta_miles_1_40": 0.01
+  },
+  {
+   "game": "Fallout 4",
+   "place": "Commonwealth",
+   "nearest_town": "Boston/Commonwealth",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Fallout New Vegas",
+   "place": "Mojave",
+   "nearest_town": "Las Venturas/Las Vegas",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Fallout 76",
+   "place": "Appalachia",
+   "nearest_town": "Pittsburgh/Carcer",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 131.2,
+   "gta_miles_1_40": 3.28
+  },
+  {
+   "game": "Fallout 1/2/Tactics",
+   "place": "California/Nevada",
+   "nearest_town": "Fresno",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 68.2,
+   "gta_miles_1_40": 1.71
+  },
+  {
+   "game": "Starfield",
+   "place": "Earth landmarks",
+   "nearest_town": "Wichita",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 160.8,
+   "gta_miles_1_40": 4.02
+  },
+  {
+   "game": "Spider-Man PS4/2",
+   "place": "Manhattan/NYC",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Spider-Man Miles",
+   "place": "Harlem/NYC",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 7.6,
+   "gta_miles_1_40": 0.19
+  },
+  {
+   "game": "Prototype 1/2",
+   "place": "Manhattan",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Crackdown 1/2/3",
+   "place": "Pacific City/New Providence",
+   "nearest_town": "San Fierro/SF Bay",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 6.9,
+   "gta_miles_1_40": 0.17
+  },
+  {
+   "game": "inFamous 1/2",
+   "place": "Empire City/New Marais",
+   "nearest_town": "New Bordeaux/New Orleans",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "inFamous Second Son",
+   "place": "Seattle",
+   "nearest_town": "Seattle",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Batman Arkham Knight",
+   "place": "Gotham",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.9,
+   "gta_miles_1_40": 0.02
+  },
+  {
+   "game": "Avengers",
+   "place": "San Francisco etc",
+   "nearest_town": "San Fierro/SF Bay",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "True Crime Streets of LA",
+   "place": "Los Angeles",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "True Crime NYC",
+   "place": "New York",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Scarface",
+   "place": "Miami",
+   "nearest_town": "Vice City/Leonida",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Driver 1-3/Parallel Lines",
+   "place": "Miami/SF/LA/NYC",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Driver San Francisco",
+   "place": "San Francisco",
+   "nearest_town": "San Fierro/SF Bay",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Yakuza/Like a Dragon",
+   "place": "Hawaii (Infinite Wealth)",
+   "nearest_town": "Honolulu/Oahu",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Detroit Become Human",
+   "place": "Detroit",
+   "nearest_town": "Detroit/Stilwater",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Days Gone",
+   "place": "Farewell Wilderness",
+   "nearest_town": "Portland OR",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 119.9,
+   "gta_miles_1_40": 3.0
+  },
+  {
+   "game": "Alan Wake 2",
+   "place": "Bright Falls/Watery",
+   "nearest_town": "Seattle",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 17.2,
+   "gta_miles_1_40": 0.43
+  },
+  {
+   "game": "Life is Strange",
+   "place": "Arcadia Bay",
+   "nearest_town": "Portland OR",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 59.3,
+   "gta_miles_1_40": 1.48
+  },
+  {
+   "game": "Firewatch",
+   "place": "Shoshone NF",
+   "nearest_town": "Billings",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 161.5,
+   "gta_miles_1_40": 4.04
+  },
+  {
+   "game": "The Last of Us 1/2",
+   "place": "Boston/Pittsburgh/Seattle etc",
+   "nearest_town": "Seattle",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "State of Decay 2",
+   "place": "Trumbull Valley etc",
+   "nearest_town": "St Louis",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 69.5,
+   "gta_miles_1_40": 1.74
+  },
+  {
+   "game": "Dead Rising",
+   "place": "Willamette/ Fortune City",
+   "nearest_town": "Denver/Colorado",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 2.8,
+   "gta_miles_1_40": 0.07
+  },
+  {
+   "game": "Homefront Revolution",
+   "place": "Philadelphia",
+   "nearest_town": "Philadelphia",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "The Division",
+   "place": "Manhattan",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "The Division 2",
+   "place": "Washington DC",
+   "nearest_town": "Capital City/DC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.5,
+   "gta_miles_1_40": 0.01
+  },
+  {
+   "game": "Forza Horizon 1",
+   "place": "Colorado",
+   "nearest_town": "Denver/Colorado",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 57.9,
+   "gta_miles_1_40": 1.45
+  },
+  {
+   "game": "NFS Underground 2",
+   "place": "Bayview",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 4.1,
+   "gta_miles_1_40": 0.1
+  },
+  {
+   "game": "NFS Most Wanted 2005",
+   "place": "Rockport",
+   "nearest_town": "Boston/Commonwealth",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 4.6,
+   "gta_miles_1_40": 0.12
+  },
+  {
+   "game": "NFS Carbon",
+   "place": "Palmont",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 4.1,
+   "gta_miles_1_40": 0.1
+  },
+  {
+   "game": "NFS Undercover",
+   "place": "Tri-City Bay",
+   "nearest_town": "Orlando/Ambrosia",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 3.0,
+   "gta_miles_1_40": 0.08
+  },
+  {
+   "game": "NFS Hot Pursuit 2010",
+   "place": "Seacrest County",
+   "nearest_town": "Fresno",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 114.4,
+   "gta_miles_1_40": 2.86
+  },
+  {
+   "game": "NFS Rivals",
+   "place": "Redview County",
+   "nearest_town": "Las Venturas/Las Vegas",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 57.9,
+   "gta_miles_1_40": 1.45
+  },
+  {
+   "game": "NFS 2015",
+   "place": "Ventura Bay",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 46.8,
+   "gta_miles_1_40": 1.17
+  },
+  {
+   "game": "NFS Payback",
+   "place": "Fortune Valley",
+   "nearest_town": "Las Venturas/Las Vegas",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 3.9,
+   "gta_miles_1_40": 0.1
+  },
+  {
+   "game": "NFS Heat",
+   "place": "Palm City",
+   "nearest_town": "Vice City/Leonida",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 11.8,
+   "gta_miles_1_40": 0.3
+  },
+  {
+   "game": "NFS Unbound",
+   "place": "Lakeshore City",
+   "nearest_town": "Chicago",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Burnout Paradise",
+   "place": "Paradise City",
+   "nearest_town": "San Fierro/SF Bay",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 6.9,
+   "gta_miles_1_40": 0.17
+  },
+  {
+   "game": "Test Drive Unlimited",
+   "place": "Oahu 1:1",
+   "nearest_town": "Honolulu/Oahu",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 13.5,
+   "gta_miles_1_40": 0.34
+  },
+  {
+   "game": "Test Drive Unlimited 2",
+   "place": "Ibiza+Oahu",
+   "nearest_town": "Honolulu/Oahu",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 13.5,
+   "gta_miles_1_40": 0.34
+  },
+  {
+   "game": "American Truck Simulator",
+   "place": "CA/AZ/NV/OR/WA/UT/CO/ID/WY/MT/TX/OK/KS/NE/AR/LA/MO/IA etc",
+   "nearest_town": "Denver/Colorado",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 51.1,
+   "gta_miles_1_40": 1.28
+  },
+  {
+   "game": "Microsoft Flight Simulator",
+   "place": "Whole USA 1:1",
+   "nearest_town": "Wichita",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 160.8,
+   "gta_miles_1_40": 4.02
+  },
+  {
+   "game": "Fuel",
+   "place": "Post-apoc USA-like",
+   "nearest_town": "Salt Lake City",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 157.6,
+   "gta_miles_1_40": 3.94
+  },
+  {
+   "game": "SnowRunner",
+   "place": "Michigan/Alaska etc",
+   "nearest_town": "Anchorage",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 1.4,
+   "gta_miles_1_40": 0.03
+  },
+  {
+   "game": "MudRunner/Spintires",
+   "place": "Russia/US maps",
+   "nearest_town": "Anchorage",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 1.4,
+   "gta_miles_1_40": 0.03
+  },
+  {
+   "game": "BeamNG.drive",
+   "place": "West Coast USA etc",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 86.8,
+   "gta_miles_1_40": 2.17
+  },
+  {
+   "game": "The Sims 4",
+   "place": "Willow Creek etc (fictional US)",
+   "nearest_town": "Baton Rouge",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 4.6,
+   "gta_miles_1_40": 0.11
+  },
+  {
+   "game": "Cities Skylines 1/2",
+   "place": "Player US cities",
+   "nearest_town": "Wichita",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 160.8,
+   "gta_miles_1_40": 4.02
+  },
+  {
+   "game": "SimCity 2013",
+   "place": "Player cities",
+   "nearest_town": "Wichita",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 160.8,
+   "gta_miles_1_40": 4.02
+  },
+  {
+   "game": "Outlast 2",
+   "place": "Arizona desert",
+   "nearest_town": "Phoenix",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 62.5,
+   "gta_miles_1_40": 1.56
+  },
+  {
+   "game": "Resident Evil 7",
+   "place": "Louisiana bayou",
+   "nearest_town": "Baton Rouge",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 37.5,
+   "gta_miles_1_40": 0.94
+  },
+  {
+   "game": "RE2/3 Raccoon City",
+   "place": "Midwest fictional",
+   "nearest_town": "Chicago",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 69.0,
+   "gta_miles_1_40": 1.73
+  },
+  {
+   "game": "Silent Hill",
+   "place": "Maine-like town",
+   "nearest_town": "Portland ME",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 76.7,
+   "gta_miles_1_40": 1.92
+  },
+  {
+   "game": "Condemned",
+   "place": "Metro City",
+   "nearest_town": "Philadelphia",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 9.1,
+   "gta_miles_1_40": 0.23
+  },
+  {
+   "game": "F.E.A.R.",
+   "place": "Auburn City",
+   "nearest_town": "St Louis",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 2.1,
+   "gta_miles_1_40": 0.05
+  },
+  {
+   "game": "Cyberpunk 2077",
+   "place": "Night City (CA fictional future)",
+   "nearest_town": "Fresno",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 111.4,
+   "gta_miles_1_40": 2.79
+  },
+  {
+   "game": "Deus Ex Mankind Divided",
+   "place": "Prague/Detroit intro",
+   "nearest_town": "Detroit/Stilwater",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Steep/Riders Republic",
+   "place": "US national parks",
+   "nearest_town": "Salt Lake City",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 157.6,
+   "gta_miles_1_40": 3.94
+  },
+  {
+   "game": "Tony Hawk open levels",
+   "place": "LA/NYC etc",
+   "nearest_town": "Los Santos/Los Angeles",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Skate 3",
+   "place": "Port Carverton",
+   "nearest_town": "San Fierro/SF Bay",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 6.9,
+   "gta_miles_1_40": 0.17
+  },
+  {
+   "game": "Session",
+   "place": "NYC",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Assassin's Creed III",
+   "place": "Boston/NYC/frontier",
+   "nearest_town": "Boston/Commonwealth",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "AC Rogue",
+   "place": "NYC/Hudson",
+   "nearest_town": "Liberty City/NYC",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "AC Liberation",
+   "place": "New Orleans",
+   "nearest_town": "New Bordeaux/New Orleans",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 0.0,
+   "gta_miles_1_40": 0.0
+  },
+  {
+   "game": "Gun",
+   "place": "West towns",
+   "nearest_town": "Phoenix",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 72.3,
+   "gta_miles_1_40": 1.81
+  },
+  {
+   "game": "Call of Juarez",
+   "place": "West",
+   "nearest_town": "El Paso",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 33.2,
+   "gta_miles_1_40": 0.83
+  },
+  {
+   "game": "Hunt Showdown",
+   "place": "Louisiana bayou",
+   "nearest_town": "Baton Rouge",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 42.4,
+   "gta_miles_1_40": 1.06
+  },
+  {
+   "game": "Deadliest Catch etc",
+   "place": "Alaska",
+   "nearest_town": "Anchorage",
+   "connector": "local streets -> state route -> Interstate",
+   "real_miles": 1.4,
+   "gta_miles_1_40": 0.03
+  }
+ ],
+ "in_between_towns": [
+  {
+   "town": "West Palm Beach",
+   "state": "FL",
+   "lat": 26.71,
+   "lon": -80.05,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Port St Lucie",
+   "state": "FL",
+   "lat": 27.27,
+   "lon": -80.36,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Orlando/Ambrosia",
+   "state": "FL",
+   "lat": 28.54,
+   "lon": -81.38,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Daytona",
+   "state": "FL",
+   "lat": 29.21,
+   "lon": -81.02,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Jacksonville",
+   "state": "FL",
+   "lat": 30.33,
+   "lon": -81.66,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Mount Kalaga/Tallahassee",
+   "state": "FL",
+   "lat": 30.44,
+   "lon": -84.28,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Port Gellhorn/Pensacola",
+   "state": "FL",
+   "lat": 30.42,
+   "lon": -87.22,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Tampa",
+   "state": "FL",
+   "lat": 27.95,
+   "lon": -82.46,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Fort Myers",
+   "state": "FL",
+   "lat": 26.64,
+   "lon": -81.87,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Naples",
+   "state": "FL",
+   "lat": 26.14,
+   "lon": -81.79,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Leonida Keys/Key West",
+   "state": "FL",
+   "lat": 24.56,
+   "lon": -81.78,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Savannah",
+   "state": "GA",
+   "lat": 32.08,
+   "lon": -81.09,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Atlanta",
+   "state": "GA",
+   "lat": 33.75,
+   "lon": -84.39,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Macon",
+   "state": "GA",
+   "lat": 32.84,
+   "lon": -83.63,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Charleston",
+   "state": "SC",
+   "lat": 32.78,
+   "lon": -79.93,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Charlotte",
+   "state": "NC",
+   "lat": 35.23,
+   "lon": -80.84,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Raleigh",
+   "state": "NC",
+   "lat": 35.78,
+   "lon": -78.64,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Richmond",
+   "state": "VA",
+   "lat": 37.54,
+   "lon": -77.44,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Baltimore/Stilwater-south",
+   "state": "MD",
+   "lat": 39.29,
+   "lon": -76.61,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Philadelphia",
+   "state": "PA",
+   "lat": 39.95,
+   "lon": -75.16,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Boston/Commonwealth",
+   "state": "MA",
+   "lat": 42.36,
+   "lon": -71.06,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Bullworth/Providence",
+   "state": "RI",
+   "lat": 41.82,
+   "lon": -71.41,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Portland ME",
+   "state": "ME",
+   "lat": 43.66,
+   "lon": -70.26,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Albany",
+   "state": "NY",
+   "lat": 42.65,
+   "lon": -73.76,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Buffalo",
+   "state": "NY",
+   "lat": 42.89,
+   "lon": -78.88,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Pittsburgh/Carcer",
+   "state": "PA",
+   "lat": 40.44,
+   "lon": -79.99,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Cleveland/Steelport",
+   "state": "OH",
+   "lat": 41.5,
+   "lon": -81.69,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Columbus",
+   "state": "OH",
+   "lat": 39.96,
+   "lon": -83.0,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Cincinnati",
+   "state": "OH",
+   "lat": 39.1,
+   "lon": -84.51,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Detroit/Stilwater",
+   "state": "MI",
+   "lat": 42.33,
+   "lon": -83.05,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Milwaukee",
+   "state": "WI",
+   "lat": 43.04,
+   "lon": -87.91,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Minneapolis",
+   "state": "MN",
+   "lat": 44.98,
+   "lon": -93.27,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Fargo/North Yankton",
+   "state": "ND",
+   "lat": 46.88,
+   "lon": -96.79,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Sioux Falls",
+   "state": "SD",
+   "lat": 43.55,
+   "lon": -96.73,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Omaha",
+   "state": "NE",
+   "lat": 41.26,
+   "lon": -95.93,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Des Moines",
+   "state": "IA",
+   "lat": 41.59,
+   "lon": -93.62,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Kansas City",
+   "state": "MO",
+   "lat": 39.1,
+   "lon": -94.58,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "St Louis",
+   "state": "MO",
+   "lat": 38.63,
+   "lon": -90.2,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Indianapolis",
+   "state": "IN",
+   "lat": 39.77,
+   "lon": -86.16,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Louisville",
+   "state": "KY",
+   "lat": 38.25,
+   "lon": -85.76,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Nashville",
+   "state": "TN",
+   "lat": 36.16,
+   "lon": -86.78,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Memphis",
+   "state": "TN",
+   "lat": 35.15,
+   "lon": -90.05,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Little Rock",
+   "state": "AR",
+   "lat": 34.75,
+   "lon": -92.29,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Baton Rouge",
+   "state": "LA",
+   "lat": 30.45,
+   "lon": -91.15,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Mobile",
+   "state": "AL",
+   "lat": 30.69,
+   "lon": -88.04,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Birmingham",
+   "state": "AL",
+   "lat": 33.52,
+   "lon": -86.8,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Jackson MS",
+   "state": "MS",
+   "lat": 32.3,
+   "lon": -90.18,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Houston",
+   "state": "TX",
+   "lat": 29.76,
+   "lon": -95.37,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "San Antonio",
+   "state": "TX",
+   "lat": 29.42,
+   "lon": -98.49,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Austin",
+   "state": "TX",
+   "lat": 30.27,
+   "lon": -97.74,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Dallas-Fort Worth",
+   "state": "TX",
+   "lat": 32.78,
+   "lon": -96.8,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Oklahoma City",
+   "state": "OK",
+   "lat": 35.47,
+   "lon": -97.52,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Tulsa",
+   "state": "OK",
+   "lat": 36.15,
+   "lon": -95.99,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Wichita",
+   "state": "KS",
+   "lat": 37.69,
+   "lon": -97.34,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Denver/Colorado",
+   "state": "CO",
+   "lat": 39.74,
+   "lon": -104.99,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Albuquerque/Santo Ileso",
+   "state": "NM",
+   "lat": 35.08,
+   "lon": -106.65,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "El Paso",
+   "state": "TX",
+   "lat": 31.76,
+   "lon": -106.49,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Tucson",
+   "state": "AZ",
+   "lat": 32.22,
+   "lon": -110.97,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Phoenix",
+   "state": "AZ",
+   "lat": 33.45,
+   "lon": -112.07,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "San Diego",
+   "state": "CA",
+   "lat": 32.72,
+   "lon": -117.16,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Fresno",
+   "state": "CA",
+   "lat": 36.74,
+   "lon": -119.79,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Sacramento",
+   "state": "CA",
+   "lat": 38.58,
+   "lon": -121.49,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Reno",
+   "state": "NV",
+   "lat": 39.53,
+   "lon": -119.81,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Salt Lake City",
+   "state": "UT",
+   "lat": 40.76,
+   "lon": -111.89,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Boise",
+   "state": "ID",
+   "lat": 43.62,
+   "lon": -116.21,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Portland OR",
+   "state": "OR",
+   "lat": 45.52,
+   "lon": -122.68,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Spokane",
+   "state": "WA",
+   "lat": 47.66,
+   "lon": -117.43,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Hope County/Missoula",
+   "state": "MT",
+   "lat": 46.87,
+   "lon": -113.99,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Billings",
+   "state": "MT",
+   "lat": 45.78,
+   "lon": -108.5,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Cheyenne",
+   "state": "WY",
+   "lat": 41.14,
+   "lon": -104.82,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Rapid City",
+   "state": "SD",
+   "lat": 44.08,
+   "lon": -103.23,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Anchorage",
+   "state": "AK",
+   "lat": 61.22,
+   "lon": -149.9,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  },
+  {
+   "town": "Honolulu/Oahu",
+   "state": "HI",
+   "lat": 21.31,
+   "lon": -157.86,
+   "build": "actual modular buildings (procedural 0), PBR 2K asphalt/concrete/brick, HDRI glossy, neon finish, LOD hero 0-300m/district/region/world"
+  }
+ ],
+ "street_hierarchy": [
+  "hero city streets (combined-base quality)",
+  "local connector streets anchor->nearest town",
+  "state routes town->town",
+  "Interstates city->city (above)",
+  "causeway/ferry/air only for Keys, Alaska, Hawaii"
+ ],
+ "environment_build_plan": [
+  "actual modular building meshes, procedural buildings 0",
+  "CC0 Poly Haven PBR 2K asphalt/concrete/brick/glass + community mapping footprints",
+  "HDRI sky + glossy reflections, warm grade, neon Hotel Mar/Club Vixen/Cafe Sol/Bar Azul finish",
+  "cars nose-along-road, buildings 12m+ deep roofed (v48 fix kept)",
+  "LOD hero/district/region/world, new areas same quality, no regression, deletions 0"
+ ],
+ "districts_kept": [
+  "HOTEL MAR",
+  "CLUB VIXEN",
+  "CAFE SOL",
+  "BAR AZUL"
+ ],
+ "gates": {
+  "anchors_connected": "109/109",
+  "towns": 82,
+  "routes": 23,
+  "legs": 126,
+  "districts": "4/4",
+  "deletions": 0
+ }
+}
