@@ -1,0 +1,10 @@
+PASS cars along road via empty parent rz+-90
+PASS parked cars at curbs along street
+PASS building solid core+roof+base
+PASS 12m depth side walls full
+PASS side normals outward
+PASS 4 signs kept
+PASS ground kept PBR
+PASS procedural buildings 0
+PASS proofs rendered
+GATES 9/9
