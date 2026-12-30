@@ -1,0 +1,1616 @@
+{
+ "version": "v51",
+ "source_index": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+ "total_indexed": 196,
+ "by_category": {
+  "save_tools": 4,
+  "mod_code": 11,
+  "extractor_explorer": 21,
+  "runtime_other": 146,
+  "data_format_docs": 14
+ },
+ "gtadb": {
+  "places_community": "920-6647 depending snapshot",
+  "licence": "CC BY 4.0",
+  "regions": [
+   "Vice City",
+   "Leonida Keys",
+   "Grassrivers",
+   "Port Gellhorn",
+   "Ambrosia",
+   "Mount Kalaga"
+  ],
+  "counties": [
+   "Vice-Dale",
+   "Mariana",
+   "Kelly",
+   "Leonard",
+   "Lummox"
+  ]
+ },
+ "key_tools": [
+  "holdmysocks/SixNG",
+  "rpatty-dev/PercyStar",
+  "Ahmet-Dedeler/Percy6Stars",
+  "breadbbbb/rpf9-explorer",
+  "leonidaforge/leonida-forge",
+  "leonidaforge/research",
+  "lynxnathan/rage-tools-vi",
+  "HolyRoses/gta6-explorer",
+  "Ahmet-Dedeler/bcpack-rs",
+  "NotHGM/gta6-hash-database",
+  "OnlyMoisties/gta6-native-db",
+  "OpenVI-CE-Team/GTA6-StringsDatabase",
+  "DurtyFree/gta-vi-data-dumps"
+ ],
+ "registry": [
+  {
+   "repo": "0x000NULL/gta6-save-editor",
+   "url": "https://github.com/0x000NULL/gta6-save-editor",
+   "category": "save_tools",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "0x000NULL/vicehook",
+   "url": "https://github.com/0x000NULL/vicehook",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "0x000NULL/vicerpf",
+   "url": "https://github.com/0x000NULL/vicerpf",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "0x000NULL/vicerpf-modloader",
+   "url": "https://github.com/0x000NULL/vicerpf-modloader",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "0xjohnnydev/macbox-gdk",
+   "url": "https://github.com/0xjohnnydev/macbox-gdk",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "4lwayz/portwatch-vi",
+   "url": "https://github.com/4lwayz/portwatch-vi",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ACDevkit/Kerosene",
+   "url": "https://github.com/ACDevkit/Kerosene",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Ahmet-Dedeler/Percy6Stars",
+   "url": "https://github.com/Ahmet-Dedeler/Percy6Stars",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+   "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Ahmet-Dedeler/bcpack-rs",
+   "url": "https://github.com/Ahmet-Dedeler/bcpack-rs",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Ahmet-Dedeler/bink-player-mac",
+   "url": "https://github.com/Ahmet-Dedeler/bink-player-mac",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Ahmet-Dedeler/rage9-re",
+   "url": "https://github.com/Ahmet-Dedeler/rage9-re",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Ahmet-Dedeler/weather-study",
+   "url": "https://github.com/Ahmet-Dedeler/weather-study",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "AirKyzzZ/VIctory-Turing",
+   "url": "https://github.com/AirKyzzZ/VIctory-Turing",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Albotterin/AWC_from_RPF9_Extractor",
+   "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Alexr03/x3GPS",
+   "url": "https://github.com/Alexr03/x3GPS",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Animacustoms/ZverDVD",
+   "url": "https://github.com/Animacustoms/ZverDVD",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Aoody743/MetalVI",
+   "url": "https://github.com/Aoody743/MetalVI",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Atlantic1929/LeonidaWalker",
+   "url": "https://github.com/Atlantic1929/LeonidaWalker",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "BareMetalVI/BareMetalVI",
+   "url": "https://github.com/BareMetalVI/BareMetalVI",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "CherryXIV/GTA-VI-RadioSimulator",
+   "url": "https://github.com/CherryXIV/GTA-VI-RadioSimulator",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ClumsyPandal1/ML6",
+   "url": "https://github.com/ClumsyPandal1/ML6",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "CrumbleCode/aVIary",
+   "url": "https://github.com/CrumbleCode/aVIary",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "DKSus17/Suspect",
+   "url": "https://github.com/DKSus17/Suspect",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "DVS-code/Vice-City-Studio",
+   "url": "https://github.com/DVS-code/Vice-City-Studio",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "DanShag/deVIant-2",
+   "url": "https://github.com/DanShag/deVIant-2",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "DesignWithTommy/6to5m",
+   "url": "https://github.com/DesignWithTommy/6to5m",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Deya012/VIvid",
+   "url": "https://github.com/Deya012/VIvid",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "DismalWraps/VIctory-Launcher",
+   "url": "https://github.com/DismalWraps/VIctory-Launcher",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "DurtyFree/awesome-gta6-multiplayer-modding",
+   "url": "https://github.com/DurtyFree/awesome-gta6-multiplayer-modding",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "DurtyFree/gta-vi-data-dumps",
+   "url": "https://github.com/DurtyFree/gta-vi-data-dumps",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Dxhiio/VIctory-Belobug-AMD",
+   "url": "https://github.com/Dxhiio/VIctory-Belobug-AMD",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Eizovoid/gta-vi-ps5-patches",
+   "url": "https://github.com/Eizovoid/gta-vi-ps5-patches",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "EleshVaishnav/VIne",
+   "url": "https://github.com/EleshVaishnav/VIne",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "FiveNine/truekeys",
+   "url": "https://github.com/FiveNine/truekeys",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Geovannisz/leonida-exchange",
+   "url": "https://github.com/Geovannisz/leonida-exchange",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "HSgod/ViceTuner",
+   "url": "https://github.com/HSgod/ViceTuner",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "HXCK3D-off/glory",
+   "url": "https://github.com/HXCK3D-off/glory",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "HexAbyss/vice-patch",
+   "url": "https://github.com/HexAbyss/vice-patch",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "HolyRoses/gta6-explorer",
+   "url": "https://github.com/HolyRoses/gta6-explorer",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "HussNuss/6stars",
+   "url": "https://github.com/HussNuss/6stars",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "JaxeMaster/Jaxe",
+   "url": "https://github.com/JaxeMaster/Jaxe",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "JoshRob297/rpf9-research",
+   "url": "https://github.com/JoshRob297/rpf9-research",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Justyyin/Cyberleek-Gta6-Malware",
+   "url": "https://github.com/Justyyin/Cyberleek-Gta6-Malware",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "JzM1ckey/AmericasLauncher-MacOS",
+   "url": "https://github.com/JzM1ckey/AmericasLauncher-MacOS",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "KeJunMao/ViceSub",
+   "url": "https://github.com/KeJunMao/ViceSub",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Keel62155/Classy",
+   "url": "https://github.com/Keel62155/Classy",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Kosko4578/yotikz",
+   "url": "https://github.com/Kosko4578/yotikz",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "KytyPS5/KytyPS5",
+   "url": "https://github.com/KytyPS5/KytyPS5",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Lechefdev/chiev-vi",
+   "url": "https://github.com/Lechefdev/chiev-vi",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Lilpez/LPZ-Framegen",
+   "url": "https://github.com/Lilpez/LPZ-Framegen",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "LuckyHead11/ViceLauncher",
+   "url": "https://github.com/LuckyHead11/ViceLauncher",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Modmee/modmee-character-editor",
+   "url": "https://github.com/Modmee/modmee-character-editor",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Nenkai/RPFPackLib",
+   "url": "https://github.com/Nenkai/RPFPackLib",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "NexusRisen/Vice-Custom",
+   "url": "https://github.com/NexusRisen/Vice-Custom",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Noamb15/gta6-save-to-anything",
+   "url": "https://github.com/Noamb15/gta6-save-to-anything",
+   "category": "save_tools",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "NotHGM/gta6-hash-database",
+   "url": "https://github.com/NotHGM/gta6-hash-database",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "NotHGM/save-garage",
+   "url": "https://github.com/NotHGM/save-garage",
+   "category": "save_tools",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "OnlyMoisties/gta6-native-db",
+   "url": "https://github.com/OnlyMoisties/gta6-native-db",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "OpenVI-CE-Team/GTA6-StringsDatabase",
+   "url": "https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "POMXARK/bcpack-gpu-hlsl",
+   "url": "https://github.com/POMXARK/bcpack-gpu-hlsl",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "POMXARK/bcpack-gpu-sdk",
+   "url": "https://github.com/POMXARK/bcpack-gpu-sdk",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "PhialsBasement/vi-interiors",
+   "url": "https://github.com/PhialsBasement/vi-interiors",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "PlaySixM/launcher",
+   "url": "https://github.com/PlaySixM/launcher",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "PlutonusDev/OpenEra",
+   "url": "https://github.com/PlutonusDev/OpenEra",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Praisser/DarlingLucia",
+   "url": "https://github.com/Praisser/DarlingLucia",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "RParagon/Launcher-do-rafa",
+   "url": "https://github.com/RParagon/Launcher-do-rafa",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Rakanrkk/LeonidaSub",
+   "url": "https://github.com/Rakanrkk/LeonidaSub",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "SandBar-developer/VIctory-SandBar",
+   "url": "https://github.com/SandBar-developer/VIctory-SandBar",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Satanas1275/Kerosene-multiplayer",
+   "url": "https://github.com/Satanas1275/Kerosene-multiplayer",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "SentinelInteractive/0x52504639",
+   "url": "https://github.com/SentinelInteractive/0x52504639",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "SergeAx/fast-bcpack",
+   "url": "https://github.com/SergeAx/fast-bcpack",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Slaktarn700/SlaktarnVI",
+   "url": "https://github.com/Slaktarn700/SlaktarnVI",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Stefan2142/macbox-gdk-neonframes",
+   "url": "https://github.com/Stefan2142/macbox-gdk-neonframes",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Stervakim/Absidian-Aurora",
+   "url": "https://github.com/Stervakim/Absidian-Aurora",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Sumo1433/SumoNoir-Achievements",
+   "url": "https://github.com/Sumo1433/SumoNoir-Achievements",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
+   "url": "https://github.com/SuperPlasmaPanda/Leonida-Test-Lab",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Sweet-Victory/protagonist-swap-mod",
+   "url": "https://github.com/Sweet-Victory/protagonist-swap-mod",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Swordpdf/ps5-fgng",
+   "url": "https://github.com/Swordpdf/ps5-fgng",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Sylvester404/VICEHUSTLING",
+   "url": "https://github.com/Sylvester404/VICEHUSTLING",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "TheHandsomeShr3k/HybridMac",
+   "url": "https://github.com/TheHandsomeShr3k/HybridMac",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "TheoBIET/OpenVI",
+   "url": "https://github.com/TheoBIET/OpenVI",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Tim0219800/bcpack-decoder",
+   "url": "https://github.com/Tim0219800/bcpack-decoder",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Two-Play/openRAGE",
+   "url": "https://github.com/Two-Play/openRAGE",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "VI-MP/VI-MP",
+   "url": "https://github.com/VI-MP/VI-MP",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "VIrage-bench/VIrage",
+   "url": "https://github.com/VIrage-bench/VIrage",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "VictoryX-dev/Revive",
+   "url": "https://github.com/VictoryX-dev/Revive",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "Ybucaille/nativ64",
+   "url": "https://github.com/Ybucaille/nativ64",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ZiZc3/VI-Patch",
+   "url": "https://github.com/ZiZc3/VI-Patch",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "alexdeliu/rdna2-conformance",
+   "url": "https://github.com/alexdeliu/rdna2-conformance",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "amedevteam/AME",
+   "url": "https://github.com/amedevteam/AME",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "avivetech/Leonida",
+   "url": "https://github.com/avivetech/Leonida",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "balci3/Vice-Pascal",
+   "url": "https://github.com/balci3/Vice-Pascal",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "bit-twins/PengVIn-for-RDNA1",
+   "url": "https://github.com/bit-twins/PengVIn-for-RDNA1",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "bizkut/OpenLeonidaLoader",
+   "url": "https://github.com/bizkut/OpenLeonidaLoader",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "booomxd/rdna2-dis",
+   "url": "https://github.com/booomxd/rdna2-dis",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "boykopovar/AnyPS5",
+   "url": "https://github.com/boykopovar/AnyPS5",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "brcly/Tux_Box",
+   "url": "https://github.com/brcly/Tux_Box",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "breadbbbb/rpf9-explorer",
+   "url": "https://github.com/breadbbbb/rpf9-explorer",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "bymsec/victory-rx580",
+   "url": "https://github.com/bymsec/victory-rx580",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "c4k3ss/GTA-VI-Spotify-Radio",
+   "url": "https://github.com/c4k3ss/GTA-VI-Spotify-Radio",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "caiocpl/victory-low-end",
+   "url": "https://github.com/caiocpl/victory-low-end",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "cgz12345/vodka-legacy",
+   "url": "https://github.com/cgz12345/vodka-legacy",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "cicicitroen/pascal-gtx10",
+   "url": "https://github.com/cicicitroen/pascal-gtx10",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "codingkoala/bink2-decoder",
+   "url": "https://github.com/codingkoala/bink2-decoder",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "cyberpulse2077/OpenSix",
+   "url": "https://github.com/cyberpulse2077/OpenSix",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "daeken/XSXEmu",
+   "url": "https://github.com/daeken/XSXEmu",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "dartersfloss/hayt",
+   "url": "https://github.com/dartersfloss/hayt",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "dazacode/keystone",
+   "url": "https://github.com/dazacode/keystone",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "dazacode/vi-menu",
+   "url": "https://github.com/dazacode/vi-menu",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "dazacode/vilauncher",
+   "url": "https://github.com/dazacode/vilauncher",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "deFIATer/ps-patch-miami-complete-edition",
+   "url": "https://github.com/deFIATer/ps-patch-miami-complete-edition",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "dhannyell/chomp",
+   "url": "https://github.com/dhannyell/chomp",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "dimouch-design/Leonida-Map-Tracker",
+   "url": "https://github.com/dimouch-design/Leonida-Map-Tracker",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "dliedke/gta6trainer",
+   "url": "https://github.com/dliedke/gta6trainer",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "drycheetah84/TomBox",
+   "url": "https://github.com/drycheetah84/TomBox",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "edwardteach247/ButterCream",
+   "url": "https://github.com/edwardteach247/ButterCream",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "evaildev/DriveHUD",
+   "url": "https://github.com/evaildev/DriveHUD",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "fablinoo/kelvaroq",
+   "url": "https://github.com/fablinoo/kelvaroq",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "fabriziodee/3r1-MetalBridge",
+   "url": "https://github.com/fabriziodee/3r1-MetalBridge",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "femurfracture/Ignition",
+   "url": "https://github.com/femurfracture/Ignition",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "firtoz/leonida-unfolded",
+   "url": "https://github.com/firtoz/leonida-unfolded",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "flashierpeak/VIModLoader",
+   "url": "https://github.com/flashierpeak/VIModLoader",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "gabeparra/gta6-phone-menu",
+   "url": "https://github.com/gabeparra/gta6-phone-menu",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "hadobedo/FruitBasket",
+   "url": "https://github.com/hadobedo/FruitBasket",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "holdmysocks/SixNG",
+   "url": "https://github.com/holdmysocks/SixNG",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "iMex6K/ExtendedShops",
+   "url": "https://github.com/iMex6K/ExtendedShops",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "iamdopamine/Meritline",
+   "url": "https://github.com/iamdopamine/Meritline",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "isaac-btw/AmericasLauncher",
+   "url": "https://github.com/isaac-btw/AmericasLauncher",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "jamesst20/OpenLeonidaMenu",
+   "url": "https://github.com/jamesst20/OpenLeonidaMenu",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "jazzbuzz/astraxo-gta6-save-editor",
+   "url": "https://github.com/jazzbuzz/astraxo-gta6-save-editor",
+   "category": "save_tools",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "joeplenty/menyoo-dx12",
+   "url": "https://github.com/joeplenty/menyoo-dx12",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "jokinclown1/gta6-vr-mod",
+   "url": "https://github.com/jokinclown1/gta6-vr-mod",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ka1qux/clancy-larp",
+   "url": "https://github.com/ka1qux/clancy-larp",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "kunaiss/GTA-6-Custom-Radio-Station",
+   "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "larp-more-better/larp-more-better",
+   "url": "https://github.com/larp-more-better/larp-more-better",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "leonidaforge/leonida-forge",
+   "url": "https://github.com/leonidaforge/leonida-forge",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "leonidaforge/research",
+   "url": "https://github.com/leonidaforge/research",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "letilav0/VISE",
+   "url": "https://github.com/letilav0/VISE",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "lewisdoesstuff/qfv",
+   "url": "https://github.com/lewisdoesstuff/qfv",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "librempeg/librempeg",
+   "url": "https://github.com/librempeg/librempeg",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "linkoovosh/LinkoArts-build",
+   "url": "https://github.com/linkoovosh/LinkoArts-build",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ljm-233/Xbgtasix",
+   "url": "https://github.com/ljm-233/Xbgtasix",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "lmdatech/gta6-leonida-atlas",
+   "url": "https://github.com/lmdatech/gta6-leonida-atlas",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "lowbit/leonida-enhanced-edition",
+   "url": "https://github.com/lowbit/leonida-enhanced-edition",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "luannzin/port-gellhorn",
+   "url": "https://github.com/luannzin/port-gellhorn",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "lynxnathan/rage-tools-vi",
+   "url": "https://github.com/lynxnathan/rage-tools-vi",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "mastersword64/GTA6-FM",
+   "url": "https://github.com/mastersword64/GTA6-FM",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "mathiash98/vodka-macos",
+   "url": "https://github.com/mathiash98/vodka-macos",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "maxritter/palmera",
+   "url": "https://github.com/maxritter/palmera",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "meetox80/6stars",
+   "url": "https://github.com/meetox80/6stars",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "metalwatch-vi/metalwatch-vi.github.io",
+   "url": "https://github.com/metalwatch-vi/metalwatch-vi.github.io",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "michaelpopi1/GTA-VI-Rich-Presence",
+   "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "mybugga/OpenSix",
+   "url": "https://github.com/mybugga/OpenSix",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "nineforge0/forge9",
+   "url": "https://github.com/nineforge0/forge9",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "nogueiraaaabb/aura",
+   "url": "https://github.com/nogueiraaaabb/aura",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "oakboat/gta6master",
+   "url": "https://github.com/oakboat/gta6master",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "omonkeyz/xbox-emulator",
+   "url": "https://github.com/omonkeyz/xbox-emulator",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "paryzius/ttpf-viewer",
+   "url": "https://github.com/paryzius/ttpf-viewer",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "paveledits/ScarlettMac",
+   "url": "https://github.com/paveledits/ScarlettMac",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "pbweb-studio/superhuman-mod",
+   "url": "https://github.com/pbweb-studio/superhuman-mod",
+   "category": "mod_code",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "peva3/enrage-vi",
+   "url": "https://github.com/peva3/enrage-vi",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "pixl27/ProjectReCity",
+   "url": "https://github.com/pixl27/ProjectReCity",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "pixl27/recity",
+   "url": "https://github.com/pixl27/recity",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "q8j-dev/gta-6-decompile",
+   "url": "https://github.com/q8j-dev/gta-6-decompile",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ragetools/openrage",
+   "url": "https://github.com/ragetools/openrage",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ranveersoni98/Xenora",
+   "url": "https://github.com/ranveersoni98/Xenora",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "recompdev/tequila",
+   "url": "https://github.com/recompdev/tequila",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "robin00795/gta6-real-car-logos",
+   "url": "https://github.com/robin00795/gta6-real-car-logos",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "rpatty-dev/PercyStar",
+   "url": "https://github.com/rpatty-dev/PercyStar",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "rpfexplorer/ViceViewerVI",
+   "url": "https://github.com/rpfexplorer/ViceViewerVI",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "sahib453/WinMac",
+   "url": "https://github.com/sahib453/WinMac",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "sammwyy/xvalkyrie",
+   "url": "https://github.com/sammwyy/xvalkyrie",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "sharpemu/sharpemu",
+   "url": "https://github.com/sharpemu/sharpemu",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "shitisix/native-victory-macos",
+   "url": "https://github.com/shitisix/native-victory-macos",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "signup098ezxs/Palm",
+   "url": "https://github.com/signup098ezxs/Palm",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "soldsawn/ps5-gta6-rawaim",
+   "url": "https://github.com/soldsawn/ps5-gta6-rawaim",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "srt54558/macbox-gdk",
+   "url": "https://github.com/srt54558/macbox-gdk",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ssyst3mfr/leonida-undead",
+   "url": "https://github.com/ssyst3mfr/leonida-undead",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "ssyst3mfr/leonida-voices",
+   "url": "https://github.com/ssyst3mfr/leonida-voices",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "tadikwa/twinport",
+   "url": "https://github.com/tadikwa/twinport",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "tarekmania/gta6-namehash",
+   "url": "https://github.com/tarekmania/gta6-namehash",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "trevaun23/ViceNET",
+   "url": "https://github.com/trevaun23/ViceNET",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "tshadofr/Leila",
+   "url": "https://github.com/tshadofr/Leila",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "utkarshxdev/xcl-mac",
+   "url": "https://github.com/utkarshxdev/xcl-mac",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "v3ry/taxi-leonida",
+   "url": "https://github.com/v3ry/taxi-leonida",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "viper-community/viper",
+   "url": "https://github.com/viper-community/viper",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "vix0e0e/VIctory-LITE",
+   "url": "https://github.com/vix0e0e/VIctory-LITE",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "voidgrain/vice-suite",
+   "url": "https://github.com/voidgrain/vice-suite",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "vyksav/4PlayersCoop",
+   "url": "https://github.com/vyksav/4PlayersCoop",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "windystrife/ps5-vicefx",
+   "url": "https://github.com/windystrife/ps5-vicefx",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "xSavunBeyHD/redline",
+   "url": "https://github.com/xSavunBeyHD/redline",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "zeozeozeo/rpf9",
+   "url": "https://github.com/zeozeozeo/rpf9",
+   "category": "extractor_explorer",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "zexrox/vehicle-forge",
+   "url": "https://github.com/zexrox/vehicle-forge",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "zhangheng815323856/GTA6-Asset-Info",
+   "url": "https://github.com/zhangheng815323856/GTA6-Asset-Info",
+   "category": "data_format_docs",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  },
+  {
+   "repo": "zortos293/XSEmu",
+   "url": "https://github.com/zortos293/XSEmu",
+   "category": "runtime_other",
+   "status": "indexed_pullable",
+   "input": "own-copy plain files where tool needs game data",
+   "ships_game_assets": false
+  }
+ ]
+}
