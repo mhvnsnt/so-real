@@ -1,0 +1,50 @@
+{
+ "routes": {
+  "Leonida \u2192 Liberty City (I-95)": [
+   "Vice City/Leonida \u2014 HOTEL MAR / CLUB VIXEN",
+   "West Palm Beach",
+   "Orlando/Ambrosia",
+   "Daytona",
+   "Jacksonville",
+   "Savannah",
+   "Charleston",
+   "Raleigh",
+   "Richmond",
+   "Capital City/DC",
+   "Baltimore",
+   "Philadelphia",
+   "Liberty City/NYC"
+  ],
+  "Leonida \u2192 Los Santos (I-10)": [
+   "Vice City/Leonida \u2014 HOTEL MAR / CLUB VIXEN",
+   "Daytona",
+   "Jacksonville",
+   "Mount Kalaga/Tallahassee",
+   "Port Gellhorn/Pensacola",
+   "Mobile",
+   "New Bordeaux/New Orleans",
+   "Baton Rouge",
+   "Houston",
+   "San Antonio",
+   "El Paso",
+   "Tucson",
+   "Phoenix",
+   "Los Santos/Los Angeles"
+  ]
+ },
+ "frames": 27,
+ "lod": [
+  "hero 0-300m combined quality",
+  "district",
+  "region",
+  "world fog"
+ ],
+ "camera": [
+  "chase",
+  "cinematic side",
+  "interior passenger",
+  "aerial route"
+ ],
+ "playable_later": true,
+ "gameplay_required": false
+}
