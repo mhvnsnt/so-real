@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+outputs/
+.cache/
+.DS_Store
+nedo/collision/lib/*.so

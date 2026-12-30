@@ -1,0 +1,55 @@
+{
+ "cape_options": "universal-walk-leonida-v37/work/cape_OPTIONS.json defaults merged v35/v37",
+ "floor": "v20",
+ "locked": {
+  "asphalt": {
+   "tint": 0.24,
+   "rough_scale": 0.52,
+   "specular": 0.85,
+   "coat": 0.4,
+   "coat_rough": 0.22
+  },
+  "athr_max": 0.08,
+  "blur_glossy": 0.15,
+  "bounces": 6,
+  "car_paint": "clearcoat 1.0/0.05",
+  "clamp_indirect": 10.0,
+  "crf": 16,
+  "girl_cap": 768,
+  "glass_roughness": 0.07,
+  "glossy_bounces": 6,
+  "hdri_strength": 1.05,
+  "oidn": true,
+  "ped_cap": 768,
+  "prop_cap": 384,
+  "res": [
+   1280,
+   720
+  ],
+  "samples_min": 2,
+  "texcap_city": 512,
+  "wet_gutter": {
+   "coat": 0.6,
+   "coat_rough": 0.12,
+   "rough_scale": 0.38
+  }
+ },
+ "owner": "Cape graft lane, Fringe inventory no duplicate",
+ "preset": "so-real-quality-convergence-v39",
+ "rule": "Every scene/proof render uses this preset or higher; boards/diagrams are not scene proof and must be labelled board. v38 board lacked district reflections/ground because it was a diagram, not a render.",
+ "signed": "Muse Fringe",
+ "root_cause": [
+  "combined_graft.build() never called in v35/v37 scene.py - district skyline/props/storefronts not executed, OPTIONS printed only",
+  "ASPH wet road dialled down v17: rough_scale 0.52->0.85 specular 0.85->0.45 coat 0.40->0.12; restore v15",
+  "HDRI 2K downscaled 512x512 by texcap loop; exempt HDRI",
+  "drivers SAMPLES2/TEXCAP512 vs Cape district proof SAMPLES32/TEXCAP2048; full60 target 8-16/1024",
+  "QUALITYGATE still v20 floor; raise gate",
+  "comment-swallowed: caustics, transparent bounces, PERSIST"
+ ],
+ "target": {
+  "samples_full60": "8-16",
+  "samples_proof_still": 32,
+  "texcap_city": 1024,
+  "hdri": "2K exempt from texcap"
+ }
+}

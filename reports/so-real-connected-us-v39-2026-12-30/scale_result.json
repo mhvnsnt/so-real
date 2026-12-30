@@ -1,0 +1,55 @@
+{
+ "unit": "1 unit = 1 metre",
+ "los_angeles": [
+  34.0522,
+  -118.2437
+ ],
+ "miami": [
+  25.7617,
+  -80.1918
+ ],
+ "straight_line_m": 3758769,
+ "straight_line_mi": 2335.6,
+ "straight_line_km": 3758.8,
+ "la_offset_from_miami_m": {
+  "east": -3667739,
+  "north": 921862
+ },
+ "la_offset_mi": {
+  "east": -2279.0,
+  "north": 572.8
+ },
+ "streaming": {
+  "cell_m": 512,
+  "origin_rebase_m": 2048,
+  "coord": "float64 world, float32 cell-local",
+  "lod": [
+   "HLOD region",
+   "LOD0 district",
+   "LOD1 block",
+   "LOD2 prop"
+  ]
+ },
+ "regions": {
+  "san_andreas_ca": {
+   "anchor": "LA offset above",
+   "base": "GTA V lawful own-copy"
+  },
+  "leonida_fl": {
+   "anchor": [
+    0,
+    0
+   ],
+   "base": "GTA VI top layer, own-copy pipeline"
+  },
+  "middle": {
+   "state": "reserved corridor, not filled",
+   "route": "I-10 spline LA->Miami"
+  }
+ },
+ "travel": {
+  "drive_70mph_h": 33.4,
+  "note": "literal scale; fast-travel/flight + time-scale for show cuts"
+ }
+}
+SCALE PASS

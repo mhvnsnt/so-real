@@ -1,0 +1,75 @@
+[
+ {
+  "file": "Kiriko-textured.glb",
+  "bytes": 58383256,
+  "sha256": "61350ac11f0f8789",
+  "prims": 31,
+  "verts": 261842,
+  "tris": 365505,
+  "uv_prims": 31,
+  "skinned_prims": 30,
+  "morph_targets": 9005,
+  "joints": 870,
+  "animations": 0,
+  "gate": {
+   "has_uv": true,
+   "skinned": true,
+   "has_morphs": true
+  }
+ },
+ {
+  "file": "Adri-served.glb",
+  "bytes": 4199500,
+  "sha256": "e717a9ae61768a26",
+  "prims": 18,
+  "verts": 22852,
+  "tris": 40674,
+  "uv_prims": 18,
+  "skinned_prims": 18,
+  "morph_targets": 0,
+  "joints": 727,
+  "animations": 3,
+  "gate": {
+   "has_uv": true,
+   "skinned": true,
+   "has_morphs": false
+  }
+ },
+ {
+  "file": "megami-a2only.glb",
+  "bytes": 35732196,
+  "sha256": "a632bd899fd11675",
+  "prims": 31,
+  "verts": 1348495,
+  "tris": 2186088,
+  "uv_prims": 20,
+  "skinned_prims": 26,
+  "morph_targets": 0,
+  "joints": 491,
+  "animations": 0,
+  "gate": {
+   "has_uv": true,
+   "skinned": true,
+   "has_morphs": false
+  }
+ },
+ {
+  "file": "adri-hair1.glb",
+  "bytes": 14915516,
+  "sha256": "cc4b3563763b6868",
+  "prims": 9,
+  "verts": 82070,
+  "tris": 123192,
+  "uv_prims": 9,
+  "skinned_prims": 9,
+  "morph_targets": 0,
+  "joints": 816,
+  "animations": 0,
+  "gate": {
+   "has_uv": true,
+   "skinned": true,
+   "has_morphs": false
+  }
+ }
+]
+TOPOLOGY-AUDIT PASS 4 files

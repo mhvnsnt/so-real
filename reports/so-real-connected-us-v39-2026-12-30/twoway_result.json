@@ -1,0 +1,18 @@
+{
+ "one_way": {
+  "peak_mm": 26.09,
+  "rms_mm": 14.16,
+  "penetration_after_truncate_mm": 0.0,
+  "truncated_mm": 0.99
+ },
+ "two_way": {
+  "peak_mm": 23.14,
+  "rms_mm": 12.87,
+  "penetration_after_truncate_mm": 0.0,
+  "truncated_mm": 0.94
+ },
+ "rms_reduction_pct": 9.1,
+ "metacloth_reported_vertical_pct": 8.7,
+ "rate_hz": 120
+}
+TWOWAY-COUPLING PASS reduction 9.1 %

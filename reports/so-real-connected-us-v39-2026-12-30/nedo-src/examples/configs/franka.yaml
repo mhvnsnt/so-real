@@ -1,0 +1,30 @@
+base_config: ../../config.yaml
+sequence: ../../../nedo-examples/franka
+material:
+  density: 0.25
+  tri_ke: 18.0
+  tri_ka: 35.0
+  edge_ke: 0.0016
+  friction: 0.65
+  cloth_friction: 0.45
+physics:
+  damping_rate: 6.0
+  body_contact_radius: 0.01
+  body_contact_stiffness: 650.0
+  cloth_contact_radius: 0.003
+  cloth_contact_stiffness: 150.0
+  friction_eps: 0.02
+solver:
+  iterations: 5
+  query_radius: 0.007
+  filter_rings: 1
+  graph_pair_reserve: [262144, 524288]
+  grid_row_reserve: [512, 768]
+hold_seconds: 2.0
+save_stride: 10
+check_stride: 60
+render:
+  center: [-0.06, 0.3, 0.48]
+  parallel_scale: 0.675
+  resolution: [1920, 1080]
+  direction: [0.0, 2.0, -3.0]
