@@ -1,0 +1,151 @@
+{
+ "source": "12 pulled repos, see so-real-v63-modstack/REGISTRY.md",
+ "clothing_slots": [
+  {
+   "slot": 0,
+   "gta_component": "head"
+  },
+  {
+   "slot": 1,
+   "gta_component": "mask"
+  },
+  {
+   "slot": 2,
+   "gta_component": "hair"
+  },
+  {
+   "slot": 3,
+   "gta_component": "torso"
+  },
+  {
+   "slot": 4,
+   "gta_component": "legs"
+  },
+  {
+   "slot": 5,
+   "gta_component": "bag"
+  },
+  {
+   "slot": 6,
+   "gta_component": "shoes"
+  },
+  {
+   "slot": 7,
+   "gta_component": "accessory"
+  },
+  {
+   "slot": 8,
+   "gta_component": "undershirt"
+  },
+  {
+   "slot": 9,
+   "gta_component": "armor"
+  },
+  {
+   "slot": 10,
+   "gta_component": "decals"
+  },
+  {
+   "slot": 11,
+   "gta_component": "jacket"
+  }
+ ],
+ "natives": {
+  "repo": "citizenfx/natives @5a6e2622",
+  "native_md_files": 6440,
+  "note": "per-native docs APP/AUDIO/BRAIN/CAM/PED/TASK/VEHICLE etc, registry verified"
+ },
+ "actions": {
+  "eat": {
+   "task": "TASK_PLAY_ANIM mp_player_inteface/eat prop bone-attached",
+   "upper_body_layer": true
+  },
+  "sleep": {
+   "task": "TASK_START_SCENARIO_IN_PLACE WORLD_HUMAN_SLEEPING",
+   "upper_body_layer": true
+  },
+  "drive": {
+   "task": "TASK_ENTER_VEHICLE + TASK_VEHICLE_DRIVE_WANDER",
+   "upper_body_layer": true
+  },
+  "club_dance": {
+   "task": "TASK_PLAY_ANIM anim@amb@nightclub@dancers",
+   "upper_body_layer": true
+  },
+  "talk": {
+   "task": "TASK_CHAT_TO_PED / facial anim",
+   "upper_body_layer": true
+  },
+  "sit": {
+   "task": "TASK_START_SCENARIO_AT_POSITION PROP_HUMAN_SEAT_CHAIR",
+   "upper_body_layer": true
+  },
+  "phone": {
+   "task": "TASK_USE_MOBILE_PHONE",
+   "upper_body_layer": true
+  },
+  "shop": {
+   "task": "TASK_GO_TO_COORD_ANY_MEANS + interact zone",
+   "upper_body_layer": true
+  },
+  "swim": {
+   "task": "TASK_SWIM_TO_COORD",
+   "upper_body_layer": true
+  },
+  "workout": {
+   "task": "WORLD_HUMAN_MUSCLE_FREE_WEIGHTS",
+   "upper_body_layer": true
+  }
+ },
+ "appearance_files": [
+  "illenium-appearance/fxmanifest.lua",
+  "illenium-appearance/client/blips.lua",
+  "illenium-appearance/client/client.lua",
+  "illenium-appearance/client/clothingitems.lua",
+  "illenium-appearance/client/common.lua",
+  "illenium-appearance/client/defaults.lua",
+  "illenium-appearance/client/editor.lua",
+  "illenium-appearance/client/outfitbag.lua",
+  "illenium-appearance/client/outfits.lua",
+  "illenium-appearance/client/props.lua",
+  "illenium-appearance/game/constants.lua",
+  "illenium-appearance/game/customization.lua",
+  "illenium-appearance/game/nui.lua",
+  "illenium-appearance/game/thumbnails.lua",
+  "illenium-appearance/game/util.lua",
+  "illenium-appearance/locales/ar.lua",
+  "illenium-appearance/locales/bg.lua",
+  "illenium-appearance/locales/cs.lua",
+  "illenium-appearance/locales/de.lua",
+  "illenium-appearance/locales/en.lua"
+ ],
+ "props": [
+  {
+   "slot": 0,
+   "gta_prop": "hat"
+  },
+  {
+   "slot": 1,
+   "gta_prop": "glasses"
+  },
+  {
+   "slot": 2,
+   "gta_prop": "ear"
+  },
+  {
+   "slot": 3,
+   "gta_prop": "watch"
+  },
+  {
+   "slot": 4,
+   "gta_prop": "bracelet"
+  }
+ ],
+ "streaming": {
+  "cell_m": 512,
+  "origin_rebase_m": 2048,
+  "mapmanager": "cfx-server-data mapmanager/spawnmanager",
+  "ymap_ytyp_ybn_ynv": "rage-cli/ragekit/conflicttool parsers pulled",
+  "lod": "rage-cli LOD lights + ragekit occluders"
+ }
+}
