@@ -1,0 +1,477 @@
+{
+ "scale": "1:40 (Leonida 86km2 vs Florida 138887km2 community estimate)",
+ "cities": [
+  {
+   "name": "Los Santos/Blaine (GTA5)",
+   "real_anchor": "LA/Southern California",
+   "lat": 34.05,
+   "lon": -118.24,
+   "gta_land_km2_est": 49.7
+  },
+  {
+   "name": "San Fierro (SA)",
+   "real_anchor": "San Francisco",
+   "lat": 37.77,
+   "lon": -122.42,
+   "gta_land_km2_est": 6
+  },
+  {
+   "name": "Las Venturas (SA)",
+   "real_anchor": "Las Vegas",
+   "lat": 36.17,
+   "lon": -115.14,
+   "gta_land_km2_est": 6
+  },
+  {
+   "name": "Liberty City (GTA4)",
+   "real_anchor": "New York City",
+   "lat": 40.71,
+   "lon": -74.01,
+   "gta_land_km2_est": 17
+  },
+  {
+   "name": "Alderney (GTA4)",
+   "real_anchor": "New Jersey",
+   "lat": 40.73,
+   "lon": -74.17,
+   "gta_land_km2_est": 8
+  },
+  {
+   "name": "Vice City/Leonida (GTA6)",
+   "real_anchor": "Miami/Florida",
+   "lat": 25.76,
+   "lon": -80.19,
+   "gta_land_km2_est": 86
+  },
+  {
+   "name": "Leonida Keys",
+   "real_anchor": "Florida Keys",
+   "lat": 24.55,
+   "lon": -81.78,
+   "gta_land_km2_est": 10
+  },
+  {
+   "name": "Port Gellhorn",
+   "real_anchor": "Florida panhandle",
+   "lat": 30.44,
+   "lon": -87.22,
+   "gta_land_km2_est": 12
+  },
+  {
+   "name": "Ambrosia",
+   "real_anchor": "Orlando/Central FL",
+   "lat": 28.54,
+   "lon": -81.38,
+   "gta_land_km2_est": 12
+  },
+  {
+   "name": "Mount Kalaga",
+   "real_anchor": "Appalachian/Georgia",
+   "lat": 35.0,
+   "lon": -83.0,
+   "gta_land_km2_est": 15
+  },
+  {
+   "name": "North Yankton",
+   "real_anchor": "North Dakota",
+   "lat": 46.8,
+   "lon": -100.8,
+   "gta_land_km2_est": 8
+  },
+  {
+   "name": "Carcer City",
+   "real_anchor": "Chicago (referenced)",
+   "lat": 41.88,
+   "lon": -87.63,
+   "gta_land_km2_est": 10
+  },
+  {
+   "name": "Capital City",
+   "real_anchor": "Washington DC (referenced)",
+   "lat": 38.9,
+   "lon": -77.03,
+   "gta_land_km2_est": 10
+  },
+  {
+   "name": "Chicago (Watch Dogs)",
+   "game": "Watch Dogs",
+   "real_anchor": "Chicago, IL",
+   "lat": 41.88,
+   "lon": -87.63,
+   "gta_land_km2_est": 12,
+   "tool_route": "community map viewers; layout reference only",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "SF Bay Area (Watch Dogs 2)",
+   "game": "Watch Dogs 2",
+   "real_anchor": "San Francisco/Oakland/Silicon Valley, CA",
+   "lat": 37.77,
+   "lon": -122.42,
+   "gta_land_km2_est": 18,
+   "tool_route": "layout reference; overlaps San Fierro slot - merge best-of-both",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Lost Heaven (Mafia)",
+   "game": "Mafia",
+   "real_anchor": "Chicago-inspired, IL",
+   "lat": 41.9,
+   "lon": -87.65,
+   "gta_land_km2_est": 8,
+   "tool_route": "Mafia mod tools; period district slot",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Empire Bay (Mafia II)",
+   "game": "Mafia II",
+   "real_anchor": "NYC-inspired, NY",
+   "lat": 40.75,
+   "lon": -73.99,
+   "gta_land_km2_est": 10,
+   "tool_route": "layout reference; Liberty City neighbour",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "New Bordeaux (Mafia III)",
+   "game": "Mafia III",
+   "real_anchor": "New Orleans, LA",
+   "lat": 29.95,
+   "lon": -90.07,
+   "gta_land_km2_est": 14,
+   "tool_route": "layout reference; Gulf corridor fills LS-Leonida gap",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Stilwater (Saints Row)",
+   "game": "Saints Row 1/2",
+   "real_anchor": "Detroit/Baltimore/Chicago mix",
+   "lat": 42.33,
+   "lon": -83.05,
+   "gta_land_km2_est": 12,
+   "tool_route": "layout reference; Great Lakes slot",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Steelport (Saints Row 3/4)",
+   "game": "Saints Row",
+   "real_anchor": "Pittsburgh-inspired, PA",
+   "lat": 40.44,
+   "lon": -79.99,
+   "gta_land_km2_est": 10,
+   "tool_route": "layout reference",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Santo Ileso (Saints Row 2022)",
+   "game": "Saints Row",
+   "real_anchor": "American Southwest (AZ/NM)",
+   "lat": 33.45,
+   "lon": -112.07,
+   "gta_land_km2_est": 16,
+   "tool_route": "layout reference; desert corridor",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Hope County (Far Cry 5)",
+   "game": "Far Cry 5",
+   "real_anchor": "Montana",
+   "lat": 47.0,
+   "lon": -110.0,
+   "gta_land_km2_est": 20,
+   "tool_route": "Far Cry map editor community; rural/northwest fill",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "RDR2 States (Lemoyne/New Hanover/West Elizabeth/Ambarino/New Austin)",
+   "game": "RDR2",
+   "real_anchor": "South/Central/West US frontier",
+   "lat": 35.5,
+   "lon": -98.0,
+   "gta_land_km2_est": 60,
+   "tool_route": "CodeWalker RDR2 support; frontier/historical layer",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Commonwealth (Fallout 4)",
+   "game": "Fallout 4",
+   "real_anchor": "Boston, MA",
+   "lat": 42.36,
+   "lon": -71.06,
+   "gta_land_km2_est": 15,
+   "tool_route": "Creation Kit community mapping",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Capital Wasteland (Fallout 3)",
+   "game": "Fallout 3",
+   "real_anchor": "Washington DC",
+   "lat": 38.9,
+   "lon": -77.03,
+   "gta_land_km2_est": 12,
+   "tool_route": "GECK community; Capital City neighbour",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Mojave (Fallout New Vegas)",
+   "game": "Fallout NV",
+   "real_anchor": "Las Vegas, NV",
+   "lat": 36.17,
+   "lon": -115.14,
+   "gta_land_km2_est": 20,
+   "tool_route": "GECK; Las Venturas desert merge",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Appalachia (Fallout 76)",
+   "game": "Fallout 76",
+   "real_anchor": "West Virginia",
+   "lat": 38.6,
+   "lon": -80.6,
+   "gta_land_km2_est": 25,
+   "tool_route": "layout reference; Mount Kalaga neighbour",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Manhattan (Spider-Man)",
+   "game": "Marvel's Spider-Man",
+   "real_anchor": "New York City, NY",
+   "lat": 40.78,
+   "lon": -73.97,
+   "gta_land_km2_est": 12,
+   "tool_route": "layout/verticality reference; Liberty City merge",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Empire City (inFamous)",
+   "game": "inFamous",
+   "real_anchor": "Seattle-inspired, WA",
+   "lat": 47.61,
+   "lon": -122.33,
+   "gta_land_km2_est": 10,
+   "tool_route": "layout reference; Pacific NW fill",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Farewell Oregon (Days Gone)",
+   "game": "Days Gone",
+   "real_anchor": "Oregon",
+   "lat": 44.0,
+   "lon": -121.5,
+   "gta_land_km2_est": 20,
+   "tool_route": "layout reference; Pacific NW rural",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Colorado (Forza Horizon 1)",
+   "game": "Forza Horizon",
+   "real_anchor": "Colorado",
+   "lat": 39.5,
+   "lon": -105.5,
+   "gta_land_km2_est": 18,
+   "tool_route": "layout/road reference",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Texas (FH?/The Crew corridor)",
+   "game": "Forza/The Crew",
+   "real_anchor": "Texas",
+   "lat": 31.0,
+   "lon": -99.0,
+   "gta_land_km2_est": 25,
+   "tool_route": "road corridor reference",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Detroit (Detroit Become Human)",
+   "game": "Detroit: Become Human",
+   "real_anchor": "Detroit, MI",
+   "lat": 42.33,
+   "lon": -83.05,
+   "gta_land_km2_est": 8,
+   "tool_route": "district/look reference; Stilwater merge",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "LA/NYC (True Crime)",
+   "game": "True Crime",
+   "real_anchor": "Los Angeles / New York",
+   "lat": 34.05,
+   "lon": -118.24,
+   "gta_land_km2_est": 15,
+   "tool_route": "layout reference; LS/Liberty merge",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Miami (Scarface)",
+   "game": "Scarface: The World Is Yours",
+   "real_anchor": "Miami, FL",
+   "lat": 25.76,
+   "lon": -80.19,
+   "gta_land_km2_est": 10,
+   "tool_route": "layout reference; Leonida merge",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "Driver Cities (Miami/SF/NYC/LA/Chicago/Vegas)",
+   "game": "Driver series",
+   "real_anchor": "Multiple US",
+   "lat": 39.0,
+   "lon": -98.0,
+   "gta_land_km2_est": 15,
+   "tool_route": "layout reference per city slot",
+   "source": "layout/research reference, no game assets pulled"
+  },
+  {
+   "name": "The Crew USA",
+   "game": "The Crew 1/2",
+   "real_anchor": "Whole USA compressed",
+   "lat": 39.8,
+   "lon": -98.5,
+   "gta_land_km2_est": 80,
+   "tool_route": "whole-USA compression reference for our 1:40 fit",
+   "source": "layout/research reference, no game assets pulled"
+  }
+ ],
+ "routes": [
+  {
+   "from": "Los Santos/Blaine (GTA5)",
+   "to": "Vice City/Leonida (GTA6)",
+   "real_mi": 2336,
+   "gta_scale_mi": 58.4,
+   "drive_min_60mph": 58
+  },
+  {
+   "from": "Los Santos/Blaine (GTA5)",
+   "to": "Liberty City (GTA4)",
+   "real_mi": 2445,
+   "gta_scale_mi": 61.1,
+   "drive_min_60mph": 61
+  },
+  {
+   "from": "Liberty City (GTA4)",
+   "to": "Vice City/Leonida (GTA6)",
+   "real_mi": 1092,
+   "gta_scale_mi": 27.3,
+   "drive_min_60mph": 27
+  },
+  {
+   "from": "Los Santos/Blaine (GTA5)",
+   "to": "San Fierro (SA)",
+   "real_mi": 347,
+   "gta_scale_mi": 8.7,
+   "drive_min_60mph": 9
+  },
+  {
+   "from": "Vice City/Leonida (GTA6)",
+   "to": "Ambrosia",
+   "real_mi": 206,
+   "gta_scale_mi": 5.1,
+   "drive_min_60mph": 5
+  },
+  {
+   "from": "Chicago (Watch Dogs)",
+   "to": "Liberty City (GTA4)",
+   "real_mi": 711,
+   "gta_scale_mi": 17.8,
+   "drive_min_60mph": 18
+  },
+  {
+   "from": "New Bordeaux (Mafia III)",
+   "to": "Vice City/Leonida (GTA6)",
+   "real_mi": 669,
+   "gta_scale_mi": 16.7,
+   "drive_min_60mph": 17
+  },
+  {
+   "from": "New Bordeaux (Mafia III)",
+   "to": "Los Santos/Blaine (GTA5)",
+   "real_mi": 1669,
+   "gta_scale_mi": 41.7,
+   "drive_min_60mph": 42
+  },
+  {
+   "from": "Hope County (Far Cry 5)",
+   "to": "Los Santos/Blaine (GTA5)",
+   "real_mi": 993,
+   "gta_scale_mi": 24.8,
+   "drive_min_60mph": 25
+  },
+  {
+   "from": "Commonwealth (Fallout 4)",
+   "to": "Liberty City (GTA4)",
+   "real_mi": 190,
+   "gta_scale_mi": 4.8,
+   "drive_min_60mph": 5
+  },
+  {
+   "from": "Empire City (inFamous)",
+   "to": "San Fierro (SA)",
+   "real_mi": 680,
+   "gta_scale_mi": 17.0,
+   "drive_min_60mph": 17
+  },
+  {
+   "from": "Santo Ileso (Saints Row 2022)",
+   "to": "Las Venturas (SA)",
+   "real_mi": 256,
+   "gta_scale_mi": 6.4,
+   "drive_min_60mph": 6
+  },
+  {
+   "from": "Stilwater (Saints Row)",
+   "to": "Chicago (Watch Dogs)",
+   "real_mi": 237,
+   "gta_scale_mi": 5.9,
+   "drive_min_60mph": 6
+  }
+ ],
+ "lod": {
+  "hero": "0-300m combined-base quality",
+  "district": "300m-2km actual modules",
+  "region": "2-20km footprint extrusion",
+  "world": ">20km silhouette+fog"
+ },
+ "systems": {
+  "physics": [
+   "vehicle handling/damage",
+   "pedestrian ragdoll/Euphoria-style",
+   "cloth+softbody runtime +4mm",
+   "water/buoyancy",
+   "weather/day-night"
+  ],
+  "animation": [
+   "locomotion blend",
+   "enter/exit vehicle",
+   "eat/sleep/drive/dance/club",
+   "gesture/interaction",
+   "cutscene camera timeline"
+  ],
+  "life_sim": [
+   "needs",
+   "jobs",
+   "housing",
+   "travel routes",
+   "district population"
+  ]
+ },
+ "districts_kept": [
+  "Hotel Mar",
+  "Club Vixen",
+  "Cafe Sol",
+  "Bar Azul"
+ ],
+ "quality_rule": "new areas same quality as old, combined base, deletions 0",
+ "inventory": {
+  "held_wired": "37 city slots anchored",
+  "tools": [
+   "CodeWalker",
+   "OpenIV/OpenVI",
+   "SixNG slots",
+   "Creation Kit/GECK mapping",
+   "Far Cry editor community",
+   "The Crew USA compression reference"
+  ],
+  "missing": "actual meshes from these games - own-copy extraction slots only, none claimed"
+ }
+}
