@@ -1,0 +1,168 @@
+{
+ "scale": "1:40 (Leonida 86km2 vs Florida 138887km2 community estimate)",
+ "cities": [
+  {
+   "name": "Los Santos/Blaine (GTA5)",
+   "real_anchor": "LA/Southern California",
+   "lat": 34.05,
+   "lon": -118.24,
+   "gta_land_km2_est": 49.7
+  },
+  {
+   "name": "San Fierro (SA)",
+   "real_anchor": "San Francisco",
+   "lat": 37.77,
+   "lon": -122.42,
+   "gta_land_km2_est": 6
+  },
+  {
+   "name": "Las Venturas (SA)",
+   "real_anchor": "Las Vegas",
+   "lat": 36.17,
+   "lon": -115.14,
+   "gta_land_km2_est": 6
+  },
+  {
+   "name": "Liberty City (GTA4)",
+   "real_anchor": "New York City",
+   "lat": 40.71,
+   "lon": -74.01,
+   "gta_land_km2_est": 17
+  },
+  {
+   "name": "Alderney (GTA4)",
+   "real_anchor": "New Jersey",
+   "lat": 40.73,
+   "lon": -74.17,
+   "gta_land_km2_est": 8
+  },
+  {
+   "name": "Vice City/Leonida (GTA6)",
+   "real_anchor": "Miami/Florida",
+   "lat": 25.76,
+   "lon": -80.19,
+   "gta_land_km2_est": 86
+  },
+  {
+   "name": "Leonida Keys",
+   "real_anchor": "Florida Keys",
+   "lat": 24.55,
+   "lon": -81.78,
+   "gta_land_km2_est": 10
+  },
+  {
+   "name": "Port Gellhorn",
+   "real_anchor": "Florida panhandle",
+   "lat": 30.44,
+   "lon": -87.22,
+   "gta_land_km2_est": 12
+  },
+  {
+   "name": "Ambrosia",
+   "real_anchor": "Orlando/Central FL",
+   "lat": 28.54,
+   "lon": -81.38,
+   "gta_land_km2_est": 12
+  },
+  {
+   "name": "Mount Kalaga",
+   "real_anchor": "Appalachian/Georgia",
+   "lat": 35.0,
+   "lon": -83.0,
+   "gta_land_km2_est": 15
+  },
+  {
+   "name": "North Yankton",
+   "real_anchor": "North Dakota",
+   "lat": 46.8,
+   "lon": -100.8,
+   "gta_land_km2_est": 8
+  },
+  {
+   "name": "Carcer City",
+   "real_anchor": "Chicago (referenced)",
+   "lat": 41.88,
+   "lon": -87.63,
+   "gta_land_km2_est": 10
+  },
+  {
+   "name": "Capital City",
+   "real_anchor": "Washington DC (referenced)",
+   "lat": 38.9,
+   "lon": -77.03,
+   "gta_land_km2_est": 10
+  }
+ ],
+ "routes": [
+  {
+   "from": "Los Santos/Blaine (GTA5)",
+   "to": "Vice City/Leonida (GTA6)",
+   "real_mi": 2336,
+   "gta_scale_mi": 58.4,
+   "drive_min_60mph": 58
+  },
+  {
+   "from": "Los Santos/Blaine (GTA5)",
+   "to": "Liberty City (GTA4)",
+   "real_mi": 2445,
+   "gta_scale_mi": 61.1,
+   "drive_min_60mph": 61
+  },
+  {
+   "from": "Liberty City (GTA4)",
+   "to": "Vice City/Leonida (GTA6)",
+   "real_mi": 1092,
+   "gta_scale_mi": 27.3,
+   "drive_min_60mph": 27
+  },
+  {
+   "from": "Los Santos/Blaine (GTA5)",
+   "to": "San Fierro (SA)",
+   "real_mi": 347,
+   "gta_scale_mi": 8.7,
+   "drive_min_60mph": 9
+  },
+  {
+   "from": "Vice City/Leonida (GTA6)",
+   "to": "Ambrosia",
+   "real_mi": 206,
+   "gta_scale_mi": 5.1,
+   "drive_min_60mph": 5
+  }
+ ],
+ "lod": {
+  "hero": "0-300m combined-base quality",
+  "district": "300m-2km actual modules",
+  "region": "2-20km footprint extrusion",
+  "world": ">20km silhouette+fog"
+ },
+ "systems": {
+  "physics": [
+   "vehicle handling/damage",
+   "pedestrian ragdoll/Euphoria-style",
+   "cloth+softbody runtime +4mm",
+   "water/buoyancy",
+   "weather/day-night"
+  ],
+  "animation": [
+   "locomotion blend",
+   "enter/exit vehicle",
+   "eat/sleep/drive/dance/club",
+   "gesture/interaction",
+   "cutscene camera timeline"
+  ],
+  "life_sim": [
+   "needs",
+   "jobs",
+   "housing",
+   "travel routes",
+   "district population"
+  ]
+ },
+ "districts_kept": [
+  "Hotel Mar",
+  "Club Vixen",
+  "Cafe Sol",
+  "Bar Azul"
+ ]
+}
