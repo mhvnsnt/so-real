@@ -1,0 +1,2151 @@
+{
+  "meta": {
+    "title": "So Real connected GTA United States registry",
+    "version": "v64 lane B",
+    "author": "Muse Fringe",
+    "scale": "1:225",
+    "scale_denominator": 225,
+    "playable_band_note": "Midpoint of v39 1:200-1:250 playable band",
+    "projection": "equirectangular about 39N,-98; x east, y north, playable metres",
+    "origin": {
+      "lat": 39.0,
+      "lon": -98.0
+    },
+    "streaming_cell_playable_m": 512.0,
+    "project_eagle_note": "City list/layout concept only from projecteaglemod.games/world/map as relayed; NO Project Eagle assets downloaded. Stolen-work controversy claims noted - do not pull its assets.",
+    "liberty_preservation_note": "Liberty City Preservation Project GTA IV->GTA V/FiveM noted as route for Liberty City; no assets pulled in this lane.",
+    "counts": {
+      "cities": 37,
+      "canon": 24,
+      "rockstar_universe": 4,
+      "project_eagle_originals": 9,
+      "routes": 11,
+      "unique_streaming_cells": 30
+    },
+    "playable_extent_m": {
+      "x_min": -9488.8,
+      "x_max": 10358.8,
+      "y_min": -6837.7,
+      "y_max": 3201.8,
+      "width_km": 19.85,
+      "height_km": 10.04
+    }
+  },
+  "cities": [
+    {
+      "id": "liberty_city",
+      "name": "Liberty City",
+      "real_world_anchor": "New York City, NY",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "games": [
+        "GTA III",
+        "GTA LCS",
+        "GTA IV",
+        "GTA EFLC",
+        "GTA Chinatown Wars"
+      ],
+      "era": "1998/2001/2008-09",
+      "source": "canon",
+      "kind": "major",
+      "notes": "III/LCS island version and IV HD version same anchor; Liberty City Preservation Project (IV->V/FiveM) noted, no assets pulled here",
+      "playable_1_225": {
+        "x_m": 9225.6,
+        "y_m": 841.7,
+        "x_km": 9.226,
+        "y_km": 0.842
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          18,
+          1
+        ],
+        "cell_id": "18,1",
+        "neighbours_3x3": [
+          "17,0",
+          "17,1",
+          "17,2",
+          "18,0",
+          "18,1",
+          "18,2",
+          "19,0",
+          "19,1",
+          "19,2"
+        ]
+      }
+    },
+    {
+      "id": "alderney",
+      "name": "Alderney",
+      "real_world_anchor": "Newark / northern New Jersey",
+      "lat": 40.7357,
+      "lon": -74.1724,
+      "games": [
+        "GTA IV",
+        "GTA EFLC"
+      ],
+      "era": "2008-09",
+      "source": "canon",
+      "kind": "major",
+      "notes": "State/city across river from Liberty City",
+      "playable_1_225": {
+        "x_m": 9161.6,
+        "y_m": 853.0,
+        "x_km": 9.162,
+        "y_km": 0.853
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          17,
+          1
+        ],
+        "cell_id": "17,1",
+        "neighbours_3x3": [
+          "16,0",
+          "16,1",
+          "16,2",
+          "17,0",
+          "17,1",
+          "17,2",
+          "18,0",
+          "18,1",
+          "18,2"
+        ]
+      }
+    },
+    {
+      "id": "vice_city",
+      "name": "Vice City",
+      "real_world_anchor": "Miami, FL",
+      "lat": 25.7617,
+      "lon": -80.1918,
+      "games": [
+        "GTA Vice City",
+        "GTA VCS",
+        "GTA VI"
+      ],
+      "era": "1984/1986/2026",
+      "source": "canon",
+      "kind": "major",
+      "notes": "Leonida capital in VI era",
+      "playable_1_225": {
+        "x_m": 6847.2,
+        "y_m": -6505.8,
+        "x_km": 6.847,
+        "y_km": -6.506
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          13,
+          -13
+        ],
+        "cell_id": "13,-13",
+        "neighbours_3x3": [
+          "12,-14",
+          "12,-13",
+          "12,-12",
+          "13,-14",
+          "13,-13",
+          "13,-12",
+          "14,-14",
+          "14,-13",
+          "14,-12"
+        ]
+      }
+    },
+    {
+      "id": "vice_beach",
+      "name": "Vice Beach",
+      "real_world_anchor": "Miami Beach, FL",
+      "lat": 25.7907,
+      "lon": -80.13,
+      "games": [
+        "GTA VI"
+      ],
+      "era": "2026",
+      "source": "canon_leonida",
+      "kind": "district",
+      "notes": "Leonida",
+      "playable_1_225": {
+        "x_m": 6871.0,
+        "y_m": -6491.6,
+        "x_km": 6.871,
+        "y_km": -6.492
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          13,
+          -13
+        ],
+        "cell_id": "13,-13",
+        "neighbours_3x3": [
+          "12,-14",
+          "12,-13",
+          "12,-12",
+          "13,-14",
+          "13,-13",
+          "13,-12",
+          "14,-14",
+          "14,-13",
+          "14,-12"
+        ]
+      }
+    },
+    {
+      "id": "leonida_keys",
+      "name": "Leonida Keys",
+      "real_world_anchor": "Key Largo / Florida Keys, FL",
+      "lat": 25.0865,
+      "lon": -80.4473,
+      "games": [
+        "GTA VI"
+      ],
+      "era": "2026",
+      "source": "canon_leonida",
+      "kind": "region",
+      "notes": "Leonida",
+      "playable_1_225": {
+        "x_m": 6749.0,
+        "y_m": -6837.7,
+        "x_km": 6.749,
+        "y_km": -6.838
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          13,
+          -14
+        ],
+        "cell_id": "13,-14",
+        "neighbours_3x3": [
+          "12,-15",
+          "12,-14",
+          "12,-13",
+          "13,-15",
+          "13,-14",
+          "13,-13",
+          "14,-15",
+          "14,-14",
+          "14,-13"
+        ]
+      }
+    },
+    {
+      "id": "grassrivers",
+      "name": "Grassrivers",
+      "real_world_anchor": "Everglades, FL",
+      "lat": 25.8517,
+      "lon": -80.891,
+      "games": [
+        "GTA VI"
+      ],
+      "era": "2026",
+      "source": "canon_leonida",
+      "kind": "region",
+      "notes": "Leonida wetlands",
+      "playable_1_225": {
+        "x_m": 6578.4,
+        "y_m": -6461.6,
+        "x_km": 6.578,
+        "y_km": -6.462
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          12,
+          -13
+        ],
+        "cell_id": "12,-13",
+        "neighbours_3x3": [
+          "11,-14",
+          "11,-13",
+          "11,-12",
+          "12,-14",
+          "12,-13",
+          "12,-12",
+          "13,-14",
+          "13,-13",
+          "13,-12"
+        ]
+      }
+    },
+    {
+      "id": "port_gellhorn",
+      "name": "Port Gellhorn",
+      "real_world_anchor": "Panama City, FL",
+      "lat": 30.1766,
+      "lon": -85.8055,
+      "games": [
+        "GTA VI"
+      ],
+      "era": "2026",
+      "source": "canon_leonida",
+      "kind": "town",
+      "notes": "Leonida panhandle coast",
+      "playable_1_225": {
+        "x_m": 4688.8,
+        "y_m": -4336.2,
+        "x_km": 4.689,
+        "y_km": -4.336
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          9,
+          -9
+        ],
+        "cell_id": "9,-9",
+        "neighbours_3x3": [
+          "8,-10",
+          "8,-9",
+          "8,-8",
+          "9,-10",
+          "9,-9",
+          "9,-8",
+          "10,-10",
+          "10,-9",
+          "10,-8"
+        ]
+      }
+    },
+    {
+      "id": "ambrosia",
+      "name": "Ambrosia",
+      "real_world_anchor": "Clewiston / Lake Okeechobee sugar country, FL",
+      "lat": 26.7537,
+      "lon": -80.9331,
+      "games": [
+        "GTA VI"
+      ],
+      "era": "2026",
+      "source": "canon_leonida",
+      "kind": "town",
+      "notes": "Leonida interior",
+      "playable_1_225": {
+        "x_m": 6562.2,
+        "y_m": -6018.3,
+        "x_km": 6.562,
+        "y_km": -6.018
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          12,
+          -12
+        ],
+        "cell_id": "12,-12",
+        "neighbours_3x3": [
+          "11,-13",
+          "11,-12",
+          "11,-11",
+          "12,-13",
+          "12,-12",
+          "12,-11",
+          "13,-13",
+          "13,-12",
+          "13,-11"
+        ]
+      }
+    },
+    {
+      "id": "mount_kalaga",
+      "name": "Mount Kalaga",
+      "real_world_anchor": "northern Leonida highlands proxy (Tallahassee uplands, FL)",
+      "lat": 30.4383,
+      "lon": -84.2807,
+      "games": [
+        "GTA VI"
+      ],
+      "era": "2026",
+      "source": "canon_leonida",
+      "kind": "region",
+      "notes": "Anchor is proxy; exact real counterpart not confirmed",
+      "playable_1_225": {
+        "x_m": 5275.0,
+        "y_m": -4207.6,
+        "x_km": 5.275,
+        "y_km": -4.208
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          10,
+          -9
+        ],
+        "cell_id": "10,-9",
+        "neighbours_3x3": [
+          "9,-10",
+          "9,-9",
+          "9,-8",
+          "10,-10",
+          "10,-9",
+          "10,-8",
+          "11,-10",
+          "11,-9",
+          "11,-8"
+        ]
+      }
+    },
+    {
+      "id": "los_santos",
+      "name": "Los Santos",
+      "real_world_anchor": "Los Angeles, CA",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "games": [
+        "GTA San Andreas",
+        "GTA V",
+        "GTA Online"
+      ],
+      "era": "1992/2013-present",
+      "source": "canon",
+      "kind": "major",
+      "notes": "SA and HD versions same anchor",
+      "playable_1_225": {
+        "x_m": -7783.6,
+        "y_m": -2431.5,
+        "x_km": -7.784,
+        "y_km": -2.432
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -16,
+          -5
+        ],
+        "cell_id": "-16,-5",
+        "neighbours_3x3": [
+          "-17,-6",
+          "-17,-5",
+          "-17,-4",
+          "-16,-6",
+          "-16,-5",
+          "-16,-4",
+          "-15,-6",
+          "-15,-5",
+          "-15,-4"
+        ]
+      }
+    },
+    {
+      "id": "san_fierro",
+      "name": "San Fierro",
+      "real_world_anchor": "San Francisco, CA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "major",
+      "notes": "",
+      "playable_1_225": {
+        "x_m": -9389.2,
+        "y_m": -602.1,
+        "x_km": -9.389,
+        "y_km": -0.602
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -19,
+          -2
+        ],
+        "cell_id": "-19,-2",
+        "neighbours_3x3": [
+          "-20,-3",
+          "-20,-2",
+          "-20,-1",
+          "-19,-3",
+          "-19,-2",
+          "-19,-1",
+          "-18,-3",
+          "-18,-2",
+          "-18,-1"
+        ]
+      }
+    },
+    {
+      "id": "las_venturas",
+      "name": "Las Venturas",
+      "real_world_anchor": "Las Vegas, NV",
+      "lat": 36.1699,
+      "lon": -115.1398,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "major",
+      "notes": "",
+      "playable_1_225": {
+        "x_m": -6590.2,
+        "y_m": -1390.8,
+        "x_km": -6.59,
+        "y_km": -1.391
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -13,
+          -3
+        ],
+        "cell_id": "-13,-3",
+        "neighbours_3x3": [
+          "-14,-4",
+          "-14,-3",
+          "-14,-2",
+          "-13,-4",
+          "-13,-3",
+          "-13,-2",
+          "-12,-4",
+          "-12,-3",
+          "-12,-2"
+        ]
+      }
+    },
+    {
+      "id": "paleto_bay",
+      "name": "Paleto Bay",
+      "real_world_anchor": "Morro Bay / San Simeon coast, CA",
+      "lat": 35.3658,
+      "lon": -120.8499,
+      "games": [
+        "GTA V",
+        "GTA Online"
+      ],
+      "era": "2013-present",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Blaine County",
+      "playable_1_225": {
+        "x_m": -8785.7,
+        "y_m": -1786.0,
+        "x_km": -8.786,
+        "y_km": -1.786
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -18,
+          -4
+        ],
+        "cell_id": "-18,-4",
+        "neighbours_3x3": [
+          "-19,-5",
+          "-19,-4",
+          "-19,-3",
+          "-18,-5",
+          "-18,-4",
+          "-18,-3",
+          "-17,-5",
+          "-17,-4",
+          "-17,-3"
+        ]
+      }
+    },
+    {
+      "id": "sandy_shores",
+      "name": "Sandy Shores",
+      "real_world_anchor": "Desert Shores / Salton Sea, CA",
+      "lat": 33.415,
+      "lon": -116.038,
+      "games": [
+        "GTA V",
+        "GTA Online"
+      ],
+      "era": "2013-present",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Blaine County",
+      "playable_1_225": {
+        "x_m": -6935.6,
+        "y_m": -2744.7,
+        "x_km": -6.936,
+        "y_km": -2.745
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -14,
+          -6
+        ],
+        "cell_id": "-14,-6",
+        "neighbours_3x3": [
+          "-15,-7",
+          "-15,-6",
+          "-15,-5",
+          "-14,-7",
+          "-14,-6",
+          "-14,-5",
+          "-13,-7",
+          "-13,-6",
+          "-13,-5"
+        ]
+      }
+    },
+    {
+      "id": "grapeseed",
+      "name": "Grapeseed",
+      "real_world_anchor": "Central Valley farm towns, CA",
+      "lat": 35.3733,
+      "lon": -119.0187,
+      "games": [
+        "GTA V",
+        "GTA Online"
+      ],
+      "era": "2013-present",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Anchor Bakersfield proxy",
+      "playable_1_225": {
+        "x_m": -8081.6,
+        "y_m": -1782.3,
+        "x_km": -8.082,
+        "y_km": -1.782
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -16,
+          -4
+        ],
+        "cell_id": "-16,-4",
+        "neighbours_3x3": [
+          "-17,-5",
+          "-17,-4",
+          "-17,-3",
+          "-16,-5",
+          "-16,-4",
+          "-16,-3",
+          "-15,-5",
+          "-15,-4",
+          "-15,-3"
+        ]
+      }
+    },
+    {
+      "id": "chumash",
+      "name": "Chumash",
+      "real_world_anchor": "Malibu, CA",
+      "lat": 34.0259,
+      "lon": -118.7798,
+      "games": [
+        "GTA V",
+        "GTA Online"
+      ],
+      "era": "2013-present",
+      "source": "canon",
+      "kind": "town",
+      "notes": "",
+      "playable_1_225": {
+        "x_m": -7989.8,
+        "y_m": -2444.5,
+        "x_km": -7.99,
+        "y_km": -2.444
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -16,
+          -5
+        ],
+        "cell_id": "-16,-5",
+        "neighbours_3x3": [
+          "-17,-6",
+          "-17,-5",
+          "-17,-4",
+          "-16,-6",
+          "-16,-5",
+          "-16,-4",
+          "-15,-6",
+          "-15,-5",
+          "-15,-4"
+        ]
+      }
+    },
+    {
+      "id": "angel_pine",
+      "name": "Angel Pine",
+      "real_world_anchor": "mountain towns west of Los Angeles proxy, CA",
+      "lat": 34.4483,
+      "lon": -119.2429,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Whetstone; anchor Ojai proxy",
+      "playable_1_225": {
+        "x_m": -8167.8,
+        "y_m": -2236.9,
+        "x_km": -8.168,
+        "y_km": -2.237
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -16,
+          -5
+        ],
+        "cell_id": "-16,-5",
+        "neighbours_3x3": [
+          "-17,-6",
+          "-17,-5",
+          "-17,-4",
+          "-16,-6",
+          "-16,-5",
+          "-16,-4",
+          "-15,-6",
+          "-15,-5",
+          "-15,-4"
+        ]
+      }
+    },
+    {
+      "id": "dillimore",
+      "name": "Dillimore",
+      "real_world_anchor": "Redlands / San Bernardino foothills proxy, CA",
+      "lat": 34.0556,
+      "lon": -117.1825,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Red County",
+      "playable_1_225": {
+        "x_m": -7375.6,
+        "y_m": -2429.9,
+        "x_km": -7.376,
+        "y_km": -2.43
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -15,
+          -5
+        ],
+        "cell_id": "-15,-5",
+        "neighbours_3x3": [
+          "-16,-6",
+          "-16,-5",
+          "-16,-4",
+          "-15,-6",
+          "-15,-5",
+          "-15,-4",
+          "-14,-6",
+          "-14,-5",
+          "-14,-4"
+        ]
+      }
+    },
+    {
+      "id": "palomino_creek",
+      "name": "Palomino Creek",
+      "real_world_anchor": "Riverside County proxy, CA",
+      "lat": 33.9533,
+      "lon": -117.3962,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Red County",
+      "playable_1_225": {
+        "x_m": -7457.8,
+        "y_m": -2480.2,
+        "x_km": -7.458,
+        "y_km": -2.48
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -15,
+          -5
+        ],
+        "cell_id": "-15,-5",
+        "neighbours_3x3": [
+          "-16,-6",
+          "-16,-5",
+          "-16,-4",
+          "-15,-6",
+          "-15,-5",
+          "-15,-4",
+          "-14,-6",
+          "-14,-5",
+          "-14,-4"
+        ]
+      }
+    },
+    {
+      "id": "montgomery",
+      "name": "Montgomery",
+      "real_world_anchor": "Inland Empire proxy, CA",
+      "lat": 34.0633,
+      "lon": -117.65,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Red County",
+      "playable_1_225": {
+        "x_m": -7555.4,
+        "y_m": -2426.1,
+        "x_km": -7.555,
+        "y_km": -2.426
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -15,
+          -5
+        ],
+        "cell_id": "-15,-5",
+        "neighbours_3x3": [
+          "-16,-6",
+          "-16,-5",
+          "-16,-4",
+          "-15,-6",
+          "-15,-5",
+          "-15,-4",
+          "-14,-6",
+          "-14,-5",
+          "-14,-4"
+        ]
+      }
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "real_world_anchor": "Central Valley proxy, CA",
+      "lat": 36.7378,
+      "lon": -119.7871,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Flint County; anchor Fresno proxy",
+      "playable_1_225": {
+        "x_m": -8377.1,
+        "y_m": -1111.7,
+        "x_km": -8.377,
+        "y_km": -1.112
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -17,
+          -3
+        ],
+        "cell_id": "-17,-3",
+        "neighbours_3x3": [
+          "-18,-4",
+          "-18,-3",
+          "-18,-2",
+          "-17,-4",
+          "-17,-3",
+          "-17,-2",
+          "-16,-4",
+          "-16,-3",
+          "-16,-2"
+        ]
+      }
+    },
+    {
+      "id": "fort_carson",
+      "name": "Fort Carson",
+      "real_world_anchor": "Barstow / Mojave proxy, CA",
+      "lat": 34.8958,
+      "lon": -117.0173,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Bone County",
+      "playable_1_225": {
+        "x_m": -7312.1,
+        "y_m": -2017.0,
+        "x_km": -7.312,
+        "y_km": -2.017
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -15,
+          -4
+        ],
+        "cell_id": "-15,-4",
+        "neighbours_3x3": [
+          "-16,-5",
+          "-16,-4",
+          "-16,-3",
+          "-15,-5",
+          "-15,-4",
+          "-15,-3",
+          "-14,-5",
+          "-14,-4",
+          "-14,-3"
+        ]
+      }
+    },
+    {
+      "id": "el_quebrados",
+      "name": "El Quebrados",
+      "real_world_anchor": "Mojave desert towns proxy, CA/NV",
+      "lat": 35.1469,
+      "lon": -115.4731,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Tierra Robada",
+      "playable_1_225": {
+        "x_m": -6718.4,
+        "y_m": -1893.6,
+        "x_km": -6.718,
+        "y_km": -1.894
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -14,
+          -4
+        ],
+        "cell_id": "-14,-4",
+        "neighbours_3x3": [
+          "-15,-5",
+          "-15,-4",
+          "-15,-3",
+          "-14,-5",
+          "-14,-4",
+          "-14,-3",
+          "-13,-5",
+          "-13,-4",
+          "-13,-3"
+        ]
+      }
+    },
+    {
+      "id": "bayside",
+      "name": "Bayside",
+      "real_world_anchor": "Marin / Sausalito, CA",
+      "lat": 37.8591,
+      "lon": -122.4853,
+      "games": [
+        "GTA San Andreas"
+      ],
+      "era": "1992",
+      "source": "canon",
+      "kind": "town",
+      "notes": "Tierra Robada, across bay from San Fierro",
+      "playable_1_225": {
+        "x_m": -9414.5,
+        "y_m": -560.7,
+        "x_km": -9.415,
+        "y_km": -0.561
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -19,
+          -2
+        ],
+        "cell_id": "-19,-2",
+        "neighbours_3x3": [
+          "-20,-3",
+          "-20,-2",
+          "-20,-1",
+          "-19,-3",
+          "-19,-2",
+          "-19,-1",
+          "-18,-3",
+          "-18,-2",
+          "-18,-1"
+        ]
+      }
+    },
+    {
+      "id": "carcer_city",
+      "name": "Carcer City",
+      "real_world_anchor": "Detroit, MI (also Cleveland influence)",
+      "lat": 42.3314,
+      "lon": -83.0458,
+      "games": [
+        "Manhunt",
+        "mentioned GTA III/IV/V",
+        "Project Eagle list"
+      ],
+      "era": "2003",
+      "source": "rockstar_universe",
+      "kind": "major",
+      "notes": "Not a playable GTA map; anchor is commonly cited basis, labelled approx",
+      "playable_1_225": {
+        "x_m": 5749.8,
+        "y_m": 1637.2,
+        "x_km": 5.75,
+        "y_km": 1.637
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          11,
+          3
+        ],
+        "cell_id": "11,3",
+        "neighbours_3x3": [
+          "10,2",
+          "10,3",
+          "10,4",
+          "11,2",
+          "11,3",
+          "11,4",
+          "12,2",
+          "12,3",
+          "12,4"
+        ]
+      }
+    },
+    {
+      "id": "bullworth",
+      "name": "Bullworth",
+      "real_world_anchor": "New England proxy (Concord, NH)",
+      "lat": 43.2081,
+      "lon": -71.5376,
+      "games": [
+        "Bully",
+        "Project Eagle list"
+      ],
+      "era": "2006",
+      "source": "rockstar_universe",
+      "kind": "town",
+      "notes": "Fictional New England town; no canonical real anchor",
+      "playable_1_225": {
+        "x_m": 10174.7,
+        "y_m": 2068.0,
+        "x_km": 10.175,
+        "y_km": 2.068
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          19,
+          4
+        ],
+        "cell_id": "19,4",
+        "neighbours_3x3": [
+          "18,3",
+          "18,4",
+          "18,5",
+          "19,3",
+          "19,4",
+          "19,5",
+          "20,3",
+          "20,4",
+          "20,5"
+        ]
+      }
+    },
+    {
+      "id": "cottonmouth",
+      "name": "Cottonmouth",
+      "real_world_anchor": "New Orleans, LA (approx)",
+      "lat": 29.9511,
+      "lon": -90.0715,
+      "games": [
+        "Manhunt 2",
+        "Project Eagle list"
+      ],
+      "era": "2007",
+      "source": "rockstar_universe",
+      "kind": "major",
+      "notes": "Basis approx; also Tampa influence cited",
+      "playable_1_225": {
+        "x_m": 3048.5,
+        "y_m": -4447.0,
+        "x_km": 3.048,
+        "y_km": -4.447
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          5,
+          -9
+        ],
+        "cell_id": "5,-9",
+        "neighbours_3x3": [
+          "4,-10",
+          "4,-9",
+          "4,-8",
+          "5,-10",
+          "5,-9",
+          "5,-8",
+          "6,-10",
+          "6,-9",
+          "6,-8"
+        ]
+      }
+    },
+    {
+      "id": "anywhere_city",
+      "name": "Anywhere City",
+      "real_world_anchor": "Chicago, IL (placement proxy only)",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "games": [
+        "GTA 2",
+        "Project Eagle list"
+      ],
+      "era": "2013 (GTA2 near-future)",
+      "source": "rockstar_universe",
+      "kind": "major",
+      "notes": "Fictional, no canonical real anchor; proxy only for connected-US layout, do not treat as canon",
+      "playable_1_225": {
+        "x_m": 3987.3,
+        "y_m": 1414.4,
+        "x_km": 3.987,
+        "y_km": 1.414
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          7,
+          2
+        ],
+        "cell_id": "7,2",
+        "neighbours_3x3": [
+          "6,1",
+          "6,2",
+          "6,3",
+          "7,1",
+          "7,2",
+          "7,3",
+          "8,1",
+          "8,2",
+          "8,3"
+        ]
+      }
+    },
+    {
+      "id": "capital_city",
+      "name": "Capital City",
+      "real_world_anchor": "Washington, DC",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred anchor; concept only",
+      "playable_1_225": {
+        "x_m": 8060.3,
+        "y_m": -45.6,
+        "x_km": 8.06,
+        "y_km": -0.046
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          15,
+          -1
+        ],
+        "cell_id": "15,-1",
+        "neighbours_3x3": [
+          "14,-2",
+          "14,-1",
+          "14,0",
+          "15,-2",
+          "15,-1",
+          "15,0",
+          "16,-2",
+          "16,-1",
+          "16,0"
+        ]
+      }
+    },
+    {
+      "id": "windy_bay",
+      "name": "Windy Bay",
+      "real_world_anchor": "Chicago, IL",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred anchor (Windy City); concept only. Shares proxy anchor with Anywhere City - layout must offset in build",
+      "playable_1_225": {
+        "x_m": 3987.3,
+        "y_m": 1414.4,
+        "x_km": 3.987,
+        "y_km": 1.414
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          7,
+          2
+        ],
+        "cell_id": "7,2",
+        "neighbours_3x3": [
+          "6,1",
+          "6,2",
+          "6,3",
+          "7,1",
+          "7,2",
+          "7,3",
+          "8,1",
+          "8,2",
+          "8,3"
+        ]
+      }
+    },
+    {
+      "id": "peachtree",
+      "name": "Peachtree",
+      "real_world_anchor": "Atlanta, GA",
+      "lat": 33.749,
+      "lon": -84.388,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred anchor; concept only",
+      "playable_1_225": {
+        "x_m": 5233.8,
+        "y_m": -2580.6,
+        "x_km": 5.234,
+        "y_km": -2.581
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          10,
+          -6
+        ],
+        "cell_id": "10,-6",
+        "neighbours_3x3": [
+          "9,-7",
+          "9,-6",
+          "9,-5",
+          "10,-7",
+          "10,-6",
+          "10,-5",
+          "11,-7",
+          "11,-6",
+          "11,-5"
+        ]
+      }
+    },
+    {
+      "id": "jackalope",
+      "name": "Jackalope",
+      "real_world_anchor": "Dallas, TX (Texas proxy)",
+      "lat": 32.7767,
+      "lon": -96.797,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred Texas anchor, exact city unconfirmed; concept only",
+      "playable_1_225": {
+        "x_m": 462.6,
+        "y_m": -3058.4,
+        "x_km": 0.463,
+        "y_km": -3.058
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          0,
+          -6
+        ],
+        "cell_id": "0,-6",
+        "neighbours_3x3": [
+          "-1,-7",
+          "-1,-6",
+          "-1,-5",
+          "0,-7",
+          "0,-6",
+          "0,-5",
+          "1,-7",
+          "1,-6",
+          "1,-5"
+        ]
+      }
+    },
+    {
+      "id": "bison_city",
+      "name": "Bison",
+      "real_world_anchor": "Denver, CO (plains/Front Range proxy)",
+      "lat": 39.7392,
+      "lon": -104.9903,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred anchor, exact city unconfirmed; concept only",
+      "playable_1_225": {
+        "x_m": -2687.8,
+        "y_m": 363.3,
+        "x_km": -2.688,
+        "y_km": 0.363
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -6,
+          0
+        ],
+        "cell_id": "-6,0",
+        "neighbours_3x3": [
+          "-7,-1",
+          "-7,0",
+          "-7,1",
+          "-6,-1",
+          "-6,0",
+          "-6,1",
+          "-5,-1",
+          "-5,0",
+          "-5,1"
+        ]
+      }
+    },
+    {
+      "id": "frostwater",
+      "name": "Frostwater",
+      "real_world_anchor": "Minneapolis, MN",
+      "lat": 44.9778,
+      "lon": -93.265,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred northern anchor; concept only",
+      "playable_1_225": {
+        "x_m": 1820.6,
+        "y_m": 2937.7,
+        "x_km": 1.821,
+        "y_km": 2.938
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          3,
+          5
+        ],
+        "cell_id": "3,5",
+        "neighbours_3x3": [
+          "2,4",
+          "2,5",
+          "2,6",
+          "3,4",
+          "3,5",
+          "3,6",
+          "4,4",
+          "4,5",
+          "4,6"
+        ]
+      }
+    },
+    {
+      "id": "san_dario",
+      "name": "San Dario",
+      "real_world_anchor": "San Antonio, TX",
+      "lat": 29.4241,
+      "lon": -98.4936,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred anchor; concept only",
+      "playable_1_225": {
+        "x_m": -189.8,
+        "y_m": -4706.0,
+        "x_km": -0.19,
+        "y_km": -4.706
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -1,
+          -10
+        ],
+        "cell_id": "-1,-10",
+        "neighbours_3x3": [
+          "-2,-11",
+          "-2,-10",
+          "-2,-9",
+          "-1,-11",
+          "-1,-10",
+          "-1,-9",
+          "0,-11",
+          "0,-10",
+          "0,-9"
+        ]
+      }
+    },
+    {
+      "id": "new_dublin",
+      "name": "New Dublin",
+      "real_world_anchor": "Boston, MA",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred anchor; concept only",
+      "playable_1_225": {
+        "x_m": 10358.8,
+        "y_m": 1651.3,
+        "x_km": 10.359,
+        "y_km": 1.651
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          20,
+          3
+        ],
+        "cell_id": "20,3",
+        "neighbours_3x3": [
+          "19,2",
+          "19,3",
+          "19,4",
+          "20,2",
+          "20,3",
+          "20,4",
+          "21,2",
+          "21,3",
+          "21,4"
+        ]
+      }
+    },
+    {
+      "id": "rose_city",
+      "name": "Rose City",
+      "real_world_anchor": "Portland, OR",
+      "lat": 45.5152,
+      "lon": -122.6784,
+      "games": [
+        "Project Eagle original"
+      ],
+      "era": "concept",
+      "source": "project_eagle_original",
+      "kind": "major",
+      "notes": "Name-inferred anchor (City of Roses); concept only",
+      "playable_1_225": {
+        "x_m": -9488.8,
+        "y_m": 3201.8,
+        "x_km": -9.489,
+        "y_km": 3.202
+      },
+      "streaming_cell": {
+        "cell_size_playable_m": 512.0,
+        "cell_size_real_km": 115.2,
+        "cell": [
+          -19,
+          6
+        ],
+        "cell_id": "-19,6",
+        "neighbours_3x3": [
+          "-20,5",
+          "-20,6",
+          "-20,7",
+          "-19,5",
+          "-19,6",
+          "-19,7",
+          "-18,5",
+          "-18,6",
+          "-18,7"
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "I-10",
+      "name": "Los Santos to Vice City (southern tier)",
+      "stops": [
+        "los_santos",
+        "sandy_shores",
+        "san_dario",
+        "cottonmouth",
+        "port_gellhorn",
+        "grassrivers",
+        "vice_city"
+      ],
+      "segments": [
+        {
+          "from": "los_santos",
+          "to": "sandy_shores",
+          "real_km": 215.9,
+          "real_mi": 134.2,
+          "playable_km": 0.96,
+          "playable_mi": 0.596
+        },
+        {
+          "from": "sandy_shores",
+          "to": "san_dario",
+          "real_km": 1720.5,
+          "real_mi": 1069.1,
+          "playable_km": 7.647,
+          "playable_mi": 4.751
+        },
+        {
+          "from": "san_dario",
+          "to": "cottonmouth",
+          "real_km": 815.5,
+          "real_mi": 506.7,
+          "playable_km": 3.624,
+          "playable_mi": 2.252
+        },
+        {
+          "from": "cottonmouth",
+          "to": "port_gellhorn",
+          "real_km": 411.3,
+          "real_mi": 255.6,
+          "playable_km": 1.828,
+          "playable_mi": 1.136
+        },
+        {
+          "from": "port_gellhorn",
+          "to": "grassrivers",
+          "real_km": 681.0,
+          "real_mi": 423.2,
+          "playable_km": 3.027,
+          "playable_mi": 1.881
+        },
+        {
+          "from": "grassrivers",
+          "to": "vice_city",
+          "real_km": 70.7,
+          "real_mi": 43.9,
+          "playable_km": 0.314,
+          "playable_mi": 0.195
+        }
+      ],
+      "total_real_km": 3914.9,
+      "total_real_mi": 2432.6,
+      "total_playable_km": 17.4,
+      "total_playable_mi": 10.812,
+      "playable_drive_min_at_25mps": 11.6,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "I-95",
+      "name": "Vice City to Liberty City (east coast)",
+      "stops": [
+        "vice_city",
+        "peachtree",
+        "capital_city",
+        "liberty_city",
+        "new_dublin"
+      ],
+      "segments": [
+        {
+          "from": "vice_city",
+          "to": "peachtree",
+          "real_km": 975.9,
+          "real_mi": 606.4,
+          "playable_km": 4.337,
+          "playable_mi": 2.695
+        },
+        {
+          "from": "peachtree",
+          "to": "capital_city",
+          "real_km": 872.7,
+          "real_mi": 542.3,
+          "playable_km": 3.879,
+          "playable_mi": 2.41
+        },
+        {
+          "from": "capital_city",
+          "to": "liberty_city",
+          "real_km": 327.6,
+          "real_mi": 203.6,
+          "playable_km": 1.456,
+          "playable_mi": 0.905
+        },
+        {
+          "from": "liberty_city",
+          "to": "new_dublin",
+          "real_km": 306.1,
+          "real_mi": 190.2,
+          "playable_km": 1.36,
+          "playable_mi": 0.845
+        }
+      ],
+      "total_real_km": 2482.3,
+      "total_real_mi": 1542.4,
+      "total_playable_km": 11.032,
+      "total_playable_mi": 6.855,
+      "playable_drive_min_at_25mps": 7.4,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "I-80",
+      "name": "San Fierro to Liberty City (northern tier)",
+      "stops": [
+        "san_fierro",
+        "bison_city",
+        "frostwater",
+        "windy_bay",
+        "carcer_city",
+        "liberty_city"
+      ],
+      "segments": [
+        {
+          "from": "san_fierro",
+          "to": "bison_city",
+          "real_km": 1524.5,
+          "real_mi": 947.3,
+          "playable_km": 6.776,
+          "playable_mi": 4.21
+        },
+        {
+          "from": "bison_city",
+          "to": "frostwater",
+          "real_km": 1124.2,
+          "real_mi": 698.5,
+          "playable_km": 4.996,
+          "playable_mi": 3.105
+        },
+        {
+          "from": "frostwater",
+          "to": "windy_bay",
+          "real_km": 570.6,
+          "real_mi": 354.6,
+          "playable_km": 2.536,
+          "playable_mi": 1.576
+        },
+        {
+          "from": "windy_bay",
+          "to": "carcer_city",
+          "real_km": 381.5,
+          "real_mi": 237.0,
+          "playable_km": 1.695,
+          "playable_mi": 1.053
+        },
+        {
+          "from": "carcer_city",
+          "to": "liberty_city",
+          "real_km": 773.4,
+          "real_mi": 480.6,
+          "playable_km": 3.437,
+          "playable_mi": 2.136
+        }
+      ],
+      "total_real_km": 4374.2,
+      "total_real_mi": 2718.0,
+      "total_playable_km": 19.441,
+      "total_playable_mi": 12.08,
+      "playable_drive_min_at_25mps": 13.0,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "I-5",
+      "name": "San Fierro to Los Santos (west coast)",
+      "stops": [
+        "rose_city",
+        "san_fierro",
+        "bayside",
+        "blueberry",
+        "los_santos",
+        "sandy_shores"
+      ],
+      "segments": [
+        {
+          "from": "rose_city",
+          "to": "san_fierro",
+          "real_km": 861.0,
+          "real_mi": 535.0,
+          "playable_km": 3.826,
+          "playable_mi": 2.378
+        },
+        {
+          "from": "san_fierro",
+          "to": "bayside",
+          "real_km": 11.0,
+          "real_mi": 6.8,
+          "playable_km": 0.049,
+          "playable_mi": 0.03
+        },
+        {
+          "from": "bayside",
+          "to": "blueberry",
+          "real_km": 269.3,
+          "real_mi": 167.3,
+          "playable_km": 1.197,
+          "playable_mi": 0.744
+        },
+        {
+          "from": "blueberry",
+          "to": "los_santos",
+          "real_km": 329.8,
+          "real_mi": 204.9,
+          "playable_km": 1.466,
+          "playable_mi": 0.911
+        },
+        {
+          "from": "los_santos",
+          "to": "sandy_shores",
+          "real_km": 215.9,
+          "real_mi": 134.2,
+          "playable_km": 0.96,
+          "playable_mi": 0.596
+        }
+      ],
+      "total_real_km": 1686.9,
+      "total_real_mi": 1048.2,
+      "total_playable_km": 7.497,
+      "total_playable_mi": 4.659,
+      "playable_drive_min_at_25mps": 5.0,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "I-15",
+      "name": "Los Santos to Las Venturas",
+      "stops": [
+        "los_santos",
+        "fort_carson",
+        "las_venturas",
+        "bison_city"
+      ],
+      "segments": [
+        {
+          "from": "los_santos",
+          "to": "fort_carson",
+          "real_km": 146.4,
+          "real_mi": 91.0,
+          "playable_km": 0.651,
+          "playable_mi": 0.404
+        },
+        {
+          "from": "fort_carson",
+          "to": "las_venturas",
+          "real_km": 221.2,
+          "real_mi": 137.4,
+          "playable_km": 0.983,
+          "playable_mi": 0.611
+        },
+        {
+          "from": "las_venturas",
+          "to": "bison_city",
+          "real_km": 973.6,
+          "real_mi": 605.0,
+          "playable_km": 4.327,
+          "playable_mi": 2.689
+        }
+      ],
+      "total_real_km": 1341.2,
+      "total_real_mi": 833.4,
+      "total_playable_km": 5.961,
+      "total_playable_mi": 3.704,
+      "playable_drive_min_at_25mps": 4.0,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "I-75",
+      "name": "Vice City to Carcer City via Peachtree",
+      "stops": [
+        "vice_city",
+        "ambrosia",
+        "peachtree",
+        "carcer_city"
+      ],
+      "segments": [
+        {
+          "from": "vice_city",
+          "to": "ambrosia",
+          "real_km": 132.8,
+          "real_mi": 82.5,
+          "playable_km": 0.59,
+          "playable_mi": 0.367
+        },
+        {
+          "from": "ambrosia",
+          "to": "peachtree",
+          "real_km": 845.5,
+          "real_mi": 525.4,
+          "playable_km": 3.758,
+          "playable_mi": 2.335
+        },
+        {
+          "from": "peachtree",
+          "to": "carcer_city",
+          "real_km": 961.5,
+          "real_mi": 597.4,
+          "playable_km": 4.273,
+          "playable_mi": 2.655
+        }
+      ],
+      "total_real_km": 1939.8,
+      "total_real_mi": 1205.3,
+      "total_playable_km": 8.621,
+      "total_playable_mi": 5.357,
+      "playable_drive_min_at_25mps": 5.7,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "I-90",
+      "name": "Windy Bay to New Dublin via Liberty",
+      "stops": [
+        "frostwater",
+        "windy_bay",
+        "carcer_city",
+        "liberty_city",
+        "new_dublin",
+        "bullworth"
+      ],
+      "segments": [
+        {
+          "from": "frostwater",
+          "to": "windy_bay",
+          "real_km": 570.6,
+          "real_mi": 354.6,
+          "playable_km": 2.536,
+          "playable_mi": 1.576
+        },
+        {
+          "from": "windy_bay",
+          "to": "carcer_city",
+          "real_km": 381.5,
+          "real_mi": 237.0,
+          "playable_km": 1.695,
+          "playable_mi": 1.053
+        },
+        {
+          "from": "carcer_city",
+          "to": "liberty_city",
+          "real_km": 773.4,
+          "real_mi": 480.6,
+          "playable_km": 3.437,
+          "playable_mi": 2.136
+        },
+        {
+          "from": "liberty_city",
+          "to": "new_dublin",
+          "real_km": 306.1,
+          "real_mi": 190.2,
+          "playable_km": 1.36,
+          "playable_mi": 0.845
+        },
+        {
+          "from": "new_dublin",
+          "to": "bullworth",
+          "real_km": 102.1,
+          "real_mi": 63.4,
+          "playable_km": 0.454,
+          "playable_mi": 0.282
+        }
+      ],
+      "total_real_km": 2133.7,
+      "total_real_mi": 1325.8,
+      "total_playable_km": 9.483,
+      "total_playable_mi": 5.892,
+      "playable_drive_min_at_25mps": 6.3,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "I-35",
+      "name": "San Dario to Frostwater via Jackalope",
+      "stops": [
+        "san_dario",
+        "jackalope",
+        "frostwater"
+      ],
+      "segments": [
+        {
+          "from": "san_dario",
+          "to": "jackalope",
+          "real_km": 406.3,
+          "real_mi": 252.4,
+          "playable_km": 1.806,
+          "playable_mi": 1.122
+        },
+        {
+          "from": "jackalope",
+          "to": "frostwater",
+          "real_km": 1390.3,
+          "real_mi": 863.9,
+          "playable_km": 6.179,
+          "playable_mi": 3.84
+        }
+      ],
+      "total_real_km": 1796.6,
+      "total_real_mi": 1116.4,
+      "total_playable_km": 7.985,
+      "total_playable_mi": 4.962,
+      "playable_drive_min_at_25mps": 5.3,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "US-101",
+      "name": "Rose City to Los Santos coast",
+      "stops": [
+        "rose_city",
+        "san_fierro",
+        "paleto_bay",
+        "chumash",
+        "los_santos"
+      ],
+      "segments": [
+        {
+          "from": "rose_city",
+          "to": "san_fierro",
+          "real_km": 861.0,
+          "real_mi": 535.0,
+          "playable_km": 3.826,
+          "playable_mi": 2.378
+        },
+        {
+          "from": "san_fierro",
+          "to": "paleto_bay",
+          "real_km": 302.3,
+          "real_mi": 187.9,
+          "playable_km": 1.344,
+          "playable_mi": 0.835
+        },
+        {
+          "from": "paleto_bay",
+          "to": "chumash",
+          "real_km": 240.9,
+          "real_mi": 149.7,
+          "playable_km": 1.07,
+          "playable_mi": 0.665
+        },
+        {
+          "from": "chumash",
+          "to": "los_santos",
+          "real_km": 49.5,
+          "real_mi": 30.7,
+          "playable_km": 0.22,
+          "playable_mi": 0.137
+        }
+      ],
+      "total_real_km": 1453.6,
+      "total_real_mi": 903.2,
+      "total_playable_km": 6.46,
+      "total_playable_mi": 4.014,
+      "playable_drive_min_at_25mps": 4.3,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "Leonida-A1A",
+      "name": "Leonida Keys to Port Gellhorn",
+      "stops": [
+        "leonida_keys",
+        "vice_beach",
+        "vice_city",
+        "grassrivers",
+        "ambrosia",
+        "mount_kalaga",
+        "port_gellhorn"
+      ],
+      "segments": [
+        {
+          "from": "leonida_keys",
+          "to": "vice_beach",
+          "real_km": 84.5,
+          "real_mi": 52.5,
+          "playable_km": 0.376,
+          "playable_mi": 0.233
+        },
+        {
+          "from": "vice_beach",
+          "to": "vice_city",
+          "real_km": 7.0,
+          "real_mi": 4.3,
+          "playable_km": 0.031,
+          "playable_mi": 0.019
+        },
+        {
+          "from": "vice_city",
+          "to": "grassrivers",
+          "real_km": 70.7,
+          "real_mi": 43.9,
+          "playable_km": 0.314,
+          "playable_mi": 0.195
+        },
+        {
+          "from": "grassrivers",
+          "to": "ambrosia",
+          "real_km": 100.4,
+          "real_mi": 62.4,
+          "playable_km": 0.446,
+          "playable_mi": 0.277
+        },
+        {
+          "from": "ambrosia",
+          "to": "mount_kalaga",
+          "real_km": 524.0,
+          "real_mi": 325.6,
+          "playable_km": 2.329,
+          "playable_mi": 1.447
+        },
+        {
+          "from": "mount_kalaga",
+          "to": "port_gellhorn",
+          "real_km": 149.2,
+          "real_mi": 92.7,
+          "playable_km": 0.663,
+          "playable_mi": 0.412
+        }
+      ],
+      "total_real_km": 935.9,
+      "total_real_mi": 581.5,
+      "total_playable_km": 4.159,
+      "total_playable_mi": 2.585,
+      "playable_drive_min_at_25mps": 2.8,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    },
+    {
+      "id": "SA-loop",
+      "name": "San Andreas loop LS-SF-LV",
+      "stops": [
+        "los_santos",
+        "angel_pine",
+        "san_fierro",
+        "bayside",
+        "el_quebrados",
+        "las_venturas",
+        "fort_carson",
+        "los_santos"
+      ],
+      "segments": [
+        {
+          "from": "los_santos",
+          "to": "angel_pine",
+          "real_km": 101.9,
+          "real_mi": 63.3,
+          "playable_km": 0.453,
+          "playable_mi": 0.281
+        },
+        {
+          "from": "angel_pine",
+          "to": "san_fierro",
+          "real_km": 467.1,
+          "real_mi": 290.2,
+          "playable_km": 2.076,
+          "playable_mi": 1.29
+        },
+        {
+          "from": "san_fierro",
+          "to": "bayside",
+          "real_km": 11.0,
+          "real_mi": 6.8,
+          "playable_km": 0.049,
+          "playable_mi": 0.03
+        },
+        {
+          "from": "bayside",
+          "to": "el_quebrados",
+          "real_km": 695.3,
+          "real_mi": 432.0,
+          "playable_km": 3.09,
+          "playable_mi": 1.92
+        },
+        {
+          "from": "el_quebrados",
+          "to": "las_venturas",
+          "real_km": 117.7,
+          "real_mi": 73.1,
+          "playable_km": 0.523,
+          "playable_mi": 0.325
+        },
+        {
+          "from": "las_venturas",
+          "to": "fort_carson",
+          "real_km": 221.2,
+          "real_mi": 137.4,
+          "playable_km": 0.983,
+          "playable_mi": 0.611
+        },
+        {
+          "from": "fort_carson",
+          "to": "los_santos",
+          "real_km": 146.4,
+          "real_mi": 91.0,
+          "playable_km": 0.651,
+          "playable_mi": 0.404
+        }
+      ],
+      "total_real_km": 1760.5,
+      "total_real_mi": 1093.9,
+      "total_playable_km": 7.825,
+      "total_playable_mi": 4.862,
+      "playable_drive_min_at_25mps": 5.2,
+      "note": "Straight-line haversine between city anchors, not road mileage; road route will be longer"
+    }
+  ]
+}

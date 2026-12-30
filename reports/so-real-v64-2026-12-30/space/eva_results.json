@@ -1,0 +1,144 @@
+{
+  "orbit": {
+    "altitude_m": 408000.0,
+    "mean_motion_rad_s": 0.0011311506176881908,
+    "period_s": 5554.684945512347,
+    "period_min": 92.57808242520579,
+    "orbital_velocity_m_s": 7668.0700373082445
+  },
+  "params": {
+    "mass_eva_kg": 225.0,
+    "thrust_N": 7.0,
+    "a_max_m_s2": 0.03111111111111111
+  },
+  "scenarios": {
+    "thruster_impulse": {
+      "burn_s": 2.0,
+      "dv_sim_m_s": 0.06222222222222211,
+      "dv_analytic_m_s": 0.06222222222222222,
+      "distance_m": 0.06222222222222222
+    },
+    "cw_bounded_drift": {
+      "max_range_m_over_1_orbit": 19.999999998347974,
+      "final_pos_m": [
+        9.999996998606864,
+        0.015495529240031995,
+        4.999998499303346
+      ]
+    },
+    "tethered_eva": {
+      "rest_length_m": 10.0,
+      "k_N_m": 80.0,
+      "c_Ns_m": 14.0,
+      "max_distance_m": 10.80499143146182,
+      "t_at_max_s": 7.32,
+      "min_distance_m": 7.42002080793943,
+      "final_pos_m": [
+        -3.7937132129060083,
+        9.21549370123985,
+        1.325368804110526
+      ],
+      "final_speed_m_s": 0.4404691501240804,
+      "kinetic_start_J": 48.937500000000014,
+      "kinetic_end_J": 21.82647062374084
+    },
+    "docking_approach": {
+      "start_m": [
+        2.0,
+        -30.0,
+        1.5
+      ],
+      "kp": 0.0025,
+      "kd": 0.1,
+      "docked_at_s": 170.60000000000002,
+      "final_pos_err_m": 1.7574732480394443e-15,
+      "final_speed_m_s": 7.524767697672777e-17,
+      "max_speed_m_s": 0.5735782906972728,
+      "overshoot_past_port_m": 3.309417291439279e-06,
+      "total_dv_m_s": 0.8106346120970882
+    },
+    "station_keeping": {
+      "uncontrolled_max_range_m": 208.57710330099894,
+      "uncontrolled_final_pos_m": [
+        5.000004502089685,
+        -208.4955592131024,
+        2.999999099581996
+      ],
+      "controlled_max_range_m": 20.817113140442046,
+      "controlled_final_pos_m": [
+        1.7901479552598535e-99,
+        -2.2880596092300114e-100,
+        4.244417486143227e-105
+      ],
+      "dv_budget_m_s_per_orbit": 0.778684303074557
+    },
+    "attitude_tumble_kill": {
+      "inertia_kg_m2": 18.0,
+      "initial_omega_rad_s": [
+        0.2,
+        -0.12,
+        0.08
+      ],
+      "tau_max_N_m": 1.2,
+      "time_to_kill_s": 2.92,
+      "final_omega_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "gates": [
+    {
+      "gate": "thruster_impulse_dv",
+      "pass": true,
+      "detail": "dv sim 0.062222 vs analytic 0.062222 m/s, travelled 0.0622 m in 2.0 s burn"
+    },
+    {
+      "gate": "cw_no_drift_bounded",
+      "pass": true,
+      "detail": "no-drift CW orbit stays bounded: max range 20.00 m over 1 orbit (92.6 min), final pos [10.0, 0.02, 5.0]"
+    },
+    {
+      "gate": "tether_holds_astronaut",
+      "pass": true,
+      "detail": "max tether distance 10.80 m (rest 10.0 m) at t=7.3 s; astronaut never escapes"
+    },
+    {
+      "gate": "tether_dissipates_energy",
+      "pass": true,
+      "detail": "kinetic energy 48.9 J -> 21.8 J over 300 s (damper absorbs push-off)"
+    },
+    {
+      "gate": "tether_slack_no_push",
+      "pass": true,
+      "detail": "slack phase present (30739 steps inside rest length) with zero tether force"
+    },
+    {
+      "gate": "docking_converges",
+      "pass": true,
+      "detail": "docked (|err|<5 cm, |v|<2 cm/s) at t=170.60000000000002 s; final err 0.0 cm, final speed 0.00 cm/s"
+    },
+    {
+      "gate": "docking_no_hard_overshoot",
+      "pass": true,
+      "detail": "max excursion past port plane 0.000 m (< 0.5 m gate); peak speed 0.574 m/s, total dv 0.811 m/s"
+    },
+    {
+      "gate": "uncontrolled_drifts_away",
+      "pass": true,
+      "detail": "uncontrolled CW drift reaches 208.6 m in one orbit (final y -208.5 m) \u2014 station-keeping is required, not optional"
+    },
+    {
+      "gate": "station_keeping_holds_box",
+      "pass": true,
+      "detail": "PD station-keeping: max range 20.82 m, final offset 0.000 m, dv cost 0.779 m/s per orbit"
+    },
+    {
+      "gate": "tumble_kill",
+      "pass": true,
+      "detail": "tumble |omega| 0.245 rad/s killed to <0.005 rad/s in 2.92 s at tau_max 1.2 N m"
+    }
+  ],
+  "all_gates_pass": true
+}
