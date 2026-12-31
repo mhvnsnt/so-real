@@ -1,0 +1,890 @@
+{
+ "meta": {
+  "signed": "Muse Fringe",
+  "lane": "So Real v66 lane B: wire ACTUAL GTA6 data already held",
+  "source": "DurtyFree gta-vi-data-dumps, build 1.0.2.1 reference, already held at ~/workspace/so-real-v65-gta6-mods/repos/gta-vi-data-dumps/",
+  "licence_note": "licence unclear: reference/catalog counts and mapped values only; bulk raw dumps are NOT redistributed in this registry",
+  "method": "own python json parsing (build_wiring.py); cloned code never executed",
+  "scene_base": "~/workspace/so-real-v65/scene_v65.py (floating facade panels removed, wet ground/reflections, trio Kiriko/Adri/Megami Flora+A2 locked)",
+  "not_claimed": "no GTA meshes/clips/textures held or wired; CC0/CarConcept scene assets remain temporary stand-ins, never claimed as GTA"
+ },
+ "catalogs": {
+  "peds": {
+   "total": 2714,
+   "with_model_name": 331,
+   "capsule_refs": {
+    "standard_player_male": 1498,
+    "standard_female": 924,
+    "standard_male": 29,
+    "dog_medium": 23,
+    "fish_medium": 17,
+    "dog_large": 16,
+    "sparrow": 12,
+    "eagle": 11,
+    "fish_large": 10,
+    "dog_small": 10
+   },
+   "capsule_ref_distinct": 87,
+   "nav_refs": {
+    "standard_ped": 2453,
+    "0xC3F74226": 74,
+    "water_only": 61,
+    "flight_capable": 42,
+    "0x754DDC5C": 29,
+    "0xBAD88E83": 14,
+    "0xF307813F": 13,
+    "snake": 7,
+    "dog": 5,
+    "0x4C535A9D": 4
+   },
+   "gesture_refs": {
+    "None": 1286,
+    "gen_male": 787,
+    "gen_female": 451,
+    "rooster": 71,
+    "dog": 43,
+    "alligator": 17,
+    "frog": 9,
+    "snake": 7
+   },
+   "affluence": {
+    "AFF_AVERAGE": 2536,
+    "AFF_RICH": 110,
+    "AFF_POOR": 59,
+    "None": 9
+   },
+   "ped_size": {
+    "PS_MEDIUM": 2517,
+    "PS_MEDIUM_LARGE": 72,
+    "PS_SMALL": 67,
+    "PS_LARGE": 33,
+    "PS_EXTRA_LARGE": 25
+   },
+   "frag_top": {
+    "ambient_malebody": 1491,
+    "ambient_femalebody": 906,
+    "ambient_malexxl": 14,
+    "ambient_femalexxl": 12,
+    "ambient_malebb": 7,
+    "ambient_kidbody": 5
+   },
+   "viseme_top": {
+    "anim_group_visemes_m_lo": 1791,
+    "anim_group_visemes_f_lo": 923
+   },
+   "scale": {
+    "n": 2714,
+    "min": 0.1,
+    "max": 12.5,
+    "median": 1.0
+   }
+  },
+  "vehicles": {
+   "total": 327,
+   "type": {
+    "VEHICLE_TYPE_CAR": 233,
+    "VEHICLE_TYPE_BOAT": 31,
+    "VEHICLE_TYPE_BIKE": 20,
+    "VEHICLE_TYPE_HELI": 12,
+    "VEHICLE_TYPE_PLANE": 11,
+    "VEHICLE_TYPE_BICYCLE": 7,
+    "VEHICLE_TYPE_TRAIN_ENGINE": 5,
+    "VEHICLE_TYPE_TRAIN": 4,
+    "VEHICLE_TYPE_QUADBIKE": 3,
+    "VEHICLE_TYPE_CANOE": 1
+   },
+   "class": {
+    "VC_UTILITY": 42,
+    "VC_SEDAN": 34,
+    "VC_BOAT": 32,
+    "VC_PICKUP": 24,
+    "VC_SUV": 19,
+    "VC_MOTORCYCLE": 19,
+    "VC_MUSCLE": 15,
+    "VC_VAN": 14,
+    "VC_COUPE": 14,
+    "VC_SPORT": 13,
+    "VC_HELICOPTER": 12,
+    "VC_COMMERCIAL": 11,
+    "VC_PLANE": 10,
+    "VC_INDUSTRIAL": 9,
+    "VC_SPORT_CLASSIC": 9,
+    "VC_RAIL": 8,
+    "VC_CYCLE": 8,
+    "VC_SERVICE": 7,
+    "VC_SUPER": 7,
+    "VC_OFF_ROAD": 6,
+    "VC_MILITARY": 5,
+    "VC_COMPACT": 4,
+    "VC_EMERGENCY": 4,
+    "VC_INDUSTRIAL_VEHICLE": 1
+   },
+   "wheel_type": {
+    "VWT_SPORT": 214,
+    "VWT_SUV": 40,
+    "VWT_BIKE": 27,
+    "VWT_MUSCLE": 17,
+    "VWT_HIEND": 11,
+    "VWT_LOWRIDER": 7,
+    "VWT_TUNER": 6,
+    "VWT_OFFROAD": 5
+   },
+   "plate_type": {
+    "VPT_FRONT_AND_BACK_PLATES": 124,
+    "VPT_NONE": 101,
+    "VPT_BACK_PLATES": 100,
+    "VPT_FRONT_PLATES": 2
+   },
+   "layout_named": 90,
+   "layout_top": {
+    "None": 237,
+    "layout_car_sports": 26,
+    "layout_bike_sport": 7,
+    "layout_truck": 5,
+    "layout_train": 5,
+    "layout_van": 4,
+    "layout_boat_jetski": 3,
+    "layout_bus": 3
+   },
+   "year_known": 295,
+   "swankness": {
+    "SWANKNESS_1": 125,
+    "SWANKNESS_3": 97,
+    "SWANKNESS_2": 48,
+    "SWANKNESS_4": 30,
+    "SWANKNESS_5": 20,
+    "SWANKNESS_0": 7
+   },
+   "spawn_frequency": {
+    "n": 327,
+    "min": 5,
+    "max": 100,
+    "median": 100
+   },
+   "body_health": {
+    "n": 327,
+    "min": 120,
+    "max": 1000,
+    "median": 1000
+   },
+   "dirt_max": {
+    "n": 327,
+    "min": 0,
+    "max": 1,
+    "median": 0.7
+   },
+   "max_same_colour": {
+    "n": 327,
+    "min": 1,
+    "max": 10,
+    "median": 10
+   },
+   "allow_sunday_driving": 283,
+   "allow_joyriding": 284
+  },
+  "weapons": {
+   "total": 112,
+   "weapon_type": {
+    "Unarmed": 53,
+    "Longarm": 30,
+    "Shortarm": 16,
+    "Melee": 12,
+    "None": 1
+   },
+   "name_prefix": {
+    "weapon_melee": 11,
+    "vehicle_weapon": 8,
+    "weapon_shotgun": 7,
+    "weapon_smg": 7,
+    "weapon_sports": 7,
+    "weapon_pistol": 6,
+    "weapon_autorifle": 5,
+    "weapon_revolver": 5,
+    "weapon_thrown": 5,
+    "weapon_tool": 5,
+    "weapon_launched": 4,
+    "weapon_sniper": 4,
+    "weapon_tacrifle": 4,
+    "weapon_drowning": 2,
+    "weapon_heavy": 2,
+    "weapon_special": 2,
+    "weapon_alligator": 1,
+    "weapon_animal": 1,
+    "weapon_bear": 1,
+    "weapon_bleeding": 1,
+    "weapon_cactus": 1,
+    "weapon_cougar": 1,
+    "weapon_coyote": 1,
+    "weapon_deer": 1,
+    "weapon_electric": 1,
+    "weapon_explosion": 1,
+    "weapon_fall": 1,
+    "weapon_fire": 1,
+    "weapon_fox": 1,
+    "weapon_horse": 1,
+    "weapon_machinery": 1,
+    "weapon_muskrat": 1,
+    "weapon_poison": 1,
+    "weapon_proximity": 1,
+    "weapon_rammed": 1,
+    "weapon_rotors": 1,
+    "weapon_run": 1,
+    "weapon_script": 1,
+    "weapon_shark": 1,
+    "weapon_smoke": 1,
+    "weapon_snake": 1,
+    "weapon_snappingturtle": 1,
+    "weapon_unarmed": 1,
+    "weapon_wolf": 1
+   },
+   "ammo_types": 79,
+   "scene_use": "catalog only: no weapon props added to So Real street scene; categories registered for future show beats, no fake guns"
+  },
+  "pickups": {
+   "total": 768,
+   "named": 14,
+   "unnamed": 754,
+   "named_list": [
+    "pickup_ammo_mg",
+    "pickup_ammo_minigun",
+    "pickup_ammo_pistol",
+    "pickup_ammo_rifle",
+    "pickup_ammo_shotgun",
+    "pickup_ammo_smg",
+    "pickup_ammo_sniper",
+    "pickup_custom_script",
+    "pickup_generic",
+    "pickup_health_standard",
+    "pickup_money_variable",
+    "pickup_weapon_grenade",
+    "pickup_weapon_molotov",
+    "reward_ammo_pistol"
+   ],
+   "collection_radius": {
+    "n": 768,
+    "min": 0.7,
+    "max": 2,
+    "median": 1.5
+   },
+   "collection_radius_values": {
+    "1.5": 624,
+    "1.35": 79,
+    "1": 44,
+    "2": 17,
+    "0.7": 4
+   },
+   "regeneration_time": {
+    "n": 768,
+    "min": 0,
+    "max": 60,
+    "median": 0.0
+   },
+   "generation_range": {
+    "n": 768,
+    "min": 0,
+    "max": 80,
+    "median": 80.0
+   },
+   "scene_use": "interaction-radius reference only (named ammo pickups collect at 1.0m, health/money at 1.35m, median pickup 1.5m); existing street props are NOT pickups and are not relabelled"
+  },
+  "anim_dicts": {
+   "total": 70119,
+   "unique": 70119,
+   "top_prefix": {
+    "gameplay": 38992,
+    "ambient": 22463,
+    "scripted": 3260,
+    "cin": 2611,
+    "recordings": 1551,
+    "mega_gameplay": 361,
+    "cine": 247,
+    "face": 182,
+    "mega_male_generic": 68,
+    "gameplay_creatures": 65,
+    "mega_male_type": 53,
+    "mega_female_type": 51
+   },
+   "depth_distribution": {
+    "1": 60,
+    "2": 2644,
+    "3": 89,
+    "4": 2228,
+    "5": 1493,
+    "6": 2707,
+    "7": 4654,
+    "8": 10029,
+    "9": 14850,
+    "10": 13662,
+    "11": 9503,
+    "12": 5063,
+    "13": 2384,
+    "14": 637,
+    "15": 99,
+    "16": 17
+   }
+  },
+  "ped_capsules": {
+   "total": 108,
+   "named": 57,
+   "unnamed": 51,
+   "human": {
+    "standard_female": {
+     "Radius": 0.25,
+     "RadiusRunning": 0.25,
+     "RadiusCrouched": 0.45,
+     "RadiusInCover": 0.15,
+     "RadiusCrouchedinCover": 0.2,
+     "RadiusMobilePhone": 0.54,
+     "RadiusFPSHeadBlocker": 0.125,
+     "RadiusWeaponBlocked": 0.5,
+     "RadiusSwimming": 0,
+     "RadiusSliding": 0.35,
+     "RadiusSlidingInto": 0.5,
+     "HeadHeight": 0.74,
+     "KneeHeight": 0.2,
+     "CapsuleZOffset": -0.75,
+     "Mass": 77.69,
+     "ProbeRadius": 0.1,
+     "GroundToRootOffset": 1,
+     "GroundOffsetExtend": 0.3,
+     "ForwardBlockerMaxExtension": 0.35,
+     "MinHeightForFlatten": 0.385,
+     "FlattenCollisionNormals": true,
+     "UsesRagdollReactionIfShoved": true,
+     "UsePropBlockerBound": true,
+     "UseCargoBound": true,
+     "UseSoftBound": false,
+     "HexHash": "0xE13A265E"
+    },
+    "standard_player_female": {
+     "Radius": 0.25,
+     "RadiusRunning": 0.25,
+     "RadiusCrouched": 0.45,
+     "RadiusInCover": 0.15,
+     "RadiusCrouchedinCover": 0.2,
+     "RadiusMobilePhone": 0.54,
+     "RadiusFPSHeadBlocker": 0.19,
+     "RadiusWeaponBlocked": 0.5,
+     "RadiusSwimming": 0,
+     "RadiusSliding": 0.35,
+     "RadiusSlidingInto": 0.5,
+     "HeadHeight": 0.74,
+     "KneeHeight": 0.2,
+     "CapsuleZOffset": -0.75,
+     "Mass": 97,
+     "ProbeRadius": 0.1,
+     "GroundToRootOffset": 1,
+     "GroundOffsetExtend": 0.3,
+     "ForwardBlockerMaxExtension": 0,
+     "MinHeightForFlatten": 0.385,
+     "FlattenCollisionNormals": true,
+     "UsesRagdollReactionIfShoved": true,
+     "UsePropBlockerBound": true,
+     "UseCargoBound": true,
+     "UseSoftBound": true,
+     "HexHash": "0xE350F485"
+    },
+    "standard_male": {
+     "Radius": 0.25,
+     "RadiusRunning": 0.25,
+     "RadiusCrouched": 0.45,
+     "RadiusInCover": 0.15,
+     "RadiusCrouchedinCover": 0.2,
+     "RadiusMobilePhone": 0.54,
+     "RadiusFPSHeadBlocker": 0.125,
+     "RadiusWeaponBlocked": 0.5,
+     "RadiusSwimming": 0,
+     "RadiusSliding": 0.35,
+     "RadiusSlidingInto": 0.5,
+     "HeadHeight": 0.82,
+     "KneeHeight": 0.2,
+     "CapsuleZOffset": -0.75,
+     "Mass": 97,
+     "ProbeRadius": 0.1,
+     "GroundToRootOffset": 1,
+     "GroundOffsetExtend": 0.3,
+     "ForwardBlockerMaxExtension": 0.35,
+     "MinHeightForFlatten": 0.385,
+     "FlattenCollisionNormals": true,
+     "UsesRagdollReactionIfShoved": true,
+     "UsePropBlockerBound": true,
+     "UseCargoBound": true,
+     "UseSoftBound": false,
+     "HexHash": "0x6EE4E672"
+    },
+    "standard_player_male": {
+     "Radius": 0.25,
+     "RadiusRunning": 0.25,
+     "RadiusCrouched": 0.45,
+     "RadiusInCover": 0.15,
+     "RadiusCrouchedinCover": 0.2,
+     "RadiusMobilePhone": 0.54,
+     "RadiusFPSHeadBlocker": 0.19,
+     "RadiusWeaponBlocked": 0.5,
+     "RadiusSwimming": 0,
+     "RadiusSliding": 0.35,
+     "RadiusSlidingInto": 0.5,
+     "HeadHeight": 0.82,
+     "KneeHeight": 0.2,
+     "CapsuleZOffset": -0.75,
+     "Mass": 97,
+     "ProbeRadius": 0.1,
+     "GroundToRootOffset": 1,
+     "GroundOffsetExtend": 0.3,
+     "ForwardBlockerMaxExtension": 0,
+     "MinHeightForFlatten": 0.353135,
+     "FlattenCollisionNormals": true,
+     "UsesRagdollReactionIfShoved": true,
+     "UsePropBlockerBound": true,
+     "UseCargoBound": true,
+     "UseSoftBound": true,
+     "HexHash": "0x0B57B5CA"
+    }
+   }
+  },
+  "ped_nav_capabilities": {
+   "total": 22,
+   "named": 9,
+   "unnamed": 13,
+   "named_sets": {
+    "cat": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 1.5,
+     "MaxDropHeight": 10,
+     "BitFlags": null,
+     "HexHash": "0x4503A9A9"
+    },
+    "flight_capable": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 0,
+     "MaxDropHeight": 0,
+     "BitFlags": null,
+     "HexHash": "0x8BF2AB9B"
+    },
+    "flightless_bird": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 0,
+     "MaxDropHeight": 0,
+     "BitFlags": [],
+     "HexHash": "0x5D736651"
+    },
+    "horse": {
+     "PathFindRadius": 0.5,
+     "MaxClimbHeight": 0,
+     "MaxDropHeight": 0,
+     "BitFlags": [
+      "DoesNotDrown",
+      "NeverUseCoarseMoverBounds"
+     ],
+     "HexHash": "0x95A6F147"
+    },
+    "simple": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 0,
+     "MaxDropHeight": 0,
+     "BitFlags": [],
+     "HexHash": "0xAA2B639B"
+    },
+    "snake": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 0,
+     "MaxDropHeight": 0,
+     "BitFlags": [
+      "DoesNotDrown"
+     ],
+     "HexHash": "0x6FA293C2"
+    },
+    "standard_ped": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 4,
+     "MaxDropHeight": 100,
+     "BitFlags": null,
+     "HexHash": "0xA122F760"
+    },
+    "standard_quadruped": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 0,
+     "MaxDropHeight": 0,
+     "BitFlags": [],
+     "HexHash": "0x025767B0"
+    },
+    "water_only": {
+     "PathFindRadius": 0.25,
+     "MaxClimbHeight": 0,
+     "MaxDropHeight": 0,
+     "BitFlags": [
+      "DoesNotDrown"
+     ],
+     "HexHash": "0x31DAA77E"
+    }
+   }
+  },
+  "vehicle_colours": {
+   "total": 151,
+   "audio_colour": {
+    "blue": 33,
+    "red": 21,
+    "green": 19,
+    "grey": 17,
+    "white": 12,
+    "yellow": 11,
+    "brown": 9,
+    "pink": 8,
+    "beige": 8,
+    "silver": 6,
+    "None": 3,
+    "orange": 2,
+    "black": 2
+   },
+   "audio_prefix": {
+    "None": 117,
+    "dark": 16,
+    "light": 12,
+    "bright": 6
+   },
+   "alpha_values": {
+    "255": 138,
+    "0": 11,
+    "251": 2
+   },
+   "note": "names not known yet in dump; HexHash + #AARRGGBB identify each colour"
+  }
+ },
+ "trio_mapping": {
+  "capsule": "standard_female",
+  "capsule_used_by_peds": 924,
+  "player_variant": "standard_player_female (same Radius 0.25, HeadHeight 0.74; UseSoftBound/UseBoatBlockerBound/UseFallthroughBound true, RadiusFPSHeadBlocker 0.19 vs 0.125, Mass 97 vs 77.69)",
+  "values": {
+   "Radius": 0.25,
+   "RadiusRunning": 0.25,
+   "RadiusCrouched": 0.45,
+   "RadiusInCover": 0.15,
+   "RadiusCrouchedinCover": 0.2,
+   "RadiusMobilePhone": 0.54,
+   "RadiusFPSHeadBlocker": 0.125,
+   "RadiusWeaponBlocked": 0.5,
+   "RadiusSwimming": 0,
+   "RadiusSliding": 0.35,
+   "RadiusSlidingInto": 0.5,
+   "HeadHeight": 0.74,
+   "KneeHeight": 0.2,
+   "CapsuleZOffset": -0.75,
+   "Mass": 77.69,
+   "ProbeRadius": 0.1,
+   "GroundToRootOffset": 1,
+   "GroundOffsetExtend": 0.3,
+   "ForwardBlockerMaxExtension": 0.35,
+   "MinHeightForFlatten": 0.385,
+   "FlattenCollisionNormals": true,
+   "UsesRagdollReactionIfShoved": true,
+   "UsePropBlockerBound": true,
+   "UseCargoBound": true,
+   "UseSoftBound": false,
+   "HexHash": "0xE13A265E"
+  },
+  "nav": "standard_ped",
+  "nav_used_by_peds": 2453,
+  "nav_values": {
+   "PathFindRadius": 0.25,
+   "MaxClimbHeight": 4,
+   "MaxDropHeight": 100,
+   "HexHash": "0xA122F760"
+  },
+  "gesture": "gen_female",
+  "gesture_used_by_peds": 451,
+  "girls": [
+   "Kiriko",
+   "Adri",
+   "Megami (Flora hair + A2 outfit locked)"
+  ],
+  "scene_spacing_m": 0.85,
+  "capsule_diameter_m": 0.5,
+  "capsule_gap_between_neighbours_m": 0.35,
+  "self_collision_note": "GTA capsule is the ped-vs-world/ped-vs-ped bound; it does NOT replace the exact-mesh hand/forearm self-collision gates, which stay as scene authority (v65 gates unchanged)"
+ },
+ "ped_avoidance_mapping": {
+  "scene_before": {
+   "PED_CAPSULE_R_m": 0.3,
+   "source": "authored v25 estimate"
+  },
+  "scene_wired_v66": {
+   "PED_CAPSULE_R_m": 0.25,
+   "source": "standard_female Radius = standard_ped PathFindRadius = 0.25"
+  },
+  "climb_drop_registered_not_applied_literally": "standard_ped MaxClimbHeight 4m / MaxDropHeight 100m registered as catalog values; sidewalk show scene keeps its ground/curb safety clamps (a 100m drop allowance would be wrong on this street)",
+  "probe_radius_m": 0.1,
+  "note": "Dani/Lilith ped GLBs are missing/swept in v65 (PED MISSING in log), so the avoidance gate currently runs with zero background peds; radius wiring is proven in code + validate, not by a ped dodging a hydrant in the still"
+ },
+ "vehicle_colour_mapping": [
+  {
+   "scene_car": "traffic_near_lane_s-19_speed4.1",
+   "replaces": "Paint Carmine (shipped)",
+   "gta_colour_hexhash": "0x12FDE855",
+   "audio_colour": "red",
+   "audio_prefix": "bright",
+   "argb": "#FFE20606",
+   "alpha": 255,
+   "rgb_hex": "#E20606",
+   "srgb": [
+    0.886275,
+    0.023529,
+    0.023529
+   ],
+   "linear": [
+    0.760525,
+    0.001821,
+    0.001821
+   ]
+  },
+  {
+   "scene_car": "traffic_far_lane_s13_speed4.4",
+   "replaces": "Paint Pearl (dup)",
+   "gta_colour_hexhash": "0xA7729F46",
+   "audio_colour": "blue",
+   "audio_prefix": null,
+   "argb": "#FF4C75B7",
+   "alpha": 255,
+   "rgb_hex": "#4C75B7",
+   "srgb": [
+    0.298039,
+    0.458824,
+    0.717647
+   ],
+   "linear": [
+    0.072272,
+    0.177888,
+    0.473531
+   ]
+  },
+  {
+   "scene_car": "traffic_near_lane2_s-36_speed5.9",
+   "replaces": "Paint Graphite (dup)",
+   "gta_colour_hexhash": "0x00167241",
+   "audio_colour": "green",
+   "audio_prefix": "bright",
+   "argb": "#FF47783C",
+   "alpha": 255,
+   "rgb_hex": "#47783C",
+   "srgb": [
+    0.278431,
+    0.470588,
+    0.235294
+   ],
+   "linear": [
+    0.06301,
+    0.187821,
+    0.045186
+   ]
+  },
+  {
+   "scene_car": "parked_s-11_perp5.2",
+   "replaces": "Paint Graphite (dup)",
+   "gta_colour_hexhash": "0x49F6E197",
+   "audio_colour": "pink",
+   "audio_prefix": null,
+   "argb": "#FF86446E",
+   "alpha": 255,
+   "rgb_hex": "#86446E",
+   "srgb": [
+    0.52549,
+    0.266667,
+    0.431373
+   ],
+   "linear": [
+    0.238398,
+    0.057805,
+    0.155926
+   ]
+  },
+  {
+   "scene_car": "parked2_s-24_perp-5.2",
+   "replaces": "Paint Pearl (dup)",
+   "gta_colour_hexhash": "0x5C82F7FD",
+   "audio_colour": "yellow",
+   "audio_prefix": null,
+   "argb": "#FFD78E10",
+   "alpha": 255,
+   "rgb_hex": "#D78E10",
+   "srgb": [
+    0.843137,
+    0.556863,
+    0.062745
+   ],
+   "linear": [
+    0.679542,
+    0.270498,
+    0.005182
+   ]
+  }
+ ],
+ "anim_action_map": {
+  "eat": {
+   "definition": "token in ['eat', 'eating']",
+   "total": 1068,
+   "female_named": 253,
+   "representative_exact_dicts": [
+    "ambient@iteminteraction@eat@multibite@bag@lefthand@female@1h"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "drink": {
+   "definition": "token in ['drink', 'drinking']",
+   "total": 3187,
+   "female_named": 1422,
+   "representative_exact_dicts": [
+    "ambient@iteminteraction@drink@bottle@lefthand@female@mid"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "sleep": {
+   "definition": "token in ['asleep', 'sleep', 'sleeping']",
+   "total": 268,
+   "female_named": 34,
+   "representative_exact_dicts": [
+    "ambient@scenarios@characters@lucia@buddy@lying@bed@sleep@female_a@base",
+    "ambient@scenarios@lying@bench@sleep@female_a@average@base"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "bed_lying": {
+   "definition": "token in ['bed']",
+   "total": 161,
+   "female_named": 57,
+   "representative_exact_dicts": [
+    "ambient@scenarios@shared@sit@bed@leftside@female_a@base",
+    "ambient@scenarios@shared@sit@bed@watch_tv@female_a@base",
+    "ambient@scenarios@sit@bed@watchtv@female_a@average@base",
+    "ambient@scenarios@shared@sit@bed@rightside@female_a@base",
+    "ambient@scenarios@sit@bed@watchtv@female_a@average@base@lod"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "dance": {
+   "definition": "token in ['dance', 'dancing']",
+   "total": 1311,
+   "female_named": 727,
+   "representative_exact_dicts": [
+    "mega_female_character@lucia@special@dance@solo",
+    "ambient@scenarios@lean@bar@front@dance@rock@med@female_a@average@base"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "talk_conversation": {
+   "definition": "token in ['chat', 'chatting', 'conversation', 'talk', 'talking']",
+   "total": 231,
+   "female_named": 3,
+   "representative_exact_dicts": [
+    "gameplay@locomotion@female_character@lucia@normal@standing@conversation@var_01@idle"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "phone": {
+   "definition": "token in ['cellphone', 'mobile', 'phone']",
+   "total": 2057,
+   "female_named": 897,
+   "representative_exact_dicts": [
+    "ambient@scenarios@characters@lucia@buddy@lying@sofa@ch1@rside@armrest@phone@female_a@base"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "gesture": {
+   "definition": "token in ['gesture', 'gestures']",
+   "total": 389,
+   "female_named": 97,
+   "representative_exact_dicts": [
+    "gameplay@gestures@amb@female@common@silent@standing"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "walk": {
+   "definition": "token in ['walk', 'walking']",
+   "total": 4474,
+   "female_named": 996,
+   "representative_exact_dicts": [
+    "gameplay@locomotion@female_character@lucia@sexy@walk",
+    "mega_female_generic@normal@standing@pa@walk@neutral"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "jog_run_sprint": {
+   "definition": "token in ['jog', 'jogging', 'run', 'running', 'sprint', 'sprinting']",
+   "total": 3525,
+   "female_named": 485,
+   "representative_exact_dicts": [
+    "gameplay@locomotion@female_character@lucia@jog@run"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "sit": {
+   "definition": "token in ['sit', 'sitting']",
+   "total": 8358,
+   "female_named": 3896,
+   "representative_exact_dicts": [
+    "ambient@scenarios@sit@bench@he_female_a@base"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "idle": {
+   "definition": "token in ['idle', 'idles']",
+   "total": 10070,
+   "female_named": 2953,
+   "representative_exact_dicts": [
+    "mega_female_generic@normal@standing@idle"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "swim": {
+   "definition": "token in ['swim', 'swimming']",
+   "total": 1208,
+   "female_named": 155,
+   "representative_exact_dicts": [
+    "ambient@scenarios@swim@atedgeofpool@deepend@faceup@female_a@average@base"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "drive_car_family": {
+   "definition": "prefix gameplay@vehicles@car@",
+   "total": 3982,
+   "female_named": 35,
+   "representative_exact_dicts": [
+    "gameplay@vehicles@car@enter@suv@default@front_left@buddy@female_01",
+    "gameplay@vehicles@car@in_seat@suv@default@front_left@normal@steer@l_hand"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "drive_steer": {
+   "definition": "prefix gameplay@vehicles@ and token in {steer, steering}",
+   "total": 354,
+   "female_named": 0,
+   "representative_exact_dicts": [
+    "gameplay@vehicles@car@in_seat@suv@default@front_left@normal@steer@l_hand",
+    "gameplay@vehicles@car@in_seat@suv@default@front_left@normal@steer@r_hand"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  },
+  "vehicle_all": {
+   "definition": "prefix gameplay@vehicles@",
+   "total": 12665,
+   "female_named": 70,
+   "representative_exact_dicts": [
+    "gameplay@vehicles@bicycle@in_seat@crusher@default@front@female",
+    "gameplay@vehicles@bicycle@in_seat@bmx@default@front@female@base",
+    "gameplay@vehicles@bicycle@in_seat@mountain@default@front@female",
+    "gameplay@vehicles@car@enter@suv@default@front_left@buddy@female_01",
+    "gameplay@vehicles@car@enter@van@default@front_left@buddy@female_01"
+   ],
+   "status": "NAME-SUPPORTED ONLY: dict names held, no GTA clip data held; target spec for own-rig authoring/retarget search, not playable GTA animation"
+  }
+ },
+ "source_file_hashes": {
+  "peds.json": "abb5fa8f66edf7a255f52e6630aa7faf4435103821e264dcd938ee4a2c345409",
+  "vehicles.json": "a65d84933f88e72d9b8e60ba6df59f12d2c71f7c23e9f3a8bb1357d8ac379edb",
+  "weapons.json": "2d706b44632d9189defc336e89bf2ba6a9e56e40af19c2d6093a6e21116d267d",
+  "pickups.json": "3f58ee0b88afb958267e3936dba0e0b5dde6d693b845051df228c8b1e8d56393",
+  "pedCapsules.json": "bb87d8f8a5ecd5fb3c4e57d9de98bc681df0af4cf702d420ebb8577c2f1538f5",
+  "pedNavCapabilities.json": "9be18793331292440884bda37c9868cd8088946d35f4df99107b4128fb2309e7",
+  "vehicleColors.json": "b2243d5be25a5d0e611f7a2927eb95777c0fdbab7fce618028605f1a85e6becb",
+  "animDicts.json": "0ebbfa3936edaf2c79461d985d612153a55dd1746a873798de0627e916265d75",
+  "ammo.json": "3adf5a1462b119fbd8e0b2deb0b069049bf2b3f5e93724f26c6bd0f16174884f"
+ }
+}

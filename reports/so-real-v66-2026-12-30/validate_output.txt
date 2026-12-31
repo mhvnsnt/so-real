@@ -1,0 +1,54 @@
+PASS peds total 2714
+PASS vehicles total 327
+PASS weapons total 112
+PASS pickups total/named 
+PASS animDicts total/unique 
+PASS capsules/nav/colours 
+PASS vehicle type sums 
+PASS vehicle class sums 
+PASS weapon type sums 
+PASS standard_female radius/head 
+PASS standard_ped nav 
+PASS trio capsule gap 0.85 spacing - 2x0.25 radius = 0.35m gap
+PASS capsule/nav/gesture usage 
+PASS colour traffic_near_lane_s-19_speed4.1 0x12FDE855 #E20606
+PASS colour traffic_far_lane_s13_speed4.4 0xA7729F46 #4C75B7
+PASS colour traffic_near_lane2_s-36_speed5.9 0x00167241 #47783C
+PASS colour parked_s-11_perp5.2 0x49F6E197 #86446E
+PASS colour parked2_s-24_perp-5.2 0x5C82F7FD #D78E10
+PASS anim eat reps exist total=1068 female=253
+PASS anim drink reps exist total=3187 female=1422
+PASS anim sleep reps exist total=268 female=34
+PASS anim bed_lying reps exist total=161 female=57
+PASS anim dance reps exist total=1311 female=727
+PASS anim talk_conversation reps exist total=231 female=3
+PASS anim phone reps exist total=2057 female=897
+PASS anim gesture reps exist total=389 female=97
+PASS anim walk reps exist total=4474 female=996
+PASS anim jog_run_sprint reps exist total=3525 female=485
+PASS anim sit reps exist total=8358 female=3896
+PASS anim idle reps exist total=10070 female=2953
+PASS anim swim reps exist total=1208 female=155
+PASS anim drive_car_family reps exist total=3982 female=35
+PASS anim drive_steer reps exist total=354 female=0
+PASS anim vehicle_all reps exist total=12665 female=70
+PASS anim eat/dance/drive counts 
+PASS hash peds.json 
+PASS hash vehicles.json 
+PASS hash weapons.json 
+PASS hash pickups.json 
+PASS hash pedCapsules.json 
+PASS hash pedNavCapabilities.json 
+PASS hash vehicleColors.json 
+PASS hash animDicts.json 
+PASS hash ammo.json 
+PASS scene capsule wired 
+PASS scene wired camera 
+PASS scene colour #E20606 
+PASS scene colour #4C75B7 
+PASS scene colour #47783C 
+PASS scene colour #86446E 
+PASS scene colour #D78E10 
+PASS scene panels still removed 
+PASS no bulk dump copied wiring.json 25025 bytes vs dumps ~17MB
+VALIDATE ALL PASS (0 fails)
