@@ -1,0 +1,14 @@
+{
+ "REPORT.md": "269d8c92ffe109eef3a3ca524d33a3360c38c1e08d06794957eded1bdc29164b",
+ "INTERIORS_LIVING_CLOTHING.md": "2f0f8ecaa4c617c0361572c1691362e1df8b9caf4bf4647543d3162a98471000",
+ "interiors_living_clothing.json": "75714b4a95d7f091a350f70a0b08ed678c7efc24000801318f00301d7c2ec9f6",
+ "parse_interiors_living_clothing.py": "0baf645b585ff94bbf2533009b9db627629f9b98b8e6afec801be52002f87fc7",
+ "scene_v67.py": "a4bd3790f3321a691f9c0cb3fce19f761055f78da844b72c166bcd460d7e62a9",
+ "render67.sh": "e31343f2aaf1b71cbb22f74739f12afc6773adb198b4a9e81ebc36746a7f041c",
+ "validate.py": "94dfe60ce9ab3d65bb3167dcefcd82195ec7a8e0cae4e754e320e1a0985050b7",
+ "validate_output.txt": "ae29d3d269d9e9562f926bb2bbb426c335b3a1a23a7364a0a4ee6b710b456727",
+ "still-v67-front.png": "d77c0d14a622d6d0b3928e8f7a7c64aa1b366fef090d512a07a191d3c4b0e109",
+ "still-v67-dance.png": "9615f669612dcb0b9b2c31bff496116685746434f4ff8e02abe593d0866dd72e",
+ "contact-sheet.jpg": "c1dcea6122a02cb659fd5c4e0fd857c2344a6c109609bba99426927adf1c26dc",
+ "so-real-v67-full60.mp4": "f378d381eaa13ade3be35b7e1578f17dec230511961fc6d66efcf9d77b59b617"
+}

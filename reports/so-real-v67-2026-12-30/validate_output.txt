@@ -1,0 +1,7 @@
+json keys ['extended_shops', 'failures', 'lane', 'leonida_fashion', 'leonida_outfitters', 'leonida_studio', 'mapping', 'method', 'open_all_interiors', 'signed', 'sources', 'validation', 'vi_interiors', 'vice_living']
+1745 True
+737 True
+7406 True
+6311 True
+3017 True
+VALIDATE PASS
