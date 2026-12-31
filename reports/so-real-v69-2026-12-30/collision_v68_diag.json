@@ -1,0 +1,102 @@
+{
+ "label": "v68_drive_pose",
+ "overlap_pairs_total": 7991,
+ "overlaps": {
+  "body x BodyUnderside.003": 81,
+  "body x InteriorDoorR01.003": 133,
+  "body x BodyPillars.003": 222,
+  "body x BodyWindshield.003": 280,
+  "body x BodyWindshieldGasket.003": 255,
+  "body x InteriorCage.003": 183,
+  "body x InteriorDashSides.003": 28,
+  "body x InteriorFloor.003": 78,
+  "body x InteriorMid.003": 477,
+  "body x Mesh_91.003": 107,
+  "garment:Bottom.001 x InteriorMid.003": 55,
+  "garment:Top x BodyPillars.003": 201,
+  "garment:Top x BodyWindshield.003": 356,
+  "garment:Top x BodyWindshieldGasket.003": 245,
+  "garment:Top x InteriorCage.003": 161,
+  "garment:Top x InteriorMid.003": 143,
+  "hair x BodyPillars.003": 662,
+  "hair x BodyWindshield.003": 2383,
+  "hair x BodyWindshieldGasket.003": 1190,
+  "hair x InteriorCage.003": 751
+ },
+ "penetrating_car_parts": [
+  "BodyPillars.003",
+  "BodyUnderside.003",
+  "BodyWindshield.003",
+  "BodyWindshieldGasket.003",
+  "InteriorCage.003",
+  "InteriorDashSides.003",
+  "InteriorDoorR01.003",
+  "InteriorFloor.003",
+  "InteriorMid.003",
+  "Mesh_91.003"
+ ],
+ "max_signed_depth_mm_estimate": 350.0,
+ "group_signed_nearest": {
+  "seat": {
+   "signed_nearest_mm": 206.3,
+   "worst": "garment:Bottom.001 x InteriorSeatsColor2.003"
+  },
+  "door": {
+   "signed_nearest_mm": -343.5,
+   "worst": "body x BodyDoorRColor1.003"
+  },
+  "wheel": {
+   "signed_nearest_mm": 148.0,
+   "worst": "body x InteriorSteeringWheel02.003"
+  },
+  "dash": {
+   "signed_nearest_mm": -347.0,
+   "worst": "body x InteriorDashSides.003"
+  },
+  "roof_pillars_glass": {
+   "signed_nearest_mm": -350.0,
+   "worst": "garment:Bottom.001 x BodyWindshield.003"
+  },
+  "floor_pedals": {
+   "signed_nearest_mm": -331.6,
+   "worst": "body x InteriorFloor.003"
+  },
+  "body_shell": {
+   "signed_nearest_mm": -349.7,
+   "worst": "garment:Bottom.001 x BodyUnderside.003"
+  }
+ },
+ "car_parts_checked": 51,
+ "anchors": {
+  "seat_cushion_top_local_z_at_0_-0.50": null,
+  "seat_cushion_top_local_z_at_0_-0.35": null,
+  "seat_edge_top_local_z_at_-0.52_-0.44": null,
+  "floorboard_top_local_z_at_0_-1.20": null,
+  "sill_top_local_z_at_-0.92_-0.44": null,
+  "roof_under_local_z_at_0_-0.10": null,
+  "wheel_centre_local": [
+   0.0,
+   -0.934,
+   0.654
+  ],
+  "door_hinge_local": [
+   -0.95,
+   -0.99
+  ],
+  "car_scale": 1.0557,
+  "car_origin_world": [
+   0.446,
+   -12.159,
+   2.491
+  ]
+ },
+ "hand_residuals_mm": {
+  "L": 154,
+  "R": 266
+ },
+ "door": {
+  "side": "R",
+  "angle_deg": 50.4,
+  "parts": 15
+ }
+}

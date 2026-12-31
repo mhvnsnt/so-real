@@ -1,0 +1,2552 @@
+{
+ "signed": "Muse Fringe",
+ "date": "2026-12-31 America/Chicago",
+ "lane": "So Real v69 source - vehicle entry/exit",
+ "law": "names/counts/anchors/parameters only; no decompiled Rockstar code copied; cloned code never executed/built/run; own python text/JSON parsing only; no pirated/leaked retail",
+ "readable_gta_install_held": 0,
+ "held_summary": {
+  "gta6_native_name_tables": "SparkIV natives.json 4721 entries/61 namespaces (32 confirmed, 89 likely, 4600 guess per v68) + hash-database natives.tsv 6831 rows; vehicle-entry subset below with confidence per native",
+  "gta5_native_db": "alloc8or natives.json exact hashes/signatures/comments; citizenfx/natives markdown mirror also held",
+  "gta5_anim_dict_names": "NEW sparse clone DurtyFree/gta-v-data-dumps animDictsCompact.json 20179 dicts/269414 clips; enter_exit 450 dicts/3995 clips",
+  "gta5_vehicle_bones_dims": "NEW sparse clone vehicles.json 921 vehicles with Bones/DimensionsMin/Max/BoundingCenter/BoundingSphereRadius/LayoutId/Seats",
+  "gta6_anim_names": "GTA6-StringsDatabase anim.txt 83224 names; gameplay@vehicles@car@ 3982 names by phase below; NO clip data/durations held",
+  "bounds_format": "GTA6 bounds_format.md + GTA6-Asset-Info 13-collision.md + CodeWalker Bounds.cs + ragekit bounds.h: type/parameterisation held, per-vehicle/per-ped bound VALUES not held (no readable install)",
+  "not_held": [
+   "readable GTA5/GTA6 install",
+   "any .yft/.zft vehicle fragment with door hinge limits or seat/door bone transforms",
+   "vehiclelayouts.meta stock file itself (schema/field names via CodeWalker VehicleLayoutsFile.cs stub + public guides only)",
+   "ped capsule radius/height engine values",
+   "door open angle in degrees per vehicle",
+   "GTA6 entry clip durations/root motion",
+   "IK target offsets per layout (except SteeringWheelOffset default from public guide)"
+  ]
+ },
+ "new_pull": {
+  "repo": "DurtyFree/gta-v-data-dumps",
+  "url": "https://github.com/DurtyFree/gta-v-data-dumps",
+  "head": "b65684e00f689fdec405c5f1055322c802d3c895",
+  "method": "shallow sparse clone depth1 filter=blob:none, only animDictsCompact.json+vehicles.json+README.md checked out, 29.4MB on disk, never executed",
+  "license": "no LICENSE file at root - names/counts reference only, do not redistribute data files",
+  "local_path": "~/workspace/so-real-v69/repos/gta-v-data-dumps",
+  "data_as_of": "GTA V v3717.0 Online 1.72 per README"
+ },
+ "seat_indices": {
+  "-2": "any/first free passenger (SET_PED_INTO_VEHICLE/TASK_WARP)",
+  "-1": "driver",
+  "0": "front passenger",
+  "1": "rear left",
+  "2": "rear right",
+  "3": "outside left (TASK_ENTER_VEHICLE) / extra seat",
+  "4": "outside right / extra seat",
+  "source": "held GTA5 natives.json comments TASK_ENTER_VEHICLE/SET_PED_INTO_VEHICLE/TASK_WARP_PED_INTO_VEHICLE; GTA6 same -1/0/1/2/-2 per docs.gtafactory.com/guides/vehicles/ (web, not held clone)"
+ },
+ "door_indices": {
+  "0": "VEH_EXT_DOOR_DSIDE_F door_dside_f",
+  "1": "VEH_EXT_DOOR_DSIDE_R door_dside_r",
+  "2": "VEH_EXT_DOOR_PSIDE_F door_pside_f",
+  "3": "VEH_EXT_DOOR_PSIDE_R door_pside_r",
+  "4": "VEH_EXT_BONNET bonnet",
+  "5": "VEH_EXT_BOOT boot",
+  "source": "held GTA5 natives.json SET_VEHICLE_DOOR_SHUT comment enum; GTA6 same order 0 FL/1 RL/2 FR/3 RR/4 hood/5 trunk per docs.gtafactory.com (web). WARNING some FiveM guides/ox_target list 1=pside_f,2=dside_r - contradicts held native enum, do not use that order."
+ },
+ "gta5_natives": [
+  {
+   "namespace": "ENTITY",
+   "name": "GET_ENTITY_BONE_INDEX_BY_NAME",
+   "hash": "0xFB71170B7E76ACBA",
+   "jhash": "0xE4ECAC22",
+   "params": [
+    {
+     "type": "Entity",
+     "name": "entity"
+    },
+    {
+     "type": "const char*",
+     "name": "boneName"
+    }
+   ],
+   "return_type": "int",
+   "comment": "Returns the index of the bone. If the bone was not found, -1 will be returned. \n\nlist:\nhttps://pastebin.com/D7JMnX1g\n\nBoneNames:\n  chassis,\n  windscreen,\n   seat_pside_r,\n seat_dside_r,\n bodyshell,\n    suspension_lm,\n    suspension_lr,\n    platelight,\n   attach_female,\n    attach_male,\n  bonnet,\n   boot,\n chassis_dummy,  //Center of the dummy\n chassis_Control,    //Not found yet\n   door_dside_f,   //Door left, front\n    door_dside_r,   //Door left, back\n door_pside_f,   //Door right, front\n   door_pside_r,   //Door right, back\n    Gun_GripR,\n    windscreen_f,\n platelight, //Position where the ",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "GET_ENTITY_COLLISION_DISABLED",
+   "hash": "0xCCF1E97BEFDAE480",
+   "jhash": "0xE8C0C629",
+   "params": [
+    {
+     "type": "Entity",
+     "name": "entity"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "GET_WORLD_POSITION_OF_ENTITY_BONE",
+   "hash": "0x44A8FCB8ED227738",
+   "jhash": "0x7C6339DF",
+   "params": [
+    {
+     "type": "Entity",
+     "name": "entity"
+    },
+    {
+     "type": "int",
+     "name": "boneIndex"
+    }
+   ],
+   "return_type": "Vector3",
+   "comment": "Returns the coordinates of an entity-bone.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "SET_ENTITY_COLLISION",
+   "hash": "0x1A9205C1B9EE827F",
+   "jhash": "0x139FD37D",
+   "params": [
+    {
+     "type": "Entity",
+     "name": "entity"
+    },
+    {
+     "type": "BOOL",
+     "name": "toggle"
+    },
+    {
+     "type": "BOOL",
+     "name": "keepPhysics"
+    }
+   ],
+   "return_type": "void",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "MISC",
+   "name": "GET_MODEL_DIMENSIONS",
+   "hash": "0x03E8D3D5F549087A",
+   "jhash": "0x91ABB8E0",
+   "params": [
+    {
+     "type": "Hash",
+     "name": "modelHash"
+    },
+    {
+     "type": "Vector3*",
+     "name": "minimum"
+    },
+    {
+     "type": "Vector3*",
+     "name": "maximum"
+    }
+   ],
+   "return_type": "void",
+   "comment": "Gets the dimensions of a model.\n\nCalculate (maximum - minimum) to get the size, in which case, Y will be how long the model is.\n\nExample from the scripts: MISC::GET_MODEL_DIMENSIONS(ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()), &v_1A, &v_17);",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "GET_SEAT_PED_IS_TRYING_TO_ENTER",
+   "hash": "0x6F4C85ACD641BCD2",
+   "jhash": "0xACF162E0",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    }
+   ],
+   "return_type": "int",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "GET_VEHICLE_PED_IS_ENTERING",
+   "hash": "0xF92691AED837A5FC",
+   "jhash": "0x56E0C163",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    }
+   ],
+   "return_type": "Vehicle",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "GET_VEHICLE_PED_IS_TRYING_TO_ENTER",
+   "hash": "0x814FA8BE5449445D",
+   "jhash": "0x99968B37",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    }
+   ],
+   "return_type": "Vehicle",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "GET_VEHICLE_PED_IS_USING",
+   "hash": "0x6094AD011A2EA87D",
+   "jhash": "0x6DE3AADA",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    }
+   ],
+   "return_type": "Vehicle",
+   "comment": "Gets ID of vehicle player using. It means it can get ID at any interaction with vehicle. Enter\\exit for example. And that means it is faster than GET_VEHICLE_PED_IS_IN but less safe.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_GETTING_INTO_A_VEHICLE",
+   "hash": "0xBB062B2B5722478E",
+   "jhash": "0x90E805AC",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_IN_ANY_VEHICLE",
+   "hash": "0x997ABD671D25CA0B",
+   "jhash": "0x3B0171EE",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "BOOL",
+     "name": "atGetIn"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "Gets a value indicating whether the specified ped is in any vehicle.\n\nIf 'atGetIn' is false, the function will not return true until the ped is sitting in the vehicle and is about to close the door. If it's true, the function returns true the moment the ped starts to get onto the seat (after opening the door). Eg. if false, and the ped is getting into a submersible, the function will not return true until the ped has descended down into the submersible and gotten into the seat, while if it's true, it'll return true the moment the hatch has been opened and the ped is about to descend into the s",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_SITTING_IN_VEHICLE",
+   "hash": "0xA808AA1D79230FC2",
+   "jhash": "0xDDDE26FA",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "Detect if ped is sitting in the specified vehicle\n[True/False]",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE",
+   "hash": "0x44D28D5DDFE5F68C",
+   "jhash": "0x46828B4E",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "SET_IK_TARGET",
+   "hash": "0xC32779C16FCEECD9",
+   "jhash": "0x6FE5218C",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "int",
+     "name": "ikIndex"
+    },
+    {
+     "type": "Entity",
+     "name": "entityLookAt"
+    },
+    {
+     "type": "int",
+     "name": "boneLookAt"
+    },
+    {
+     "type": "float",
+     "name": "offsetX"
+    },
+    {
+     "type": "float",
+     "name": "offsetY"
+    },
+    {
+     "type": "float",
+     "name": "offsetZ"
+    },
+    {
+     "type": "Any",
+     "name": "p7"
+    },
+    {
+     "type": "int",
+     "name": "blendInDuration"
+    },
+    {
+     "type": "int",
+     "name": "blendOutDuration"
+    }
+   ],
+   "return_type": "void",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "SET_PED_INTO_VEHICLE",
+   "hash": "0xF75B0D629E1C063D",
+   "jhash": "0x07500C79",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "seatIndex"
+    }
+   ],
+   "return_type": "void",
+   "comment": "Ped: The ped to warp.\nvehicle: The vehicle to warp the ped into.\nSeat_Index: [-1 is driver seat, -2 first free passenger seat]\n\nMoreinfo of Seat Index\nDriverSeat = -1\nPassenger = 0\nLeft Rear = 1\nRightRear = 2",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_ENTER_VEHICLE",
+   "hash": "0xC20E50AA46D09CA8",
+   "jhash": "0xB8689B4E",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "timeout"
+    },
+    {
+     "type": "int",
+     "name": "seat"
+    },
+    {
+     "type": "float",
+     "name": "speed"
+    },
+    {
+     "type": "int",
+     "name": "flag"
+    },
+    {
+     "type": "const char*",
+     "name": "overrideEntryClipsetName"
+    }
+   ],
+   "return_type": "void",
+   "comment": "speed 1.0 = walk, 2.0 = run\np5 1 = normal, 3 = teleport to vehicle, 16 = teleport directly into vehicle\np6 is always 0\n\nUsage of seat \n-1 = driver\n0 = passenger\n1 = left back seat\n2 = right back seat\n3 = outside left\n4 = outside right",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_LEAVE_ANY_VEHICLE",
+   "hash": "0x504D54DF3F6F2247",
+   "jhash": "0xDBDD79FA",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "int",
+     "name": "delayTime"
+    },
+    {
+     "type": "int",
+     "name": "flags"
+    }
+   ],
+   "return_type": "void",
+   "comment": "Flags are the same flags used in TASK_LEAVE_VEHICLE",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_LEAVE_VEHICLE",
+   "hash": "0xD3DBCE61A490BE02",
+   "jhash": "0x7B1141C6",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "flags"
+    }
+   ],
+   "return_type": "void",
+   "comment": "Flags from decompiled scripts:\n0 = normal exit and closes door.\n1 = normal exit and closes door.\n16 = teleports outside, door kept closed.\n64 = normal exit and closes door, maybe a bit slower animation than 0.\n256 = normal exit but does not close the door.\n4160 = ped is throwing himself out, even when the vehicle is still.\n262144 = ped moves to passenger seat first, then exits normally\n\nOthers to be tried out: 320, 512, 131072.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_OPEN_VEHICLE_DOOR",
+   "hash": "0x965791A9A488A062",
+   "jhash": "0x8EE06BF4",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "timeOut"
+    },
+    {
+     "type": "int",
+     "name": "seat"
+    },
+    {
+     "type": "float",
+     "name": "speed"
+    }
+   ],
+   "return_type": "void",
+   "comment": "The given ped will try to open the nearest door to 'seat'.\nExample: telling the ped to open the door for the driver seat does not necessarily mean it will open the driver door, it may choose to open the passenger door instead if that one is closer.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_SHUFFLE_TO_NEXT_VEHICLE_SEAT",
+   "hash": "0x7AA80209BDA643EB",
+   "jhash": "0xBEAF8F67",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "BOOL",
+     "name": "useAlternateShuffle"
+    }
+   ],
+   "return_type": "void",
+   "comment": "Makes the specified ped shuffle to the next vehicle seat.\nThe ped MUST be in a vehicle and the vehicle parameter MUST be the ped's current vehicle.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_WARP_PED_INTO_VEHICLE",
+   "hash": "0x9A7D091411C5F684",
+   "jhash": "0x65D4A35D",
+   "params": [
+    {
+     "type": "Ped",
+     "name": "ped"
+    },
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "seat"
+    }
+   ],
+   "return_type": "void",
+   "comment": "Seat Numbers\n-------------------------------\nDriver = -1\nAny = -2\nLeft-Rear = 1\nRight-Front = 0\nRight-Rear = 2\nExtra seats = 3-14(This may differ from vehicle type e.g. Firetruck Rear Stand, Ambulance Rear)",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_ENTRY_POINT_POSITION",
+   "hash": "0xC0572928C0ABFDA3",
+   "jhash": "",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "doorId"
+    }
+   ],
+   "return_type": "Vector3",
+   "comment": "doorId: see SET_VEHICLE_DOOR_SHUT",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_IS_DOOR_VALID",
+   "hash": "0x645F4B6E8499F632",
+   "jhash": "",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "doorId"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "doorId: see SET_VEHICLE_DOOR_SHUT",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_NUMBER_OF_VEHICLE_DOORS",
+   "hash": "0x92922A607497B14D",
+   "jhash": "",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    }
+   ],
+   "return_type": "int",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_PED_IN_VEHICLE_SEAT",
+   "hash": "0xBB40DD2270B65366",
+   "jhash": "0x388FDE9A",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "seatIndex"
+    },
+    {
+     "type": "BOOL",
+     "name": "p2"
+    }
+   ],
+   "return_type": "Ped",
+   "comment": "If there is no ped in the seat, and the game considers the vehicle as ambient population, this will create a random occupant ped in the seat, which may be cleaned up by the game fairly soon if not marked as script-owned mission entity.\n\nSeat indexes:\n-1 = Driver\n0 = Front Right Passenger\n1 = Back Left Passenger\n2 = Back Right Passenger\n3 = Further Back Left Passenger (vehicles > 4 seats)\n4 = Further Back Right Passenger (vehicles > 4 seats)\netc.\n\nIf p2 is true it uses a different GetOccupant function.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_VEHICLE_DOOR_ANGLE_RATIO",
+   "hash": "0xFE3F9C29F7B32BD5",
+   "jhash": "0x0E399C26",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "doorId"
+    }
+   ],
+   "return_type": "float",
+   "comment": "doorId: see SET_VEHICLE_DOOR_SHUT",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS",
+   "hash": "0xA7C4F2C6E744A550",
+   "jhash": "0x0A2FC08C",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    }
+   ],
+   "return_type": "int",
+   "comment": "",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "IS_VEHICLE_DOOR_DAMAGED",
+   "hash": "0xB8E181E559464527",
+   "jhash": "0x4999E3C3",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "veh"
+    },
+    {
+     "type": "int",
+     "name": "doorID"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "doorID starts at 0, not seeming to skip any numbers. Four door vehicles intuitively range from 0 to 3.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "IS_VEHICLE_SEAT_FREE",
+   "hash": "0x22AC59A870E6A669",
+   "jhash": "0xDAF42B02",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "seatIndex"
+    },
+    {
+     "type": "BOOL",
+     "name": "isTaskRunning"
+    }
+   ],
+   "return_type": "BOOL",
+   "comment": "Check if a vehicle seat is free.\n\nseatIndex  = -1 being the driver seat.\nUse GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS(vehicle) - 1 for last seat index.\nisTaskRunning = on true the function returns already false while a task on the target seat is running (TASK_ENTER_VEHICLE/TASK_SHUFFLE_TO_NEXT_VEHICLE_SEAT) - on false only when a ped is finally sitting in the seat.",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOORS_SHUT",
+   "hash": "0x781B3D62BB013EF5",
+   "jhash": "0xBB1FF6E7",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "BOOL",
+     "name": "closeInstantly"
+    }
+   ],
+   "return_type": "void",
+   "comment": "Closes all doors of a vehicle:",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_BROKEN",
+   "hash": "0xD4D4F6A4AB575A33",
+   "jhash": "0x8147FEA7",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "doorId"
+    },
+    {
+     "type": "BOOL",
+     "name": "deleteDoor"
+    }
+   ],
+   "return_type": "void",
+   "comment": "doorId: see SET_VEHICLE_DOOR_SHUT",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_CONTROL",
+   "hash": "0xF2BFA0430F0A0FCB",
+   "jhash": "0x572DD360",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "doorId"
+    },
+    {
+     "type": "int",
+     "name": "speed"
+    },
+    {
+     "type": "float",
+     "name": "angle"
+    }
+   ],
+   "return_type": "void",
+   "comment": "doorId: see SET_VEHICLE_DOOR_SHUT",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_OPEN",
+   "hash": "0x7C65DAC73C35C862",
+   "jhash": "0xBB75D38B",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "doorId"
+    },
+    {
+     "type": "BOOL",
+     "name": "loose"
+    },
+    {
+     "type": "BOOL",
+     "name": "openInstantly"
+    }
+   ],
+   "return_type": "void",
+   "comment": "doorId: see SET_VEHICLE_DOOR_SHUT",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_SHUT",
+   "hash": "0x93D9BD300D7789E5",
+   "jhash": "0x142606BD",
+   "params": [
+    {
+     "type": "Vehicle",
+     "name": "vehicle"
+    },
+    {
+     "type": "int",
+     "name": "doorId"
+    },
+    {
+     "type": "BOOL",
+     "name": "closeInstantly"
+    }
+   ],
+   "return_type": "void",
+   "comment": "enum eDoorId\n{\n\tVEH_EXT_DOOR_INVALID_ID = -1,\n\tVEH_EXT_DOOR_DSIDE_F,\n\tVEH_EXT_DOOR_DSIDE_R,\n\tVEH_EXT_DOOR_PSIDE_F,\n\tVEH_EXT_DOOR_PSIDE_R,\n\tVEH_EXT_BONNET,\n\tVEH_EXT_BOOT\n};",
+   "source": {
+    "repo": "alloc8or/gta5-nativedb-data",
+    "head": "424fb51b089049a9fbcebcc641500b1d44d255b4",
+    "path": "~/workspace/so-real-v63-modstack/repos/gta5-nativedb-data/natives.json",
+    "license": "none at root - reference only",
+    "held": true
+   }
+  }
+ ],
+ "gta6_natives": [
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_DRIVER_OF_VEHICLE",
+   "hash": "0x9C8175D8D69C4A3E",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. GET_LAST_PED_IN_VEHICLE_SEAT / current driver (seat array index +64)",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "GET_ENTITY_BONE_INDEX_BY_NAME",
+   "hash": "0x3893EDB145357016",
+   "confidence": "likely",
+   "comment": "RDR2 scripts: same constant arguments as ENTITY::GET_ENTITY_BONE_INDEX_BY_NAME (0xBACA8FE9C76C124E); score 2.25, next 0.50, 3 shared constants, e.g. seat_pside_f, seat_dside_f, boot. Source: rdr2-scripts (SparkIV).",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "GET_ENTITY_COLLISION_DISABLED",
+   "hash": "0xF0BA562555D0522C",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "MISC",
+   "name": "GET_MODEL_DIMENSIONS",
+   "hash": "0x2FAB58182347222A",
+   "confidence": "guess",
+   "comment": "(model key, out minimum, out maximum); scripts then compute maximum - minimum. RDR2 GET_MODEL_DIMENSIONS(model, Vector3* min, Vector3* max). Source: story-script usage (SparkIV, tools/re/gtavi_script/usage).",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_NUMBER_OF_VEHICLE_DOORS",
+   "hash": "0x187C68171888220C",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: model-verified-medium); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_PED_IN_VEHICLE_SEAT",
+   "hash": "0x011502588BA7C4E6",
+   "confidence": "likely",
+   "comment": "Arg(veh).Arg(-1) = you when driving",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_PED_IN_VEHICLE_SEAT",
+   "hash": "0x8F49AC9944BF22DD",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int; returns ENT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "GET_SEAT_PED_IS_TRYING_TO_ENTER",
+   "hash": "0x29BE432D90B37A53",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_VEHICLE_DOOR_ANGLE_RATIO",
+   "hash": "0x098A5D55219FEBD4",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: model-verified); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int; returns FLOAT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS",
+   "hash": "0xEA19D1F9563AA0E3",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "GET_VEHICLE_PED_IS_ENTERING",
+   "hash": "0x27C85A0306D96E51",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "GET_WORLD_POSITION_OF_ENTITY_BONE",
+   "hash": "0xCB97E35A7D305AF1",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int; returns VEC",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_GETTING_INTO_A_VEHICLE",
+   "hash": "0xA8DDB87144F9D4D4",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_IN_ANY_VEHICLE",
+   "hash": "0xE2DA35F466854298",
+   "confidence": "guess",
+   "comment": "(ped, bool, bool, bool; mostly 0, 0, 1) -> bool; same trailing flags as IS_PED_IN_VEHICLE without the vehicle. Source: story-script usage (SparkIV, tools/re/gtavi_script/usage).",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_SITTING_IN_VEHICLE",
+   "hash": "0x86DCF03D57F755E2",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s2:vec; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE",
+   "hash": "0x201A0973BB2D72A2",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "IS_VEHICLE_DOOR_DAMAGED",
+   "hash": "0x1CCF9BB8A9653CFA",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: model-verified); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "IS_VEHICLE_SEAT_FREE",
+   "hash": "0x355B131B1FAD3E4E",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int; returns INT",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "IS_VEHICLE_SEAT_FREE",
+   "hash": "0xB24186B0315E971B",
+   "confidence": "likely",
+   "comment": "empty car seat -1 -> true (check polarity live)",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "SET_ENTITY_COLLISION",
+   "hash": "0x3BF3E1677C6F8AE2",
+   "confidence": "guess",
+   "comment": "engine 0x309CA80(ent,b,b); Arg(veh).Arg(false).Arg(true): car falls through map?; live: no effect",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "ENTITY",
+   "name": "SET_ENTITY_COLLISION",
+   "hash": "0xF6BAC47309907DF6",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. SET_ENTITY_INVINCIBLE-type-2 (ent; b; b; b); reason slot 2",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "PED",
+   "name": "SET_IK_TARGET",
+   "hash": "0x903113263CD8863E",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s1:u64/ent",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_PED_INTO_VEHICLE",
+   "hash": "0xEE3A097B6582F6EB",
+   "confidence": "confirmed",
+   "comment": "immediate seat request (prio 255), seat must be empty; Arg(me).Arg(car).Arg(-1); live-confirmed 2026-11-26",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOORS_SHUT",
+   "hash": "0xA4EE0DA55B00329B",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_BROKEN",
+   "hash": "0x5E39287F699930DF",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int s3:int",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_CONTROL",
+   "hash": "0x457EB1302A80EF14",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s2:int s3:int s4:float",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_OPEN",
+   "hash": "0x5B98DBEDAAF31C6D",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "SET_VEHICLE_DOOR_SHUT",
+   "hash": "0xE02F15F695C3DB46",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:ent s2:int",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "AITRANSPORT",
+   "name": "TASK_ENTER_TRANSPORT",
+   "hash": "0x77D63490511C522F",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_ENTER_VEHICLE",
+   "hash": "0x3020D780C1CFFDD7",
+   "confidence": "likely",
+   "comment": "task type 50; NPC walks to the car",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_ENTER_VEHICLE",
+   "hash": "0xB92F63573DF1AF55",
+   "confidence": "likely",
+   "comment": "(ped, vehicle, int timeout such as 20000 or -1, int seat -1.., float speed 1.0/2.0, int flags 1/513/1025). Same parameters and typical values as RDR2/GTA V TASK_ENTER_VEHICLE(ped, vehicle, timeout, seat, speed, flag, p6). Note: natives.json also names 0x3020D780C1CFFDD7 TASK_ENTER_VEHICLE (likely, live test 'task type 50'); that one has 4 argument slots and 2 calls in one story script, this one 1,183 calls in 214. Source: story-script usage (SparkIV, tools/re/gtavi_script/usage).",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_LEAVE_ANY_VEHICLE",
+   "hash": "0xC090DDB8AFB2AB20",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s1:u64/ent s2:int s3:int",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_LEAVE_VEHICLE",
+   "hash": "0x5B6F41FD2C24319E",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s1:u64/ent s2:u64/ent s3:u64/ent s4:int s7:u64/ent s8:int",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_OPEN_VEHICLE_DOOR",
+   "hash": "0x5B775F9D69A86E56",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s2:vec s5:int s6:float",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_SHUFFLE_TO_NEXT_VEHICLE_SEAT",
+   "hash": "0x4259BC148557FDF6",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: listing); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s2:u64/ent",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "TASK",
+   "name": "TASK_WARP_PED_INTO_VEHICLE",
+   "hash": "0x45C3A922203A309E",
+   "confidence": "likely",
+   "comment": "live: ran, player not moved (task queue loses to player control); use SET_PED_INTO_VEHICLE 0xEE3A097B6582F6EB",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  },
+  {
+   "namespace": "VEHICLE",
+   "name": "_GET_ENTRY_POINT_POSITION",
+   "hash": "0xBB2C8FCDBC316DF1",
+   "confidence": "guess",
+   "comment": "Source: OpenRage natives list (their confidence: exe-ghidra-medium); not checked by SparkIV. Was listed under UNKNOWN. arg slots (auto): s0:u64/ent s4:int; returns VEC",
+   "source": {
+    "repo": "reditec/SparkIV",
+    "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+    "path": "~/workspace/so-real-v68-decomp/repos/SparkIV/data/names/gtavi/natives.json",
+    "license": "GPL-3.0",
+    "held": true
+   }
+  }
+ ],
+ "gta6_native_conflicts": [
+  "TASK_ENTER_VEHICLE two candidates: 0xB92F63573DF1AF55 likely (1183 calls/214 story scripts, full ped/veh/timeout/seat/speed/flags) vs 0x3020D780C1CFFDD7 likely (4 arg slots, 2 calls, task type 50) - use 0xB92F as primary",
+  "SET_PED_INTO_VEHICLE: SparkIV VEHICLE::0xEE3A097B6582F6EB confirmed live 2026-11-26 vs hashdb PED::0x61E3F9C208A4F29D listing-guess - use confirmed",
+  "GET_PED_IN_VEHICLE_SEAT two candidates 0x011502588BA7C4E6 likely vs 0x8F49AC9944BF22DD guess",
+  "IS_VEHICLE_SEAT_FREE two candidates 0xB24186B0315E971B likely vs 0x355B131B1FAD3E4E guess",
+  "TASK_WARP_PED_INTO_VEHICLE two candidates 0x45C3A922203A309E likely vs 0xEE3A097B6582F6EB in hashdb (SparkIV says EE3A is SET_PED_INTO_VEHICLE confirmed)"
+ ],
+ "entry_task_parameters": {
+  "gta5_task_enter_vehicle": "(ped, vehicle, timeout ms, seat, speed 1.0 walk/2.0 run, flag 1 normal/3 teleport to vehicle/16 teleport directly into, overrideEntryClipsetName usually 0) held natives.json",
+  "gta6_task_enter_vehicle": "(ped, veh, timeoutMs -1 or >0, 0 aborts immediately; seat; speed 1.0/2.0; flags: 0 walk-in, 1 resume after bump, 8 jack occupant but observed warp from 6m in VI, 9=1+8, 16 warp, 513/1025 seen in story scripts, 4096 passenger uses own seat door) SparkIV comment + docs.gtafactory.com web",
+  "gta5_task_leave_vehicle_flags": "0/1 normal exit closes door, 16 teleport outside door kept closed, 64 normal slower, 256 normal does not close door, 4160 throw self out (held comment, truncated in source extract - see natives.json full)",
+  "gta6_task_leave_vehicle": "flag 0 normal, 6-arg form (h,h,i32,h,u64,i32) with zeroed 16-byte handle 4th; GTA5 bail 4160 does nothing special in VI; TASK_LEAVE_ANY_VEHICLE(ped,0,0) 3-arg plain exit (docs.gtafactory.com web)",
+  "task_open_vehicle_door": "(ped, vehicle, timeOut, seat, speed) opens nearest door to seat, may choose closer other-side door (held GTA5 comment)",
+  "entry_point_position": "GET_ENTRY_POINT_POSITION(vehicle, doorId) -> Vector3 GTA5 0xC0572928C0ABFDA3; GTA6 _GET_ENTRY_POINT_POSITION 0xBB2C8FCDBC316DF1 guess exe-ghidra-medium",
+  "door_angle_ratio": "GET_VEHICLE_DOOR_ANGLE_RATIO(vehicle, doorId) float 0 shut..1 open; GTA6 mod practice thresholds open>=0.28 closed<=0.08 to avoid chatter (docs.gtafactory.com web); degrees NOT held - ratio only, full-open angle is per-vehicle fragment hinge limit in .yft/.zft not held",
+  "set_vehicle_door_control": "(vehicle, doorId, speed int, angle float) GTA5 0xF2BFA0430F0A0FCB; angle units not documented in held comment",
+  "lock_states_gta6": "SET_VEHICLE_DOORS_LOCKED 0..20, 0/1 unlocked, 2 locked, 5/7/20 immobilizer, 7 locked-but-damageable triggers smash/forced entry/hotwire in TASK_ENTER_VEHICLE (docs.gtafactory.com web, not held clone)"
+ },
+ "anim_dicts_gta5": {
+  "total_dicts": 20179,
+  "total_clips": 269414,
+  "enter_exit_dicts": 450,
+  "enter_exit_clips": 3995,
+  "veh_prefix_dicts": 785,
+  "anim_veh_prefix_dicts": 664,
+  "core": [
+   {
+    "dictionary": "veh@std@ds@enter_exit",
+    "clip_count": 25,
+    "clips": [
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "d_open_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "get_in_combat",
+     "d_force_entry",
+     "d_close_in_near",
+     "jack_to_stand",
+     "d_open_out_high",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_to_run",
+     "get_out_jacked_dead",
+     "jump_out",
+     "d_open_out_combat",
+     "d_locked",
+     "d_close_in",
+     "get_out_jacked",
+     "get_in",
+     "d_close_out",
+     "through_windscreen",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@std@ps@enter_exit",
+    "clip_count": 24,
+    "clips": [
+     "get_in_jack",
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "d_open_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "get_in_combat",
+     "d_force_entry",
+     "d_close_in_near",
+     "jack_to_stand",
+     "d_open_out_high",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_to_run",
+     "jump_out",
+     "d_open_out_combat",
+     "d_locked",
+     "d_close_in",
+     "get_in",
+     "d_close_out",
+     "through_windscreen",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@std@rds@enter_exit",
+    "clip_count": 20,
+    "clips": [
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "d_force_entry",
+     "d_close_in_near",
+     "d_open_out_high",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_to_run",
+     "get_out_jacked_dead",
+     "jump_out",
+     "d_locked",
+     "d_close_in",
+     "get_out_jacked",
+     "get_in",
+     "d_close_out",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@std@rps@enter_exit",
+    "clip_count": 21,
+    "clips": [
+     "get_in_jack",
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "d_force_entry",
+     "d_close_in_near",
+     "d_open_out_high",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_to_run",
+     "get_out_jacked_dead",
+     "jump_out",
+     "d_locked",
+     "d_close_in",
+     "get_out_jacked",
+     "get_in",
+     "d_close_out",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@std@ds@female@enter_exit",
+    "clip_count": 6,
+    "clips": [
+     "d_open_out",
+     "d_close_out",
+     "d_close_out_no_door",
+     "get_out",
+     "get_in",
+     "d_open_out_no_door"
+    ]
+   },
+   {
+    "dictionary": "veh@std@ps@female@enter_exit",
+    "clip_count": 6,
+    "clips": [
+     "d_open_out",
+     "d_close_out",
+     "d_close_out_no_door",
+     "get_out",
+     "get_in",
+     "d_open_out_no_door"
+    ]
+   },
+   {
+    "dictionary": "veh@low@front_ds@enter_exit",
+    "clip_count": 24,
+    "clips": [
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "d_open_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "get_in_combat",
+     "d_force_entry",
+     "d_close_in_near",
+     "d_open_out_high",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_to_run",
+     "get_out_jacked_dead",
+     "jump_out",
+     "d_open_out_combat",
+     "d_locked",
+     "d_close_in",
+     "get_out_jacked",
+     "get_in",
+     "d_close_out",
+     "through_windscreen",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@low@front_ps@enter_exit",
+    "clip_count": 23,
+    "clips": [
+     "get_in_jack",
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "d_open_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "get_in_combat",
+     "d_force_entry",
+     "d_close_in_near",
+     "d_open_out_high",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_to_run",
+     "jump_out",
+     "d_open_out_combat",
+     "d_locked",
+     "d_close_in",
+     "get_in",
+     "d_close_out",
+     "through_windscreen",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@van@ds@enter_exit",
+    "clip_count": 24,
+    "clips": [
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "d_open_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "get_in_combat",
+     "d_force_entry",
+     "d_close_in_near",
+     "d_open_out_high",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_to_run",
+     "get_out_jacked_dead",
+     "jump_out",
+     "d_open_out_combat",
+     "d_locked",
+     "d_close_in",
+     "get_out_jacked",
+     "get_in",
+     "d_close_out",
+     "through_windscreen",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@truck@ds@enter_exit",
+    "clip_count": 19,
+    "clips": [
+     "jack_dead_perp",
+     "d_close_out_no_door",
+     "d_open_out_no_door",
+     "jack_base_perp",
+     "get_out",
+     "jack_base_victim",
+     "d_force_entry",
+     "d_open_out",
+     "dead_fall_out",
+     "jack_dead_victim",
+     "get_out_jacked_dead",
+     "jump_out",
+     "d_locked",
+     "d_close_in",
+     "get_out_jacked",
+     "get_in",
+     "d_close_out",
+     "through_windscreen",
+     "shuffle_seat"
+    ]
+   },
+   {
+    "dictionary": "veh@std@ds@base",
+    "clip_count": 35,
+    "clips": [
+     "shunt_from_left",
+     "pov_steer_damage_right",
+     "horn",
+     "horn_normal",
+     "hit_wheel_palm",
+     "pov_steer_duck",
+     "pov_additive_steer_duck_left",
+     "pov_steer_damage_left",
+     "pov_horn_outro",
+     "pov_start_engine",
+     "hotwire",
+     "change_station",
+     "pov_steer_reversing_duck",
+     "shunt_from_front",
+     "pov_additive_steer_left",
+     "pov_hotwire",
+     "sit",
+     "reverse",
+     "pov_steer",
+     "heavy_brake",
+     "shunt_from_right",
+     "pov_additive_steer_right",
+     "shunt_from_back",
+     "pov_horn_intro",
+     "pov_additive_steer_duck_centre",
+     "steer_lean_left",
+     "pov_steer_reversing",
+     "steer_lean_right",
+     "pov_additive_steer_duck_right",
+     "pov_additive_steer_centre",
+     "die",
+     "steer_no_lean",
+     "start_engine",
+     "pov_horn",
+     "pov_steer_damage_centre"
+    ]
+   },
+   {
+    "dictionary": "veh@std@ps@base",
+    "clip_count": 11,
+    "clips": [
+     "shunt_from_right",
+     "shunt_from_front",
+     "lean_forward_idle",
+     "lean_back_idle",
+     "die",
+     "heavy_brake",
+     "sit",
+     "shunt_from_back",
+     "lean_right_idle",
+     "shunt_from_left",
+     "lean_left_idle"
+    ]
+   }
+  ],
+  "phase_clip_vocabulary": [
+   "d_open_out",
+   "d_open_out_high",
+   "d_open_out_combat",
+   "d_open_out_no_door",
+   "get_in",
+   "get_in_combat",
+   "get_in_jack",
+   "d_close_in",
+   "d_close_in_near",
+   "d_close_out",
+   "get_out",
+   "get_out_to_run",
+   "d_locked",
+   "d_force_entry",
+   "shuffle_seat",
+   "jump_out",
+   "dead_fall_out",
+   "through_windscreen",
+   "jack_base_perp",
+   "jack_base_victim",
+   "jack_dead_perp",
+   "jack_dead_victim",
+   "get_out_jacked",
+   "get_out_jacked_dead",
+   "jack_to_stand"
+  ],
+  "female_variant_note": "veh@std@ds@female@enter_exit and ps female: only 6 clips (d_open_out,d_close_out,d_close_out_no_door,get_out,get_in,d_open_out_no_door) - female entry uses reduced set, rest falls back to std",
+  "durations_web_only": {
+   "veh@truck@ds@enter_exit_19clips": {
+    "d_close_in": 1.2,
+    "d_close_out": 1.6,
+    "d_close_out_no_door": 1.1,
+    "d_force_entry": 5.7,
+    "d_locked": 1.7,
+    "d_open_out": 1.4,
+    "d_open_out_no_door": 0.6,
+    "dead_fall_out": 3.4,
+    "get_in": 1.9,
+    "get_out": 2.2,
+    "get_out_jacked": 2.0,
+    "jack_base_perp": 4.3,
+    "jack_base_victim": 2.8,
+    "jump_out": 3.8,
+    "shuffle_seat": 2.6,
+    "through_windscreen": 1.1
+   },
+   "source": "https://gta.mics.dev/animations/veh%40truck%40ds%40enter_exit/d_close_in via web search 2026-12-31, NOT held clone; std sedan durations not verified - use truck as timing scale only: open ~1.4s + get_in ~1.9s + close_in ~1.2s = ~4.5s full entry; exit get_out ~2.2s + close_out ~1.6s"
+  }
+ },
+ "anim_names_gta6": {
+  "source": {
+   "repo": "OpenVI-CE-Team/GTA6-StringsDatabase",
+   "head": "8ec34cfc71df772dc5436ec969787a5c115fc74f",
+   "path": "~/workspace/so-real-v68-decomp/repos/GTA6-StringsDatabase/GTA6/ArchiveItems/anim.txt",
+   "license": "custom all-rights-reserved - names reference only",
+   "held": true
+  },
+  "anim_names_total": 83224,
+  "gameplay_vehicles_car_total": 3982,
+  "car_phase_counts": {
+   "align": 480,
+   "enter": 390,
+   "exit": 1398,
+   "in_seat": 1409,
+   "interactions": 22,
+   "jack": 282,
+   "low_lod": 1
+  },
+  "taxonomy": "gameplay@vehicles@car@{align|enter|exit|in_seat|jack}@<layout:standard|low|...>@<variant:default|convertible|coupe>@<seat:front_left|front_right|rear_left|rear_right>@<state:normal|crouching|injured|action|skirt|buddy...>@<door|no_door|narrow_door|breakin|moving...>",
+  "standard_counts": {
+   "align": 74,
+   "enter": 37,
+   "exit": 188,
+   "in_seat": 197
+  },
+  "standard_enter_examples": [
+   "gameplay@vehicles@car@enter@standard@convertible@front_left@buddy@female_01",
+   "gameplay@vehicles@car@enter@standard@convertible@front_left@buddy@male_01",
+   "gameplay@vehicles@car@enter@standard@convertible@front_left@normal",
+   "gameplay@vehicles@car@enter@standard@convertible@front_right@buddy@female_01",
+   "gameplay@vehicles@car@enter@standard@convertible@front_right@buddy@male_01",
+   "gameplay@vehicles@car@enter@standard@convertible@front_right@normal",
+   "gameplay@vehicles@car@enter@standard@convertible@front_right@normal@offside_noroof",
+   "gameplay@vehicles@car@enter@standard@default@front_left@buddy@female_01",
+   "gameplay@vehicles@car@enter@standard@default@front_left@buddy@male_01",
+   "gameplay@vehicles@car@enter@standard@default@front_left@crouching",
+   "gameplay@vehicles@car@enter@standard@default@front_left@injured",
+   "gameplay@vehicles@car@enter@standard@default@front_left@normal",
+   "gameplay@vehicles@car@enter@standard@default@front_left@normal@moving",
+   "gameplay@vehicles@car@enter@standard@default@front_left@normal@narrow_door",
+   "gameplay@vehicles@car@enter@standard@default@front_left@normal@narrow_no_door",
+   "gameplay@vehicles@car@enter@standard@default@front_left@skirt",
+   "gameplay@vehicles@car@enter@standard@default@front_right@buddy@female_01",
+   "gameplay@vehicles@car@enter@standard@default@front_right@buddy@male_01",
+   "gameplay@vehicles@car@enter@standard@default@front_right@buddy_assist@female_01",
+   "gameplay@vehicles@car@enter@standard@default@front_right@buddy_assist@male_01"
+  ],
+  "standard_align_examples": [
+   "gameplay@vehicles@car@align@standard@convertible@front_left@normal@on_seat",
+   "gameplay@vehicles@car@align@standard@convertible@front_left@normal@on_seat@stand",
+   "gameplay@vehicles@car@align@standard@convertible@front_right@normal@on_seat",
+   "gameplay@vehicles@car@align@standard@convertible@front_right@normal@on_seat@stand",
+   "gameplay@vehicles@car@align@standard@default@front_left@action@door",
+   "gameplay@vehicles@car@align@standard@default@front_left@action@door@stand",
+   "gameplay@vehicles@car@align@standard@default@front_left@action@no_door",
+   "gameplay@vehicles@car@align@standard@default@front_left@action@no_door@stand",
+   "gameplay@vehicles@car@align@standard@default@front_left@crouching@door",
+   "gameplay@vehicles@car@align@standard@default@front_left@crouching@no_door",
+   "gameplay@vehicles@car@align@standard@default@front_left@injured@door",
+   "gameplay@vehicles@car@align@standard@default@front_left@injured@door@stand",
+   "gameplay@vehicles@car@align@standard@default@front_left@injured@no_door",
+   "gameplay@vehicles@car@align@standard@default@front_left@injured@no_door@stand",
+   "gameplay@vehicles@car@align@standard@default@front_left@normal@breakin"
+  ],
+  "note": "GTA6 has NO veh@std@ds@enter_exit naming (only 3 enter_exit strings, all scripted fence scenes); entry is align->enter->in_seat, exit separate; skirt/buddy/crouching/injured variants exist for standard front seats"
+ },
+ "bones_gta5": {
+  "source": {
+   "repo": "DurtyFree/gta-v-data-dumps",
+   "head": "b65684e00f689fdec405c5f1055322c802d3c895",
+   "path": "vehicles.json Bones[]",
+   "held": true,
+   "note": "bone presence counts across 921 vehicles; transforms NOT in dump"
+  },
+  "anchors": [
+   {
+    "bone": "chassis",
+    "bone_id": 0,
+    "vehicles_with_bone_of_921": 916
+   },
+   {
+    "bone": "chassis_dummy",
+    "bone_id": 39433,
+    "vehicles_with_bone_of_921": 916
+   },
+   {
+    "bone": "bodyshell",
+    "bone_id": 60113,
+    "vehicles_with_bone_of_921": 905
+   },
+   {
+    "bone": "seat_dside_f",
+    "bone_id": 20012,
+    "vehicles_with_bone_of_921": 813
+   },
+   {
+    "bone": "steeringwheel",
+    "bone_id": 20285,
+    "vehicles_with_bone_of_921": 779
+   },
+   {
+    "bone": "seat_pside_f",
+    "bone_id": 59562,
+    "vehicles_with_bone_of_921": 766
+   },
+   {
+    "bone": "door_dside_f",
+    "bone_id": 60963,
+    "vehicles_with_bone_of_921": 752
+   },
+   {
+    "bone": "chassis_lowlod",
+    "bone_id": 37313,
+    "vehicles_with_bone_of_921": 732
+   },
+   {
+    "bone": "door_pside_f",
+    "bone_id": 35346,
+    "vehicles_with_bone_of_921": 719
+   },
+   {
+    "bone": "handle_dside_f",
+    "bone_id": 49152,
+    "vehicles_with_bone_of_921": 717
+   },
+   {
+    "bone": "handle_pside_f",
+    "bone_id": 23407,
+    "vehicles_with_bone_of_921": 696
+   },
+   {
+    "bone": "bonnet",
+    "bone_id": 42990,
+    "vehicles_with_bone_of_921": 575
+   },
+   {
+    "bone": "boot",
+    "bone_id": 31608,
+    "vehicles_with_bone_of_921": 504
+   },
+   {
+    "bone": "seat_dside_r",
+    "bone_id": 20120,
+    "vehicles_with_bone_of_921": 331
+   },
+   {
+    "bone": "seat_pside_r",
+    "bone_id": 59446,
+    "vehicles_with_bone_of_921": 321
+   },
+   {
+    "bone": "door_dside_r",
+    "bone_id": 61071,
+    "vehicles_with_bone_of_921": 275
+   },
+   {
+    "bone": "door_pside_r",
+    "bone_id": 35230,
+    "vehicles_with_bone_of_921": 266
+   },
+   {
+    "bone": "handle_dside_r",
+    "bone_id": 49132,
+    "vehicles_with_bone_of_921": 249
+   },
+   {
+    "bone": "handle_pside_r",
+    "bone_id": 23419,
+    "vehicles_with_bone_of_921": 243
+   },
+   {
+    "bone": "seat_f",
+    "bone_id": 23191,
+    "vehicles_with_bone_of_921": 70
+   },
+   {
+    "bone": "seat_dside_r1",
+    "bone_id": 35183,
+    "vehicles_with_bone_of_921": 62
+   },
+   {
+    "bone": "seat_pside_r1",
+    "bone_id": 33327,
+    "vehicles_with_bone_of_921": 60
+   },
+   {
+    "bone": "seat_dside_r2",
+    "bone_id": 35184,
+    "vehicles_with_bone_of_921": 50
+   },
+   {
+    "bone": "seat_pside_r2",
+    "bone_id": 33328,
+    "vehicles_with_bone_of_921": 46
+   },
+   {
+    "bone": "gear_door_fr",
+    "bone_id": 59298,
+    "vehicles_with_bone_of_921": 38
+   },
+   {
+    "bone": "seat_r",
+    "bone_id": 23203,
+    "vehicles_with_bone_of_921": 37
+   },
+   {
+    "bone": "gear_door_fl",
+    "bone_id": 59324,
+    "vehicles_with_bone_of_921": 36
+   },
+   {
+    "bone": "gear_door_rl1",
+    "bone_id": 994,
+    "vehicles_with_bone_of_921": 35
+   },
+   {
+    "bone": "seat_pside_r3",
+    "bone_id": 33329,
+    "vehicles_with_bone_of_921": 28
+   },
+   {
+    "bone": "seat_dside_r3",
+    "bone_id": 35185,
+    "vehicles_with_bone_of_921": 28
+   },
+   {
+    "bone": "gear_door_rr1",
+    "bone_id": 834,
+    "vehicles_with_bone_of_921": 28
+   },
+   {
+    "bone": "chassis_lo_lod",
+    "bone_id": 4914,
+    "vehicles_with_bone_of_921": 25
+   },
+   {
+    "bone": "gear_door_rr2",
+    "bone_id": 835,
+    "vehicles_with_bone_of_921": 21
+   },
+   {
+    "bone": "door_hatch_l",
+    "bone_id": 15733,
+    "vehicles_with_bone_of_921": 17
+   },
+   {
+    "bone": "door_hatch_r",
+    "bone_id": 15835,
+    "vehicles_with_bone_of_921": 17
+   },
+   {
+    "bone": "gear_door_rl2",
+    "bone_id": 995,
+    "vehicles_with_bone_of_921": 14
+   },
+   {
+    "bone": "seat_dside_r4",
+    "bone_id": 35186,
+    "vehicles_with_bone_of_921": 11
+   },
+   {
+    "bone": "pedal_r",
+    "bone_id": 3249,
+    "vehicles_with_bone_of_921": 10
+   },
+   {
+    "bone": "pedal_l",
+    "bone_id": 3339,
+    "vehicles_with_bone_of_921": 10
+   },
+   {
+    "bone": "seat_pside_r4",
+    "bone_id": 33330,
+    "vehicles_with_bone_of_921": 5
+   }
+  ],
+  "stanier_reference": {
+   "layout": "LAYOUT_STANDARD",
+   "seats": 4,
+   "dimensions_min": {
+    "X": -1.0152544,
+    "Y": -2.923123,
+    "Z": -0.614093
+   },
+   "dimensions_max": {
+    "X": 1.0052553,
+    "Y": 2.523164,
+    "Z": 0.84814924
+   },
+   "size_xyz_m": [
+    2.0205,
+    5.4463,
+    1.4622
+   ],
+   "bounding_center": {
+    "X": 0.0,
+    "Y": -0.193295,
+    "Z": 0.186831
+   },
+   "bounding_sphere_radius": 2.930333,
+   "relevant_bones": [
+    {
+     "index": 0,
+     "name": "chassis",
+     "id": 0
+    },
+    {
+     "index": 1,
+     "name": "door_dside_f",
+     "id": 60963
+    },
+    {
+     "index": 3,
+     "name": "doorlight_lf",
+     "id": 11965
+    },
+    {
+     "index": 4,
+     "name": "door_dside_r",
+     "id": 61071
+    },
+    {
+     "index": 6,
+     "name": "doorlight_lr",
+     "id": 11977
+    },
+    {
+     "index": 11,
+     "name": "door_pside_f",
+     "id": 35346
+    },
+    {
+     "index": 13,
+     "name": "doorlight_rf",
+     "id": 11549
+    },
+    {
+     "index": 14,
+     "name": "door_pside_r",
+     "id": 35230
+    },
+    {
+     "index": 16,
+     "name": "doorlight_rr",
+     "id": 11561
+    },
+    {
+     "index": 19,
+     "name": "boot",
+     "id": 31608
+    },
+    {
+     "index": 26,
+     "name": "bonnet",
+     "id": 42990
+    },
+    {
+     "index": 29,
+     "name": "seat_dside_f",
+     "id": 20012
+    },
+    {
+     "index": 30,
+     "name": "seat_pside_f",
+     "id": 59562
+    },
+    {
+     "index": 31,
+     "name": "seat_dside_r",
+     "id": 20120
+    },
+    {
+     "index": 32,
+     "name": "seat_pside_r",
+     "id": 59446
+    },
+    {
+     "index": 58,
+     "name": "chassis_lowlod",
+     "id": 37313
+    },
+    {
+     "index": 66,
+     "name": "steeringwheel",
+     "id": 20285
+    },
+    {
+     "index": 69,
+     "name": "chassis_dummy",
+     "id": 39433
+    }
+   ]
+  },
+  "layout_counts_top": [
+   [
+    "LAYOUT_STANDARD",
+    84
+   ],
+   [
+    "LAYOUT_LOW",
+    67
+   ],
+   [
+    "LAYOUT_LOW_RESTRICTED",
+    47
+   ],
+   [
+    "LAYOUT_TRUCK",
+    33
+   ],
+   [
+    "LAYOUT_STD_EXITFIXUP",
+    25
+   ],
+   [
+    "LAYOUT_VAN",
+    20
+   ],
+   [
+    "LAYOUT_BIKE_SPORT",
+    18
+   ],
+   [
+    "LAYOUT_STD_HIGHWINDOW",
+    16
+   ],
+   [
+    "LAYOUT_BIKE_FREEWAY",
+    14
+   ],
+   [
+    "LAYOUT_RANGER",
+    14
+   ],
+   [
+    "LAYOUT_TRAIN",
+    10
+   ],
+   [
+    "LAYOUT_4X4",
+    10
+   ],
+   [
+    "LAYOUT_STD_ARENA_1HONLY",
+    9
+   ],
+   [
+    "LAYOUT_VAN_MULE",
+    7
+   ],
+   [
+    "LAYOUT_BIKE_DIRT",
+    6
+   ]
+  ]
+ },
+ "vehicle_layout_schema": {
+  "held": "CodeWalker VehicleLayoutsFile.cs is only an Xml stub (888 bytes) - stock vehiclelayouts.meta NOT held",
+  "web_guide_stock_standard": {
+   "layout": "LAYOUT_STANDARD",
+   "seats": [
+    [
+     "SEAT_STANDARD_FRONT_LEFT",
+     "SEAT_ANIM_STANDARD_FRONT_LEFT"
+    ],
+    [
+     "SEAT_STANDARD_FRONT_RIGHT",
+     "SEAT_ANIM_STANDARD_FRONT_RIGHT"
+    ]
+   ],
+   "entry_points": [
+    [
+     "ENTRY_POINT_STANDARD_FRONT_LEFT",
+     "ENTRY_POINT_ANIM_STANDARD_FRONT_LEFT"
+    ],
+    [
+     "ENTRY_POINT_STANDARD_FRONT_RIGHT",
+     "ENTRY_POINT_ANIM_STANDARD_FRONT_RIGHT"
+    ]
+   ],
+   "layout_flags": "StreamAnims UseDoorOscillation UseLeanSteerAnims UseSteeringWheelIk",
+   "anim_rate_set": "STD_LOW_ANIM_RATE_SET",
+   "hands_up_clipset": "busted_vehicle_std",
+   "steering_wheel_offset": [
+    0.0,
+    0.35,
+    0.32
+   ],
+   "seat_standard_front_left": {
+    "SeatBoneName": "seat_dside_f",
+    "ShuffleLink": "SEAT_STANDARD_FRONT_RIGHT",
+    "RearSeatLink": "SEAT_STANDARD_REAR_LEFT",
+    "DefaultCarTask": "TASK_DRIVE_WANDER",
+    "SeatFlags": "IsFrontSeat",
+    "HairScale": -0.275
+   },
+   "entry_point_standard_front_left": {
+    "DoorBoneName": "door_dside_f",
+    "DoorHandleBoneName": "handle_dside_f",
+    "WindowId": "FRONT_LEFT",
+    "VehicleSide": "SIDE_LEFT",
+    "AccessableSeats": [
+     "SEAT_STANDARD_FRONT_LEFT"
+    ],
+    "VehicleExtraPointsInfo": "EXTRA_VEHICLE_POINTS_STD_LEFT",
+    "Flags": "BlockJackReactionUntilJackerIsReady"
+   },
+   "source": "https://nilo3d.com/guides/vehiclelayouts-meta-explained/ web 2026-12-31, not held clone"
+  },
+  "ik_targets_web_illustrative": [
+   {
+    "target": "BONETAG_L_HAND",
+    "world_bone": "steeringwheel",
+    "ik_type": "IK_STEERING_WHEEL_LEFT"
+   },
+   {
+    "target": "BONETAG_R_HAND",
+    "world_bone": "steeringwheel",
+    "ik_type": "IK_STEERING_WHEEL_RIGHT"
+   },
+   {
+    "target": "BONETAG_R_FOOT",
+    "world_bone": "pedal_gas",
+    "ik_type": "IK_PEDAL_GAS"
+   },
+   {
+    "target": "BONETAG_L_FOOT",
+    "world_bone": "seat_dside_f",
+    "ik_type": "IK_FOOT_REST"
+   }
+  ],
+  "ik_note": "IKSettings XML above is a custom-layout example from https://fivemcar.net/blog/fivem-vehiclelayouts-meta-guide (web), NOT verified stock; stock LAYOUT_STANDARD flag UseSteeringWheelIk + SteeringWheelOffset (0,0.35,0.32) is the credible held-adjacent parameter. pedal_gas bone: NOT in GTA5 vehicles.json bone counts (only pedal_l/pedal_r on 10 vehicles) - treat pedal_gas as guide invention/unverified.",
+  "set_ik_target_native": "PED::SET_IK_TARGET(ped, ikIndex, entityLookAt, boneLookAt, offsetX/Y/Z, p7, blendInDuration, blendOutDuration) GTA5 0xC32779C16FCEECD9 held; GTA6 0x903113263CD8863E guess"
+ },
+ "collision_bounds": {
+  "gta5_bound_types": {
+   "0": "Sphere",
+   "1": "Capsule",
+   "3": "Box",
+   "4": "Geometry",
+   "8": "GeometryBVH",
+   "10": "Composite",
+   "12": "Disc",
+   "13": "Cylinder",
+   "15": "Cloth",
+   "source": "held CodeWalker Bounds.cs:101-113, head 485d56bec00262ed7fa472261cce7bbc6202b96e, ~/workspace/so-real-ground-v62/tools/codewalker/CodeWalker.Core/GameFiles/Resources/Bounds.cs"
+  },
+  "gta6_bound_types": {
+   "0": "sphere radius=+0x14",
+   "1": "capsule axis Y radius=margin(+0x2C) length from box",
+   "2": "tapered capsule axis Y +0x70 radius1,radius2,length",
+   "3": "box half extents from box",
+   "4": "geometry convex hulls",
+   "5": "BVH geometry (GTA5 8)",
+   "6": "composite (GTA5 10)",
+   "9": "cylinder axis Y (GTA5 13)",
+   "13": "box as 8 corners",
+   "14": "cylinder variant radius x/z,length,end scales",
+   "source": "held gta6-reverse-engineering docs/bounds_format.md head 3512ba99dcf9e6929a14ba02bf9b637fb635d096 GPL-3.0"
+  },
+  "capsule_parameterisation": "BoundCapsule: radius = Margin, capsule segment endpoints = SphereCenter +/- (0, SphereRadius-Margin, 0) axis Y in bound local space (held CodeWalker Bounds.cs:630-634); ragekit: capsule half height field at +0x70 phBoundCapsule::m_CapsuleHalfHeight, default margin 0.04 (held ragekit bounds.h:103,113 head 9d4110ef0fce900787aaeccb52b67fa5402ff41b MIT)",
+  "composite": "vehicle collision = composite bound (GTA5 type10/GTA6 type6) of child primitives/geometry per fragment part (door/bonnet/boot/wheels separate children with own transforms + type/include flags; GTA6 child flags 16B u64 type+u64 include, GTA5 two u32) - held bounds_format.md",
+  "polygon_primitives": "inside geometry bounds: triangle0/sphere1/capsule2 (v0,v1,radius)/box3/cylinder4 (held GTA6-Asset-Info 13-collision.md head 9f5bd4e01aa020ba0baf5f3372ad69b90a6e5107 GPL-3.0)",
+  "ped_capsule_values": "NOT HELD. No engine radius/height in any held clone. Web mod approximation only: GTA6 VI-Katana analytic pass used vertical capsule z+0.10..z+1.65 radius 0.32m (author-chosen, https://github.com/5TXdYWK/VI-Katana via web search) - label authored approximation, never GTA exact. Scene lane should derive capsule from So Real model height: radius ~0.30-0.32, segment from ~0.10 above sole to head-0.10, and gate zero penetration vs door/seat anchors.",
+  "vehicle_bounds_values": "per-vehicle DimensionsMin/Max/BoundingCenter/BoundingSphereRadius held for 921 GTA5 vehicles (vehicles.json); actual collision composite children/transforms NOT held (needs .yft from readable install, 0 held)"
+ },
+ "scene_lane_recipe": [
+  "Anchors: door_dside_f hinge + handle_dside_f reach target + seat_dside_f sit target + steeringwheel hand IK; mirror pside; rear door_dside_r/seat_dside_r. Door index order 0 dside_f,1 dside_r,2 pside_f,3 pside_r.",
+  "Phases (GTA6 taxonomy): align (walk to entry point beside door, facing door/seat) -> d_open_out (door ratio 0->1, ~1.4s truck scale) -> enter/get_in (~1.9s, root moves entry->seat, duck) -> d_close_in (~1.2s, door 1->0 from inside) -> in_seat base + steering IK. Exit reverse: d_open_out -> get_out (~2.2s) -> d_close_out (~1.6s) -> walk away. Female variant clips exist (GTA5 6-clip female set; GTA6 skirt/buddy variants).",
+  "Door swing: animate ratio 0..1 only; full-open degrees not held - author from car geometry (typical sedan front door ~60-70deg visual) and label authored, never GTA exact. UseDoorOscillation flag: door overshoots/oscillates slightly on open/close in stock layout.",
+  "Collision during entry: ped capsule (authored r~0.32, z 0.10..1.65 rel sole) must clear door aperture/sill/roof rail; vehicle composite bound children for door panel move with hinge - door panel bound sweeps arc, ped stands outside sweep until ratio high, then steps in. Gate: capsule vs door panel/roof/sill zero penetration every frame.",
+  "Seat target: pelvis at seat bone, feet: R foot pedal area, L foot footrest, hands steeringwheel rim via IK (SteeringWheelOffset 0,0.35,0.32 from seat/layout origin as starting offset, verify against So Real car interior).",
+  "Speeds: walk-in speed 1.0, run 2.0 (task speed parameter); timeout -1/20000ms story-typical GTA6, 8000-18000ms mod-typical."
+ ],
+ "sources_web_not_held": [
+  "https://docs.gtafactory.com/guides/vehicles/ GTA6 seat/door/flags/lock/thresholds",
+  "https://nilo3d.com/guides/vehiclelayouts-meta-explained/ stock LAYOUT_STANDARD fields",
+  "https://fivemcar.net/blog/fivem-vehiclelayouts-meta-guide IKSettings example (door table contradicts held enum - flagged)",
+  "https://gta.mics.dev/animations/veh%40truck%40ds%40enter_exit/d_close_in truck clip durations",
+  "https://github.com/5TXdYWK/VI-Katana ped capsule approximation z+0.10..1.65 r0.32",
+  "https://github.com/DurtyFree/gta-v-data-dumps (now sparse-cloned held, see new_pull)"
+ ],
+ "addendum_2026_12_31": {
+  "correction": "GTA6 ped capsule values ARE held exact (main report said not held); background scan proc_61a06799f068",
+  "ped_capsules_gta6_held": {
+   "source_repo": "DurtyFree/gta-vi-data-dumps (held v65)",
+   "head": "0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b",
+   "license": "none at root; names/parameters reference only",
+   "game_build": "1.0.2.1 per README",
+   "file": "~/workspace/so-real-v65-gta6-mods/repos/gta-vi-data-dumps/pedCapsules.json",
+   "records": 108,
+   "human": {
+    "names": [
+     "standard_male",
+     "standard_female",
+     "standard_player_male",
+     "standard_player_female"
+    ],
+    "standard_male_hexhash": "0x6EE4E672",
+    "Radius": 0.25,
+    "RadiusRunning": 0.25,
+    "RadiusCrouched": 0.45,
+    "RadiusInCover": 0.15,
+    "RadiusCrouchedinCover": 0.2,
+    "RadiusMobilePhone": 0.54,
+    "RadiusFPSHeadBlocker": 0.125,
+    "RadiusWeaponBlocked": 0.5,
+    "RadiusSwimming": 0,
+    "RadiusSliding": 0.35,
+    "RadiusSlidingInto": 0.5,
+    "HeadHeight_male": 0.82,
+    "HeadHeight_female": 0.74,
+    "KneeHeight": 0.2,
+    "CapsuleZOffset": -0.75,
+    "GroundToRootOffset": 1.0,
+    "ProbeRadius": 0.1,
+    "GroundOffsetExtend": 0.3,
+    "ForwardBlockerMaxExtension": 0.35,
+    "Mass_male_player_kg": 97,
+    "Mass_standard_female_kg": 77.69,
+    "segment_reading": "root 1.0m above ground; segment z 0.25..1.82 male / 0.25..1.74 female, r=0.25; replaces authored r0.32 approximation"
+   }
+  },
+  "anim_corroboration": {
+   "file": "gta-vi-data-dumps/animDicts.json",
+   "car_align": 480,
+   "car_enter": 390,
+   "car_exit": 1398,
+   "matches": "GTA6-StringsDatabase counts exactly"
+  },
+  "vehicles_gta6": {
+   "file": "gta-vi-data-dumps/vehicles.json",
+   "count": 327,
+   "bones": "none held; Layout names only e.g. layout_car_sports x26"
+  },
+  "door_tunings": "map/prop doors only, no vehicle door angle",
+  "gta5_native_missed": {
+   "name": "SET_PED_CAPSULE",
+   "hash": "0x364DF566EC833DE2",
+   "jhash": "0xB153E1B9",
+   "signature": "void SET_PED_CAPSULE(Ped ped, float value)",
+   "note": "overrides capsule radius current tick, call every tick, 0.001 warps through some objects; held alloc8or natives.json + citizenfx PED/SetPedCapsule.md"
+  },
+  "still_not_held": [
+   "door full-open degrees",
+   "seat/door bone transforms",
+   ".yft/.zft fragments",
+   "stock vehiclelayouts.meta",
+   "GTA6 clip durations/root motion",
+   "per-layout IK offsets beyond SteeringWheelOffset default"
+  ]
+ }
+}

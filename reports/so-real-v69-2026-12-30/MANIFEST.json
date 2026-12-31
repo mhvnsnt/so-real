@@ -1,0 +1,19 @@
+{
+ "REPORT.md": "cfb7ef3ae81ae78b3938b0cbd7348b9b4fbfe802348fb4da2e075b308e974c92",
+ "SCENE_REPORT.md": "1fb52e9b3d0e1c3cab10f0a8bfb5e4271d46d4ce9c278fbb939c23a4c7cc6295",
+ "SOURCE_VEHICLE_ENTRY.md": "4cd1d8d6539577a8c73f2ef35a0e6075dcea0da3b658eb99f7c0dfa8beb7eef8",
+ "vehicle_entry_sources.json": "37f579605bd8e449cef63e5004ddcc4c6e167af96a75e71a688adcf8de7de5db",
+ "collision_v68_diag.json": "a773acb748ed1209873260737b80e4c00e5ad2a393363c00c1b73d9b932d7135",
+ "collision_v69_keyframes.json": "dbf2e214b2efae90bf6ec45168480f7d310561a78af9b3888438fe71c29e9f25",
+ "collision_v69_check.json": "dbf2e214b2efae90bf6ec45168480f7d310561a78af9b3888438fe71c29e9f25",
+ "collision_v69_dense_final.json": "f21d0a3d5b59e00532558ac393bdfb7a16bf37334a1bf9294d16a2980f8084b5",
+ "scene_v69.py": "e7a2a18fe798dafea845240e3b341bf2d2480e30d9dff65f9ac8d0acf49b85b7",
+ "render69.sh": "22ab194f2fc62e15a1e5c1bcbf470750b350f90866f959177e17570ca4566a6d",
+ "so-real-v69-entry60.mp4": "e590b326c1db77cf6c7f0ccb0947e70921c053de7bb62fcfc8497ba3f5f1b518",
+ "contact-sheet.jpg": "437ef475bc828e25f896d893055ab323bcd0ed0034261148864eaef9de276fc1",
+ "still-seated-wide.png": "9d3ea9df16b5008d70b370d5b62c62de4c48b5733ce8b574b8c3c210c9af5b6f",
+ "zoom-door.png": "73ed9a9b30cfa6f968dc7e3bf4098b0a440e581147171bfd51c77b95c670aa4a",
+ "zoom-seat.png": "0f74063b9d119100373a4959c975b4ed9fd77b942266ed8cbfcbbf5471aefe3a",
+ "zoom-hands-head.png": "57b1f2a03bbefe8fdabd7d8f7659321b7d73ca8792896b303d958b9171f44764",
+ "zoom-feet.png": "ff684729c324d7b32ec634ebecdac747f41f6e9cffdfa1ee0b36799b5807229a"
+}
