@@ -1,0 +1,13 @@
+held_count_matches PASS
+all_held_dirs_exist PASS
+all_held_head_40hex PASS
+sparkiv_total PASS
+covllld_6820 PASS
+decomp_18_scripts PASS
+prog5_94934 PASS
+action_names_present PASS
+format_areas PASS
+report_signed PASS
+no_decompiled_code_in_report PASS
+excluded_native_db_absent PASS
+held 31 mb 1262.4

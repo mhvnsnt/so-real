@@ -1,0 +1,16 @@
+file scene_v68.py 222198
+file render68.sh 1993
+file patch68.py 18593
+file REPORT.md 4345
+file still-v68-interior.png 1572298
+file still-v68-drive.png 1407927
+file still-v68-front.png 1685053
+file interiors_living_clothing.json 434911
+still-v68-interior.png 1280 720
+still-v68-drive.png 1280 720
+still-v68-front.png 1280 720
+render68-cafe.log gates ok
+render68-drive.log gates ok
+render68-front.log gates ok
+interiors json keys 14
+VALIDATE PASS

@@ -1,0 +1,1259 @@
+{
+  "generated": "2026-12-30 America/Chicago",
+  "signed": "Muse Fringe",
+  "lane": "So Real v68 lane A decomp pull",
+  "method": "shallow clone depth1 single-branch, never executed/built/run, text/JSON parse only with own python; decompiled code NOT copied; parent lands, clones stay local",
+  "held_count": 31,
+  "total_size_mb": 1262.4,
+  "repos": [
+    {
+      "name": "GTA6-Decompiled-Scripts",
+      "url": "https://github.com/Kieron-Austin/GTA6-Decompiled-Scripts",
+      "status": "cloned",
+      "category": "decompiled scripts (PS5)",
+      "what": "18 PS5 scripts decompiled to C-ish, new VM research; Rockstar copyright, no licence",
+      "wires_into_so_real": "VM/native-call behaviour reference only (counts/names); NO code copied into So Real",
+      "head": "65fc5aa9a23cd75c3e4c6b5c67b35124573bac13",
+      "size_bytes": 145439308,
+      "size_mb": 138.7,
+      "files_excl_git": 19,
+      "license": "no LICENSE file at root (do not reuse code without permission)",
+      "local_path": "repos/GTA6-Decompiled-Scripts",
+      "top_extensions": [
+        [
+          ".c",
+          18
+        ],
+        [
+          ".md",
+          1
+        ]
+      ],
+      "docs_md": 1
+    },
+    {
+      "name": "gta-6-decompile",
+      "url": "https://github.com/q8j-dev/gta-6-decompile",
+      "status": "catalogued_then_removed_over_300mb",
+      "category": "matching decomp (Xbox exe)",
+      "what": "Matching decompilation of Xbox executable, fast-decomp, PROGRESS.md",
+      "wires_into_so_real": "Engine subsystem structure reference; no code copied"
+    },
+    {
+      "name": "gta6-reverse-engineering",
+      "url": "https://github.com/Puyodead1/gta6-reverse-engineering",
+      "status": "cloned",
+      "category": "RPF9/format research",
+      "what": "RPF9 archive/resource/metadata/texture/model/anim/audio/script format notes, hash lists, python decoders incl zscript disassembler, bounds/navmesh/hair tools",
+      "wires_into_so_real": "Format specs for anim/bounds/navmesh/hair/script wiring; own-copy extraction route",
+      "head": "3512ba99dcf9e6929a14ba02bf9b637fb635d096",
+      "size_bytes": 146593649,
+      "size_mb": 139.8,
+      "files_excl_git": 84,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/gta6-reverse-engineering",
+      "top_extensions": [
+        [
+          ".py",
+          49
+        ],
+        [
+          ".md",
+          18
+        ],
+        [
+          ".txt",
+          5
+        ],
+        [
+          ".tsv",
+          4
+        ],
+        [
+          "(none)",
+          3
+        ],
+        [
+          ".gz",
+          2
+        ]
+      ],
+      "docs_md": 18
+    },
+    {
+      "name": "gta6-nativedb",
+      "url": "https://github.com/Covllld/gta6-nativedb",
+      "status": "cloned",
+      "category": "natives dump",
+      "what": "6,820 Xbox 1.0.2.1 native hashes/thunk+impl RVAs/arg hints JSON+hpp, unnamed",
+      "wires_into_so_real": "Native ABI/counts/arg-shape wiring; names come from SparkIV/hash-db",
+      "head": "04c0ee7ec5c04f0a4dcf78ee989322bd08a452f9",
+      "size_bytes": 5572280,
+      "size_mb": 5.3,
+      "files_excl_git": 4,
+      "license": "no LICENSE file at root (do not reuse code without permission)",
+      "local_path": "repos/gta6-nativedb",
+      "top_extensions": [
+        [
+          ".md",
+          1
+        ],
+        [
+          ".json",
+          1
+        ],
+        [
+          ".hpp",
+          1
+        ],
+        [
+          ".txt",
+          1
+        ]
+      ],
+      "docs_md": 1
+    },
+    {
+      "name": "SparkIV",
+      "url": "https://github.com/reditec/SparkIV",
+      "status": "cloned",
+      "category": "file viewer + script decompiler",
+      "what": "RPF9 browser, .zscript/.pscript decompiler (745 story scripts), shader .fxdb list/export, native+script name data",
+      "wires_into_so_real": "Native names/categories + decompiler/VM facts + shader-db route; GPL code not copied",
+      "head": "3fed303633f9daab31a381cc20557f0a1636d7d8",
+      "size_bytes": 64095852,
+      "size_mb": 61.1,
+      "files_excl_git": 561,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/SparkIV",
+      "top_extensions": [
+        [
+          ".cs",
+          432
+        ],
+        [
+          ".txt",
+          38
+        ],
+        [
+          ".md",
+          32
+        ],
+        [
+          ".xaml",
+          20
+        ],
+        [
+          ".tsv",
+          8
+        ],
+        [
+          ".csproj",
+          5
+        ]
+      ],
+      "docs_md": 32
+    },
+    {
+      "name": "gta6-natives-openrage",
+      "url": "https://github.com/openRAGE-org/gta6-natives",
+      "status": "cloned",
+      "category": "natives db (script-scanned)",
+      "what": "Per-native address/args/returns/call counts from scripts, opcodes.json; names mostly null in this snapshot",
+      "wires_into_so_real": "Call-frequency/arg-shape/opcode wiring",
+      "head": "1dbb94f3017eab03ec659878f9919cd479289e15",
+      "size_bytes": 7352544,
+      "size_mb": 7.0,
+      "files_excl_git": 6762,
+      "license": "no LICENSE file at root (do not reuse code without permission)",
+      "local_path": "repos/gta6-natives-openrage",
+      "top_extensions": [
+        [
+          ".json",
+          6745
+        ],
+        [
+          ".py",
+          6
+        ],
+        [
+          ".md",
+          2
+        ],
+        [
+          ".txt",
+          2
+        ],
+        [
+          "(none)",
+          1
+        ],
+        [
+          ".toml",
+          1
+        ]
+      ],
+      "docs_md": 2
+    },
+    {
+      "name": "PercyStar",
+      "url": "https://github.com/rpatty-dev/PercyStar",
+      "status": "cloned",
+      "category": "RPF9 explorer",
+      "what": "Rust explorer: meshlet viewer, PSIN XML, shader effect browser, streaming world, terrain/SLOD GLB assembler",
+      "wires_into_so_real": "World streaming/shader-effect/placement reference",
+      "head": "27e8eac9857a58a4e27cda4b103b4425a2976bf2",
+      "size_bytes": 37378654,
+      "size_mb": 35.6,
+      "files_excl_git": 91,
+      "license": "custom/other (LICENSE: PercyStar Non-Commercial Attribution & Copyleft License (v1.2))",
+      "local_path": "repos/PercyStar",
+      "top_extensions": [
+        [
+          ".rs",
+          43
+        ],
+        [
+          ".md",
+          10
+        ],
+        [
+          ".html",
+          6
+        ],
+        [
+          ".png",
+          5
+        ],
+        [
+          ".mp4",
+          4
+        ],
+        [
+          ".json",
+          4
+        ]
+      ],
+      "docs_md": 10
+    },
+    {
+      "name": "Percy6Stars",
+      "url": "https://github.com/Ahmet-Dedeler/Percy6Stars",
+      "status": "cloned",
+      "category": "RPF9 explorer fork",
+      "what": "PercyStar fork + mac/linux, BK2/AWC, model browsing, ttp f gallery",
+      "wires_into_so_real": "Same as PercyStar, cross-platform",
+      "head": "50f334c4d0eb587448a0f08b59459d133f834bff",
+      "size_bytes": 36411092,
+      "size_mb": 34.7,
+      "files_excl_git": 95,
+      "license": "custom/other (LICENSE: PercyStar Non-Commercial Attribution & Copyleft License (v1.2))",
+      "local_path": "repos/Percy6Stars",
+      "top_extensions": [
+        [
+          ".rs",
+          55
+        ],
+        [
+          ".md",
+          10
+        ],
+        [
+          "(none)",
+          4
+        ],
+        [
+          ".sh",
+          4
+        ],
+        [
+          ".yml",
+          3
+        ],
+        [
+          ".webp",
+          3
+        ]
+      ],
+      "docs_md": 10
+    },
+    {
+      "name": "rpf9-explorer",
+      "url": "https://github.com/breadbbbb/rpf9-explorer",
+      "status": "cloned",
+      "category": "RPF9 explorer",
+      "what": "C# archive browser, model/vehicle/texture/audio/video preview+export, BCPack BC1/3/4/5",
+      "wires_into_so_real": "Asset preview/export route",
+      "head": "cab9bb6ebe6d46fec6ac90ee5004bdd8cfd9e31a",
+      "size_bytes": 4278860,
+      "size_mb": 4.1,
+      "files_excl_git": 132,
+      "license": "no LICENSE file at root (do not reuse code without permission)",
+      "local_path": "repos/rpf9-explorer",
+      "top_extensions": [
+        [
+          ".cs",
+          99
+        ],
+        [
+          ".png",
+          6
+        ],
+        [
+          ".csproj",
+          5
+        ],
+        [
+          ".ps1",
+          4
+        ],
+        [
+          ".md",
+          3
+        ],
+        [
+          ".xaml",
+          3
+        ]
+      ],
+      "docs_md": 3
+    },
+    {
+      "name": "openRAGE-TwoPlay",
+      "url": "https://github.com/Two-Play/openRAGE",
+      "status": "cloned",
+      "category": "OpenIV successor / explorer",
+      "what": "GTA VI read-only: nested RPF9, streamed 3D map, script decompiler, model/collision/navmesh/anim previews, cloth+hair physics preview in local branch notes",
+      "wires_into_so_real": "Collision/navmesh/cloth/hair/anim preview + script decompiler reference",
+      "head": "2a58002b4715642baaeff29b46875dd3c86149d1",
+      "size_bytes": 29196572,
+      "size_mb": 27.8,
+      "files_excl_git": 1657,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/openRAGE-TwoPlay",
+      "top_extensions": [
+        [
+          ".rs",
+          1292
+        ],
+        [
+          ".svg",
+          184
+        ],
+        [
+          ".slint",
+          42
+        ],
+        [
+          ".md",
+          33
+        ],
+        [
+          ".toml",
+          25
+        ],
+        [
+          "(none)",
+          19
+        ]
+      ],
+      "docs_md": 33
+    },
+    {
+      "name": "openrage-ragetools",
+      "url": "https://github.com/ragetools/openrage",
+      "status": "cloned",
+      "category": "explorer/editor",
+      "what": "Browse/edit models/animations/effects/maps/sounds in 3D viewport, save without touching game files",
+      "wires_into_so_real": "Asset editing/viewport reference (unrelated to Two-Play)",
+      "head": "5f5c0d5dd4e38c6938434a289377b9694ededafc",
+      "size_bytes": 145508453,
+      "size_mb": 138.8,
+      "files_excl_git": 4424,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/openrage-ragetools",
+      "top_extensions": [
+        [
+          ".rs",
+          4071
+        ],
+        [
+          ".md",
+          99
+        ],
+        [
+          ".h",
+          57
+        ],
+        [
+          ".toml",
+          47
+        ],
+        [
+          ".cpp",
+          44
+        ],
+        [
+          ".json",
+          16
+        ]
+      ],
+      "docs_md": 99
+    },
+    {
+      "name": "OpenSix-cyberpulse2077",
+      "url": "https://github.com/cyberpulse2077/OpenSix",
+      "status": "cloned",
+      "category": "archive browser",
+      "what": "Windows RPF9 hierarchy search/preview/extract in place",
+      "wires_into_so_real": "Extraction route",
+      "head": "d0a0ee80c2dcd769f319c04d24b1bb25d6367aa3",
+      "size_bytes": 6963697,
+      "size_mb": 6.6,
+      "files_excl_git": 173,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/OpenSix-cyberpulse2077",
+      "top_extensions": [
+        [
+          ".mjs",
+          73
+        ],
+        [
+          ".rs",
+          23
+        ],
+        [
+          ".md",
+          14
+        ],
+        [
+          ".patch",
+          13
+        ],
+        [
+          ".cfg",
+          11
+        ],
+        [
+          ".png",
+          5
+        ]
+      ],
+      "docs_md": 14
+    },
+    {
+      "name": "OpenSix-mybugga",
+      "url": "https://github.com/mybugga/OpenSix",
+      "status": "cloned",
+      "category": "archive editor/mod loader",
+      "what": "Browse/view/extract/edit VI/V/IV/RDR2/MP3, bring GTA V assets into VI, mod loader+console",
+      "wires_into_so_real": "Cross-game asset port + mod-loader reference",
+      "head": "b03e44a382e51737d1178d12ba527c9ae780626d",
+      "size_bytes": 53070453,
+      "size_mb": 50.6,
+      "files_excl_git": 1392,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/OpenSix-mybugga",
+      "top_extensions": [
+        [
+          ".cs",
+          1072
+        ],
+        [
+          ".cpp",
+          67
+        ],
+        [
+          ".xaml",
+          62
+        ],
+        [
+          ".h",
+          49
+        ],
+        [
+          ".md",
+          27
+        ],
+        [
+          ".png",
+          21
+        ]
+      ],
+      "docs_md": 27
+    },
+    {
+      "name": "forge9",
+      "url": "https://github.com/nineforge0/forge9",
+      "status": "cloned",
+      "category": "RPF9 toolkit + shader disasm",
+      "what": "Decrypt/inspect/modify/re-encrypt RPF9 byte-identical, PSIN decoder, RDNA2 shader disassembler, schema harvester, mod packs",
+      "wires_into_so_real": "Shader decomp route + repack/mod-pack wiring",
+      "head": "4381033b41de3bcddb2ef2c267ceaa14a5ccf5e6",
+      "size_bytes": 6577637,
+      "size_mb": 6.3,
+      "files_excl_git": 82,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/forge9",
+      "top_extensions": [
+        [
+          ".rs",
+          37
+        ],
+        [
+          ".md",
+          21
+        ],
+        [
+          "(none)",
+          4
+        ],
+        [
+          ".toml",
+          3
+        ],
+        [
+          ".sh",
+          3
+        ],
+        [
+          ".png",
+          2
+        ]
+      ],
+      "docs_md": 21
+    },
+    {
+      "name": "leonida-forge",
+      "url": "https://github.com/leonidaforge/leonida-forge",
+      "status": "removed_over_300mb_952mb",
+      "category": "RPF9 tool",
+      "what": "Leonida Forge tool (docs in leonida-forge-research)",
+      "wires_into_so_real": "Extraction/mod tool route"
+    },
+    {
+      "name": "leonida-forge-research",
+      "url": "https://github.com/leonidaforge/research",
+      "status": "cloned",
+      "category": "format/engine research",
+      "what": "123 md docs: formats, cryptography, engine internals, evidence-graded",
+      "wires_into_so_real": "Format spec cross-check",
+      "head": "37484de4d532f55d5b53a73c9cd80a57af86c97a",
+      "size_bytes": 4695369,
+      "size_mb": 4.5,
+      "files_excl_git": 219,
+      "license": "GPL-3.0 (LICENSE.md)",
+      "local_path": "repos/leonida-forge-research",
+      "top_extensions": [
+        [
+          ".md",
+          123
+        ],
+        [
+          ".py",
+          85
+        ],
+        [
+          ".json",
+          9
+        ],
+        [
+          "(none)",
+          2
+        ]
+      ],
+      "docs_md": 123
+    },
+    {
+      "name": "chomp",
+      "url": "https://github.com/dhannyell/chomp",
+      "status": "cloned",
+      "category": "RPF9 viewer",
+      "what": "Rust viewer, 3D model/asset preview, GLB/DDS/PNG/WAV/Opus/MP4 export, world map",
+      "wires_into_so_real": "Export route",
+      "head": "a1834ac98419cc6e5c8029d2d61be52181055460",
+      "size_bytes": 36672085,
+      "size_mb": 35.0,
+      "files_excl_git": 185,
+      "license": "Apache-2.0 (LICENSE-APACHE)",
+      "local_path": "repos/chomp",
+      "top_extensions": [
+        [
+          ".rs",
+          113
+        ],
+        [
+          ".svg",
+          49
+        ],
+        [
+          ".toml",
+          5
+        ],
+        [
+          "(none)",
+          4
+        ],
+        [
+          ".gif",
+          4
+        ],
+        [
+          ".md",
+          3
+        ]
+      ],
+      "docs_md": 3
+    },
+    {
+      "name": "ViceViewerVI",
+      "url": "https://github.com/rpfexplorer/ViceViewerVI",
+      "status": "cloned",
+      "category": "PS5 RPF9 viewer",
+      "what": "PS5 archives in place / .zar, read-only",
+      "wires_into_so_real": "PS5-side extraction reference",
+      "head": "d9454a4472e512f72ababbf3cd71d34a9bc03aef",
+      "size_bytes": 11483664,
+      "size_mb": 11.0,
+      "files_excl_git": 64,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/ViceViewerVI",
+      "top_extensions": [
+        [
+          ".cs",
+          45
+        ],
+        [
+          ".png",
+          8
+        ],
+        [
+          ".xaml",
+          3
+        ],
+        [
+          "(none)",
+          2
+        ],
+        [
+          ".md",
+          1
+        ],
+        [
+          ".txt",
+          1
+        ]
+      ],
+      "docs_md": 1
+    },
+    {
+      "name": "6stars-HussNuss",
+      "url": "https://github.com/HussNuss/6stars",
+      "status": "cloned",
+      "category": "world engine (fork)",
+      "what": "From-scratch engine streaming RPF9 world: LOD, vegetation, timecycle/weather, sky/ocean, minimap",
+      "wires_into_so_real": "World streaming/lighting/weather/ocean reference for district",
+      "head": "582f65358f3aa42abc3451d3ebecd0dbb8c34f85",
+      "size_bytes": 8491039,
+      "size_mb": 8.1,
+      "files_excl_git": 131,
+      "license": "no LICENSE file at root (do not reuse code without permission)",
+      "local_path": "repos/6stars-HussNuss",
+      "top_extensions": [
+        [
+          ".swift",
+          58
+        ],
+        [
+          ".py",
+          38
+        ],
+        [
+          ".h",
+          12
+        ],
+        [
+          ".cpp",
+          8
+        ],
+        [
+          ".webp",
+          3
+        ],
+        [
+          "(none)",
+          2
+        ]
+      ],
+      "docs_md": 2
+    },
+    {
+      "name": "6stars-meetox80",
+      "url": "https://github.com/meetox80/6stars",
+      "status": "cloned",
+      "category": "world engine",
+      "what": "Native macOS Swift/Metal RPF9 world streamer, same systems",
+      "wires_into_so_real": "World streaming reference",
+      "head": "480d9a4d00ed11560f7b4d989643723a0f5c451c",
+      "size_bytes": 8052032,
+      "size_mb": 7.7,
+      "files_excl_git": 109,
+      "license": "no LICENSE file at root (do not reuse code without permission)",
+      "local_path": "repos/6stars-meetox80",
+      "top_extensions": [
+        [
+          ".swift",
+          44
+        ],
+        [
+          ".py",
+          38
+        ],
+        [
+          ".h",
+          9
+        ],
+        [
+          ".cpp",
+          6
+        ],
+        [
+          ".webp",
+          3
+        ],
+        [
+          "(none)",
+          2
+        ]
+      ],
+      "docs_md": 1
+    },
+    {
+      "name": "rage9-re",
+      "url": "https://github.com/Ahmet-Dedeler/rage9-re",
+      "status": "cloned",
+      "category": "script/anim format tools",
+      "what": "script.rpf + anim.rpf inspectors, glTF exporter for decoded clips, SCRIPT_FORMAT doc",
+      "wires_into_so_real": "Anim clip decode/export + script format",
+      "head": "30c6d2150ad9d3021802f509ff3ee232d466f499",
+      "size_bytes": 278178,
+      "size_mb": 0.3,
+      "files_excl_git": 17,
+      "license": "Apache-2.0 (LICENSE-APACHE)",
+      "local_path": "repos/rage9-re",
+      "top_extensions": [
+        [
+          ".rs",
+          5
+        ],
+        [
+          ".md",
+          4
+        ],
+        [
+          "(none)",
+          3
+        ],
+        [
+          ".py",
+          2
+        ],
+        [
+          ".cff",
+          1
+        ],
+        [
+          ".lock",
+          1
+        ]
+      ],
+      "docs_md": 4
+    },
+    {
+      "name": "rpf9-research",
+      "url": "https://github.com/JoshRob297/rpf9-research",
+      "status": "cloned_retry",
+      "category": "RPF9 container research",
+      "what": "Measured header/TOC/name-recovery research, no game files/names/decompiled code",
+      "wires_into_so_real": "Container format cross-check",
+      "head": "f76691eeca02ff8def654fd3095b1bc0d1a87cfb",
+      "size_bytes": 107762525,
+      "size_mb": 102.8,
+      "files_excl_git": 140,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/rpf9-research",
+      "top_extensions": [
+        [
+          ".md",
+          51
+        ],
+        [
+          ".py",
+          35
+        ],
+        [
+          ".txt",
+          34
+        ],
+        [
+          ".yml",
+          5
+        ],
+        [
+          ".sha256",
+          4
+        ],
+        [
+          "(none)",
+          2
+        ]
+      ],
+      "docs_md": 51
+    },
+    {
+      "name": "gta6-native-db",
+      "url": "https://github.com/OnlyMoisties/gta6-native-db",
+      "status": "excluded_removed_repo_notice_no_ai_agents",
+      "category": "natives db EXCLUDED",
+      "what": "Repo notice forbids AI-agent reading/handling; clone removed, data not used",
+      "wires_into_so_real": "None - excluded"
+    },
+    {
+      "name": "nativ64",
+      "url": "https://github.com/Ybucaille/nativ64",
+      "status": "cloned",
+      "category": "Xbox-on-Linux layer",
+      "what": "Xbox Series games on Linux function-by-function, no Wine/Proton",
+      "wires_into_so_real": "Runner/compat reference only",
+      "head": "da59436e5b009a37219d8b812d73765445e81f5c",
+      "size_bytes": 13864733,
+      "size_mb": 13.2,
+      "files_excl_git": 370,
+      "license": "Apache-2.0 (LICENSE-APACHE)",
+      "local_path": "repos/nativ64",
+      "top_extensions": [
+        [
+          ".rs",
+          317
+        ],
+        [
+          ".md",
+          16
+        ],
+        [
+          ".py",
+          8
+        ],
+        [
+          ".toml",
+          4
+        ],
+        [
+          ".svg",
+          4
+        ],
+        [
+          ".yml",
+          4
+        ]
+      ],
+      "docs_md": 16
+    },
+    {
+      "name": "gta6-hash-database",
+      "url": "https://github.com/NotHGM/gta6-hash-database",
+      "status": "cloned",
+      "category": "hash/name db",
+      "what": "joaat hash->name lookup, merged community hashes, natives.tsv with namespaces/confidence, save tables",
+      "wires_into_so_real": "Native names/categories + item/vehicle/mission name wiring",
+      "head": "35ce734666acf316bfef1e82190b55a6ce314ad4",
+      "size_bytes": 135045425,
+      "size_mb": 128.8,
+      "files_excl_git": 64,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/gta6-hash-database",
+      "top_extensions": [
+        [
+          ".tsv",
+          46
+        ],
+        [
+          ".md",
+          7
+        ],
+        [
+          ".yml",
+          4
+        ],
+        [
+          "(none)",
+          2
+        ],
+        [
+          ".py",
+          2
+        ],
+        [
+          ".cff",
+          1
+        ]
+      ],
+      "docs_md": 7
+    },
+    {
+      "name": "GTA6-StringsDatabase",
+      "url": "https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase",
+      "status": "cloned",
+      "category": "archive filename db",
+      "what": "1,001,889 known filenames, 98.25% of archive files, Xbox+PS5",
+      "wires_into_so_real": "Archive path/name resolution for extraction",
+      "head": "8ec34cfc71df772dc5436ec969787a5c115fc74f",
+      "size_bytes": 74547424,
+      "size_mb": 71.1,
+      "files_excl_git": 56,
+      "license": "custom/other (LICENSE: Copyright (c) 2026 OpenVI-CE. All rights reserved.)",
+      "local_path": "repos/GTA6-StringsDatabase",
+      "top_extensions": [
+        [
+          ".txt",
+          24
+        ],
+        [
+          ".hashes",
+          22
+        ],
+        [
+          ".md",
+          5
+        ],
+        [
+          "(none)",
+          3
+        ],
+        [
+          ".cff",
+          1
+        ],
+        [
+          ".py",
+          1
+        ]
+      ],
+      "docs_md": 5
+    },
+    {
+      "name": "GTA6-Asset-Info",
+      "url": "https://github.com/zhangheng815323856/GTA6-Asset-Info",
+      "status": "cloned",
+      "category": "asset format notes",
+      "what": "37 md: archives/textures/models/map layout, known vs unknown",
+      "wires_into_so_real": "Format spec cross-check",
+      "head": "9f5bd4e01aa020ba0baf5f3372ad69b90a6e5107",
+      "size_bytes": 1295243,
+      "size_mb": 1.2,
+      "files_excl_git": 40,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/GTA6-Asset-Info",
+      "top_extensions": [
+        [
+          ".md",
+          37
+        ],
+        [
+          ".json",
+          2
+        ],
+        [
+          "(none)",
+          1
+        ]
+      ],
+      "docs_md": 37
+    },
+    {
+      "name": "rage-tools-vi",
+      "url": "https://github.com/lynxnathan/rage-tools-vi",
+      "status": "cloned",
+      "category": "asset workbench",
+      "what": "Models/textures/tint palettes/skeletons/animations view+edit, rdna2-spirv shader work",
+      "wires_into_so_real": "Skeleton/anim/tint/shader reference",
+      "head": "2982ad94572379cb62ed760f39046c27add7394d",
+      "size_bytes": 167265432,
+      "size_mb": 159.5,
+      "files_excl_git": 756,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/rage-tools-vi",
+      "top_extensions": [
+        [
+          ".py",
+          255
+        ],
+        [
+          ".tsv",
+          128
+        ],
+        [
+          ".png",
+          113
+        ],
+        [
+          ".md",
+          80
+        ],
+        [
+          ".rs",
+          66
+        ],
+        [
+          ".jpg",
+          27
+        ]
+      ],
+      "docs_md": 80
+    },
+    {
+      "name": "rpf9-zeozeozeo",
+      "url": "https://github.com/zeozeozeo/rpf9",
+      "status": "cloned",
+      "category": "RPF9 reader lib",
+      "what": "Rust RPF9 reader library",
+      "wires_into_so_real": "Archive reader reference",
+      "head": "c34d9c4f632d5dae4e9bcb0313e989cedc5e0ad1",
+      "size_bytes": 512880,
+      "size_mb": 0.5,
+      "files_excl_git": 20,
+      "license": "custom/other (LICENSE: This is free and unencumbered software released into the public domain.)",
+      "local_path": "repos/rpf9-zeozeozeo",
+      "top_extensions": [
+        [
+          ".rs",
+          11
+        ],
+        [
+          ".bin",
+          4
+        ],
+        [
+          "(none)",
+          2
+        ],
+        [
+          ".lock",
+          1
+        ],
+        [
+          ".toml",
+          1
+        ],
+        [
+          ".md",
+          1
+        ]
+      ],
+      "docs_md": 1
+    },
+    {
+      "name": "vicerpf-modloader",
+      "url": "https://github.com/0x000NULL/vicerpf-modloader",
+      "status": "cloned",
+      "category": "mod loader",
+      "what": "Rebuilt archives opened in place of game's own, no install change (vicerpf itself already held v65)",
+      "wires_into_so_real": "Mod loading route",
+      "head": "c89476fa51c25fc6dc923de13f0277819b8a2867",
+      "size_bytes": 494527,
+      "size_mb": 0.5,
+      "files_excl_git": 20,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/vicerpf-modloader",
+      "top_extensions": [
+        [
+          ".cpp",
+          5
+        ],
+        [
+          ".py",
+          3
+        ],
+        [
+          ".yml",
+          3
+        ],
+        [
+          "(none)",
+          2
+        ],
+        [
+          ".txt",
+          2
+        ],
+        [
+          ".md",
+          2
+        ]
+      ],
+      "docs_md": 2
+    },
+    {
+      "name": "RPFPackLib",
+      "url": "https://github.com/Nenkai/RPFPackLib",
+      "status": "cloned",
+      "category": "RPF9 library",
+      "what": "C# RPF9 handler/extractor, static-analysis research",
+      "wires_into_so_real": "Archive library reference",
+      "head": "e62448504309d718e274fd368e56821b5d35d167",
+      "size_bytes": 34860188,
+      "size_mb": 33.2,
+      "files_excl_git": 47,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/RPFPackLib",
+      "top_extensions": [
+        [
+          ".cs",
+          33
+        ],
+        [
+          "(none)",
+          4
+        ],
+        [
+          ".md",
+          3
+        ],
+        [
+          ".csproj",
+          3
+        ],
+        [
+          ".slnx",
+          1
+        ],
+        [
+          ".config",
+          1
+        ]
+      ],
+      "docs_md": 3
+    },
+    {
+      "name": "6to5m",
+      "url": "https://github.com/DesignWithTommy/6to5m",
+      "status": "cloned",
+      "category": "VI->V/FiveM converter",
+      "what": "RPF9 extract + map/model/collision/navmesh/interior convert to ydr/ytd/ybn/ymap, ped/vehicle/weapon conversion",
+      "wires_into_so_real": "Collision/navmesh/interior/ped conversion reference",
+      "head": "5d62e745bb4413d7f21923b23c713b6651728868",
+      "size_bytes": 3269523,
+      "size_mb": 3.1,
+      "files_excl_git": 136,
+      "license": "GPL-3.0 (LICENSE)",
+      "local_path": "repos/6to5m",
+      "top_extensions": [
+        [
+          ".rs",
+          125
+        ],
+        [
+          "(none)",
+          3
+        ],
+        [
+          ".toml",
+          3
+        ],
+        [
+          ".lock",
+          2
+        ],
+        [
+          ".md",
+          2
+        ],
+        [
+          ".bin",
+          1
+        ]
+      ],
+      "docs_md": 2
+    },
+    {
+      "name": "gta6-namehash",
+      "url": "https://github.com/tarekmania/gta6-namehash",
+      "status": "cloned",
+      "category": "joaat resolver",
+      "what": "confirmed/exe/dictionary namehash JSON + resolver",
+      "wires_into_so_real": "Field/struct/enum name resolution",
+      "head": "a22736398d289573ca6cc9beac5786f8ba1de57b",
+      "size_bytes": 24367893,
+      "size_mb": 23.2,
+      "files_excl_git": 13,
+      "license": "MIT (LICENSE)",
+      "local_path": "repos/gta6-namehash",
+      "top_extensions": [
+        [
+          ".py",
+          5
+        ],
+        [
+          ".json",
+          4
+        ],
+        [
+          "(none)",
+          2
+        ],
+        [
+          ".md",
+          2
+        ]
+      ],
+      "docs_md": 2
+    },
+    {
+      "name": "awesome-gta6-multiplayer-modding",
+      "url": "https://github.com/DurtyFree/awesome-gta6-multiplayer-modding",
+      "status": "cloned",
+      "category": "index",
+      "what": "Tracker of multiplayer/co-op/script hooks/native dbs/tools with status",
+      "wires_into_so_real": "Discovery index (awesome RE index already held v66)",
+      "head": "b58a9679fedd1cb936bf258cb615f6db89fa2cdb",
+      "size_bytes": 2410022,
+      "size_mb": 2.3,
+      "files_excl_git": 1032,
+      "license": "CC0 (LICENSE)",
+      "local_path": "repos/awesome-gta6-multiplayer-modding",
+      "top_extensions": [
+        [
+          ".svg",
+          392
+        ],
+        [
+          ".md",
+          217
+        ],
+        [
+          ".yml",
+          215
+        ],
+        [
+          ".csv",
+          201
+        ],
+        [
+          "(none)",
+          3
+        ],
+        [
+          ".py",
+          2
+        ]
+      ],
+      "docs_md": 217
+    }
+  ],
+  "already_held_not_repulled": [
+    "awesome-gta6-reverse-engineering (v66)",
+    "vicerpf (v65)",
+    "SixNG/OpenVI/LeonidaWalker (v66)",
+    "v65 18 + v66 38 lists checked"
+  ]
+}
