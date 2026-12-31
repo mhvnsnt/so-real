@@ -1,0 +1,5206 @@
+{
+ "anchors": {
+  "seat_cushion_top_local_z_at_0_-0.50": 0.237,
+  "seat_cushion_top_local_z_at_0_-0.35": 0.491,
+  "seat_edge_top_local_z_at_-0.52_-0.44": 0.231,
+  "floorboard_top_local_z_at_0_-1.20": 0.097,
+  "sill_top_local_z_at_-0.92_-0.44": 0.93,
+  "roof_under_local_z_at_0_-0.10": 1.14,
+  "wheel_centre_local": [
+   0.0,
+   -0.934,
+   0.654
+  ],
+  "door_hinge_local": [
+   -0.95,
+   -0.99
+  ],
+  "car_scale": 1.0557,
+  "car_origin_world": [
+   0.446,
+   -12.159,
+   2.491
+  ]
+ },
+ "rows": [
+  {
+   "u": 0.0,
+   "pose": {
+    "u": 0.0,
+    "door_deg": 0,
+    "steer_deg": 0,
+    "pelvis_local": [
+     -1.95,
+     1.05,
+     0.74
+    ],
+    "phi_deg": 55,
+    "spine_deg": 6,
+    "ankleL_residual_mm": 15,
+    "kneeL_local": [
+     -1.974,
+     1.166,
+     0.377
+    ],
+    "ankleL_local": [
+     -2.077,
+     1.219,
+     -0.016
+    ],
+    "ankleR_residual_mm": 2,
+    "kneeR_local": [
+     -1.896,
+     0.922,
+     0.394
+    ],
+    "ankleR_local": [
+     -1.821,
+     0.9,
+     -0.008
+    ],
+    "handL_residual_mm": 36,
+    "handL_local": [
+     -1.77,
+     0.938,
+     0.887
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -2.12,
+     1.14,
+     0.86
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 30.2
+    },
+    "body_bbox_local": [
+     [
+      -1.864,
+      1.398,
+      -0.13
+     ],
+     [
+      -2.041,
+      0.611,
+      1.61
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.703,
+      1.6,
+      1.089
+     ],
+     [
+      -2.235,
+      0.627,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -1.942,
+     1.044,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.000",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 18
+   },
+   "v70": {
+    "u": 0.0,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.921,
+       0.723,
+       0.597
+      ],
+      "extent_ratio": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.025,
+   "pose": {
+    "u": 0.025,
+    "door_deg": 0.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.869,
+     0.95,
+     0.74
+    ],
+    "phi_deg": 60.1,
+    "spine_deg": 6.4,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.772,
+     0.981,
+     0.381
+    ],
+    "ankleL_local": [
+     -1.997,
+     1.054,
+     0.047
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.71,
+     0.757,
+     0.452
+    ],
+    "ankleR_local": [
+     -1.782,
+     0.862,
+     0.063
+    ],
+    "handL_residual_mm": 31,
+    "handL_local": [
+     -1.64,
+     0.852,
+     0.908
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -2.018,
+     1.076,
+     0.86
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 37.2
+    },
+    "body_bbox_local": [
+     [
+      -1.786,
+      1.324,
+      -0.11
+     ],
+     [
+      -1.978,
+      0.568,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.661,
+      1.489,
+      1.07
+     ],
+     [
+      -2.151,
+      0.51,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -1.858,
+     0.944,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.025",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 21
+   },
+   "v70": {
+    "u": 0.025,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.883,
+       0.746,
+       0.618
+      ],
+      "extent_ratio": [
+       0.958,
+       1.033,
+       1.035
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.05,
+   "pose": {
+    "u": 0.05,
+    "door_deg": 0.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.699,
+     0.741,
+     0.74
+    ],
+    "phi_deg": 70.7,
+    "spine_deg": 7.2,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.581,
+     0.732,
+     0.398
+    ],
+    "ankleL_local": [
+     -1.823,
+     0.707,
+     0.068
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.546,
+     0.63,
+     0.422
+    ],
+    "ankleR_local": [
+     -1.703,
+     0.783,
+     0.077
+    ],
+    "handL_residual_mm": 51,
+    "handL_local": [
+     -1.384,
+     0.684,
+     0.972
+    ],
+    "handR_residual_mm": 33,
+    "handR_local": [
+     -1.805,
+     0.923,
+     0.885
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 37.6
+    },
+    "body_bbox_local": [
+     [
+      -1.53,
+      1.185,
+      -0.087
+     ],
+     [
+      -1.815,
+      0.367,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.531,
+      1.263,
+      1.067
+     ],
+     [
+      -1.941,
+      0.262,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -1.683,
+     0.735,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.050",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 26
+   },
+   "v70": {
+    "u": 0.05,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.814,
+       0.801,
+       0.621
+      ],
+      "extent_ratio": [
+       0.883,
+       1.108,
+       1.04
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.075,
+   "pose": {
+    "u": 0.075,
+    "door_deg": 0.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.552,
+     0.559,
+     0.74
+    ],
+    "phi_deg": 80.0,
+    "spine_deg": 7.9,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.548,
+     0.524,
+     0.392
+    ],
+    "ankleL_local": [
+     -1.673,
+     0.405,
+     0.02
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.524,
+     0.569,
+     0.388
+    ],
+    "ankleR_local": [
+     -1.635,
+     0.715,
+     0.021
+    ],
+    "handL_residual_mm": 101,
+    "handL_local": [
+     -1.188,
+     0.545,
+     1.036
+    ],
+    "handR_residual_mm": 89,
+    "handR_local": [
+     -1.622,
+     0.767,
+     0.921
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 41.4
+    },
+    "body_bbox_local": [
+     [
+      -1.302,
+      1.053,
+      -0.106
+     ],
+     [
+      -1.679,
+      0.206,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.392,
+      1.073,
+      1.1
+     ],
+     [
+      -1.774,
+      0.05,
+      1.656
+     ]
+    ],
+    "head_local": [
+     -1.53,
+     0.555,
+     1.436
+    ]
+   },
+   "collision": {
+    "label": "u=0.075",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "roof_pillars_glass": {
+      "signed_nearest_mm": 189.3,
+      "worst": "body x InteriorCage.003"
+     }
+    },
+    "car_parts_checked": 30
+   },
+   "v70": {
+    "u": 0.075,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.796,
+       0.834,
+       0.586
+      ],
+      "extent_ratio": [
+       0.864,
+       1.154,
+       0.982
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.1,
+   "pose": {
+    "u": 0.1,
+    "door_deg": 3.8,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.591,
+     0.535,
+     0.74
+    ],
+    "phi_deg": 81.2,
+    "spine_deg": 7.9,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.618,
+     0.482,
+     0.398
+    ],
+    "ankleL_local": [
+     -1.703,
+     0.345,
+     0.021
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.579,
+     0.566,
+     0.391
+    ],
+    "ankleR_local": [
+     -1.67,
+     0.718,
+     0.021
+    ],
+    "handL_residual_mm": 113,
+    "handL_local": [
+     -1.236,
+     0.491,
+     1.05
+    ],
+    "handR_residual_mm": 98,
+    "handR_local": [
+     -1.66,
+     0.747,
+     0.926
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 42.5
+    },
+    "body_bbox_local": [
+     [
+      -1.367,
+      1.023,
+      -0.1
+     ],
+     [
+      -1.706,
+      0.153,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.455,
+      1.048,
+      1.098
+     ],
+     [
+      -1.805,
+      0.026,
+      1.656
+     ]
+    ],
+    "head_local": [
+     -1.569,
+     0.532,
+     1.436
+    ]
+   },
+   "collision": {
+    "label": "u=0.100",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "roof_pillars_glass": {
+      "signed_nearest_mm": 255.3,
+      "worst": "body x InteriorCage.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": 183.4,
+      "worst": "garment:Top x BodyRearPanelsColor1.003"
+     }
+    },
+    "car_parts_checked": 30
+   },
+   "v70": {
+    "u": 0.1,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.765,
+       0.846,
+       0.589
+      ],
+      "extent_ratio": [
+       0.831,
+       1.17,
+       0.986
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.125,
+   "pose": {
+    "u": 0.125,
+    "door_deg": 26.2,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -2.009,
+     0.625,
+     0.74
+    ],
+    "phi_deg": 76.8,
+    "spine_deg": 7.1,
+    "ankleL_residual_mm": 18,
+    "kneeL_local": [
+     -2.015,
+     0.544,
+     0.409
+    ],
+    "ankleL_local": [
+     -2.076,
+     0.382,
+     0.037
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.962,
+     0.665,
+     0.399
+    ],
+    "ankleR_local": [
+     -1.97,
+     0.822,
+     0.021
+    ],
+    "handL_residual_mm": 199,
+    "handL_local": [
+     -1.785,
+     0.404,
+     1.077
+    ],
+    "handR_residual_mm": 83,
+    "handR_local": [
+     -2.119,
+     0.834,
+     0.917
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 39.3
+    },
+    "body_bbox_local": [
+     [
+      -1.906,
+      1.077,
+      -0.081
+     ],
+     [
+      -2.067,
+      0.113,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.831,
+      1.149,
+      1.094
+     ],
+     [
+      -2.229,
+      0.108,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -1.993,
+     0.621,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.125",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 22
+   },
+   "v70": {
+    "u": 0.125,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.82,
+       0.844,
+       0.592
+      ],
+      "extent_ratio": [
+       0.89,
+       1.168,
+       0.992
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.15,
+   "pose": {
+    "u": 0.15,
+    "door_deg": 38.3,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -2.15,
+     0.565,
+     0.74
+    ],
+    "phi_deg": 75.0,
+    "spine_deg": 6.7,
+    "ankleL_residual_mm": 14,
+    "kneeL_local": [
+     -2.122,
+     0.484,
+     0.409
+    ],
+    "ankleL_local": [
+     -2.155,
+     0.323,
+     0.034
+    ],
+    "ankleR_residual_mm": 3,
+    "kneeR_local": [
+     -2.084,
+     0.607,
+     0.405
+    ],
+    "ankleR_local": [
+     -2.031,
+     0.751,
+     0.025
+    ],
+    "handL_residual_mm": 160,
+    "handL_local": [
+     -2.03,
+     0.314,
+     1.033
+    ],
+    "handR_residual_mm": 107,
+    "handR_local": [
+     -2.19,
+     0.787,
+     0.931
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 42.1
+    },
+    "body_bbox_local": [
+     [
+      -1.977,
+      1.027,
+      -0.064
+     ],
+     [
+      -2.215,
+      0.071,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.97,
+      1.096,
+      1.097
+     ],
+     [
+      -2.382,
+      0.055,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -2.136,
+     0.561,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.150",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 22
+   },
+   "v70": {
+    "u": 0.15,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.832,
+       0.839,
+       0.59
+      ],
+      "extent_ratio": [
+       0.904,
+       1.161,
+       0.987
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.175,
+   "pose": {
+    "u": 0.175,
+    "door_deg": 60.9,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -2.341,
+     0.36,
+     0.74
+    ],
+    "phi_deg": 72.1,
+    "spine_deg": 6.0,
+    "ankleL_residual_mm": 41,
+    "kneeL_local": [
+     -2.237,
+     0.301,
+     0.41
+    ],
+    "ankleL_local": [
+     -2.204,
+     0.162,
+     0.027
+    ],
+    "ankleR_residual_mm": 71,
+    "kneeR_local": [
+     -2.207,
+     0.374,
+     0.422
+    ],
+    "ankleR_local": [
+     -2.083,
+     0.494,
+     0.051
+    ],
+    "handL_residual_mm": 157,
+    "handL_local": [
+     -2.506,
+     0.185,
+     0.946
+    ],
+    "handR_residual_mm": 249,
+    "handR_local": [
+     -2.226,
+     0.582,
+     0.995
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -2.041,
+      0.789,
+      -0.052
+     ],
+     [
+      -2.521,
+      -0.121,
+      1.61
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -2.164,
+      0.894,
+      1.092
+     ],
+     [
+      -2.585,
+      -0.118,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -2.331,
+     0.357,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.175",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 15
+   },
+   "v70": {
+    "u": 0.175,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.829,
+       0.807,
+       0.594
+      ],
+      "extent_ratio": [
+       0.9,
+       1.116,
+       0.996
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.2,
+   "pose": {
+    "u": 0.2,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -2.233,
+     0.379,
+     0.737
+    ],
+    "phi_deg": 73.0,
+    "spine_deg": 6.5,
+    "ankleL_residual_mm": 16,
+    "kneeL_local": [
+     -2.13,
+     0.307,
+     0.413
+    ],
+    "ankleL_local": [
+     -2.096,
+     0.153,
+     0.035
+    ],
+    "ankleR_residual_mm": 26,
+    "kneeR_local": [
+     -2.1,
+     0.387,
+     0.418
+    ],
+    "ankleR_local": [
+     -1.978,
+     0.502,
+     0.044
+    ],
+    "handL_residual_mm": 116,
+    "handL_local": [
+     -2.385,
+     0.223,
+     0.919
+    ],
+    "handR_residual_mm": 185,
+    "handR_local": [
+     -2.08,
+     0.554,
+     0.971
+    ],
+    "hair_rooted": {
+     "drape": 0.2752400548696845,
+     "gather": 0.044170096021947915,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.929,
+      0.783,
+      -0.043
+     ],
+     [
+      -2.38,
+      -0.115,
+      1.607
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -2.054,
+      0.867,
+      1.087
+     ],
+     [
+      -2.421,
+      -0.13,
+      1.653
+     ]
+    ],
+    "head_local": [
+     -2.22,
+     0.375,
+     1.434
+    ]
+   },
+   "collision": {
+    "label": "u=0.200",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "door": {
+      "signed_nearest_mm": 227.5,
+      "worst": "hair x BodyDoorRHandle01.003"
+     }
+    },
+    "car_parts_checked": 16
+   },
+   "v70": {
+    "u": 0.2,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.771,
+       0.815,
+       0.598
+      ],
+      "extent_ratio": [
+       0.837,
+       1.128,
+       1.001
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.225,
+   "pose": {
+    "u": 0.225,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.885,
+     0.465,
+     0.73
+    ],
+    "phi_deg": 76.0,
+    "spine_deg": 8.0,
+    "ankleL_residual_mm": 5,
+    "kneeL_local": [
+     -1.801,
+     0.361,
+     0.418
+    ],
+    "ankleL_local": [
+     -1.781,
+     0.172,
+     0.055
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.684,
+     0.39,
+     0.435
+    ],
+    "ankleR_local": [
+     -1.7,
+     0.53,
+     0.05
+    ],
+    "handL_residual_mm": 2,
+    "handL_local": [
+     -1.93,
+     0.371,
+     0.842
+    ],
+    "handR_residual_mm": 57,
+    "handR_local": [
+     -1.646,
+     0.412,
+     0.909
+    ],
+    "hair_rooted": {
+     "drape": 0.35,
+     "gather": 0.175,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.654,
+      0.834,
+      -0.05
+     ],
+     [
+      -1.937,
+      -0.038,
+      1.599
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.664,
+      0.972,
+      1.111
+     ],
+     [
+      -1.989,
+      -0.075,
+      1.646
+     ]
+    ],
+    "head_local": [
+     -1.863,
+     0.459,
+     1.426
+    ]
+   },
+   "collision": {
+    "label": "u=0.225",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 22
+   },
+   "v70": {
+    "u": 0.225,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.751,
+       0.881,
+       0.564
+      ],
+      "extent_ratio": [
+       0.816,
+       1.219,
+       0.945
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.25,
+   "pose": {
+    "u": 0.25,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.537,
+     0.551,
+     0.723
+    ],
+    "phi_deg": 79.0,
+    "spine_deg": 9.5,
+    "ankleL_residual_mm": 54,
+    "kneeL_local": [
+     -1.475,
+     0.427,
+     0.418
+    ],
+    "ankleL_local": [
+     -1.47,
+     0.218,
+     0.065
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.356,
+     0.455,
+     0.412
+    ],
+    "ankleR_local": [
+     -1.431,
+     0.552,
+     0.021
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     -1.444,
+     0.587,
+     0.84
+    ],
+    "handR_residual_mm": 112,
+    "handR_local": [
+     -1.298,
+     0.223,
+     0.945
+    ],
+    "hair_rooted": {
+     "drape": 0.42475994513031545,
+     "gather": 0.30582990397805204,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.405,
+      0.876,
+      -0.088
+     ],
+     [
+      -1.568,
+      -0.006,
+      1.59
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.259,
+      0.954,
+      1.129
+     ],
+     [
+      -1.577,
+      0.018,
+      1.638
+     ]
+    ],
+    "head_local": [
+     -1.505,
+     0.545,
+     1.418
+    ]
+   },
+   "collision": {
+    "label": "u=0.250",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 28
+   },
+   "v70": {
+    "u": 0.25,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.698,
+       0.776,
+       0.538
+      ],
+      "extent_ratio": [
+       0.758,
+       1.073,
+       0.901
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.275,
+   "pose": {
+    "u": 0.275,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.416,
+     0.573,
+     0.72
+    ],
+    "phi_deg": 78.8,
+    "spine_deg": 10.2,
+    "ankleL_residual_mm": 90,
+    "kneeL_local": [
+     -1.362,
+     0.448,
+     0.415
+    ],
+    "ankleL_local": [
+     -1.365,
+     0.238,
+     0.063
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.28,
+     0.481,
+     0.388
+    ],
+    "ankleR_local": [
+     -1.339,
+     0.556,
+     -0.01
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     -1.279,
+     0.649,
+     0.84
+    ],
+    "handR_residual_mm": 168,
+    "handR_local": [
+     -1.196,
+     0.184,
+     0.971
+    ],
+    "hair_rooted": {
+     "drape": 0.45,
+     "gather": 0.35,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.292,
+      0.895,
+      -0.112
+     ],
+     [
+      -1.423,
+      -0.049,
+      1.587
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.139,
+      0.952,
+      1.117
+     ],
+     [
+      -1.452,
+      0.038,
+      1.635
+     ]
+    ],
+    "head_local": [
+     -1.38,
+     0.566,
+     1.415
+    ]
+   },
+   "collision": {
+    "label": "u=0.275",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "roof_pillars_glass": {
+      "signed_nearest_mm": 297.8,
+      "worst": "hair x InteriorCage.003"
+     }
+    },
+    "car_parts_checked": 32
+   },
+   "v70": {
+    "u": 0.275,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.684,
+       0.757,
+       0.547
+      ],
+      "extent_ratio": [
+       0.743,
+       1.047,
+       0.916
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.3,
+   "pose": {
+    "u": 0.3,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.312,
+     0.39,
+     0.72
+    ],
+    "phi_deg": 45.8,
+    "spine_deg": 16.3,
+    "ankleL_residual_mm": 3,
+    "kneeL_local": [
+     -1.284,
+     0.238,
+     0.419
+    ],
+    "ankleL_local": [
+     -1.353,
+     0.043,
+     0.065
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.225,
+     0.234,
+     0.397
+    ],
+    "ankleR_local": [
+     -1.315,
+     0.452,
+     0.062
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     -1.255,
+     0.337,
+     0.827
+    ],
+    "handR_residual_mm": 171,
+    "handR_local": [
+     -1.131,
+     0.152,
+     0.93
+    ],
+    "hair_rooted": {
+     "drape": 0.45,
+     "gather": 0.35,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.215,
+      0.694,
+      -0.091
+     ],
+     [
+      -1.349,
+      -0.156,
+      1.58
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -0.999,
+      0.735,
+      1.106
+     ],
+     [
+      -1.458,
+      -0.19,
+      1.63
+     ]
+    ],
+    "head_local": [
+     -1.257,
+     0.337,
+     1.409
+    ]
+   },
+   "collision": {
+    "label": "u=0.300",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "roof_pillars_glass": {
+      "signed_nearest_mm": 184.1,
+      "worst": "hair x BodyPillars.003"
+     }
+    },
+    "car_parts_checked": 34
+   },
+   "v70": {
+    "u": 0.3,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.83,
+       0.707,
+       0.554
+      ],
+      "extent_ratio": [
+       0.9,
+       0.978,
+       0.928
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.325,
+   "pose": {
+    "u": 0.325,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.159,
+     0.119,
+     0.72
+    ],
+    "phi_deg": -3.0,
+    "spine_deg": 25.4,
+    "ankleL_residual_mm": 4,
+    "kneeL_local": [
+     -1.201,
+     -0.056,
+     0.419
+    ],
+    "ankleL_local": [
+     -1.343,
+     -0.183,
+     0.056
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.291,
+     0.036,
+     0.367
+    ],
+    "ankleR_local": [
+     -1.279,
+     0.299,
+     0.053
+    ],
+    "handL_residual_mm": 86,
+    "handL_local": [
+     -1.189,
+     -0.082,
+     0.873
+    ],
+    "handR_residual_mm": 167,
+    "handR_local": [
+     -1.009,
+     0.109,
+     0.867
+    ],
+    "hair_rooted": {
+     "drape": 0.45,
+     "gather": 0.35,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.046,
+      0.48,
+      -0.111
+     ],
+     [
+      -1.361,
+      -0.388,
+      1.562
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.04,
+      0.363,
+      1.065
+     ],
+     [
+      -1.447,
+      -0.52,
+      1.614
+     ]
+    ],
+    "head_local": [
+     -1.166,
+     -0.014,
+     1.394
+    ]
+   },
+   "collision": {
+    "label": "u=0.325",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": 249.9,
+      "worst": "garment:Bottom.001 x InteriorSeatsColor1.003"
+     },
+     "door": {
+      "signed_nearest_mm": 237.6,
+      "worst": "hair x BodyDoorRWindow.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": 133.2,
+      "worst": "hair x BodyPillars.003"
+     }
+    },
+    "car_parts_checked": 34
+   },
+   "v70": {
+    "u": 0.325,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.763,
+       0.687,
+       0.58
+      ],
+      "extent_ratio": [
+       0.828,
+       0.95,
+       0.972
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.35,
+   "pose": {
+    "u": 0.35,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.08,
+     -0.02,
+     0.72
+    ],
+    "phi_deg": -28.0,
+    "spine_deg": 30.0,
+    "ankleL_residual_mm": 86,
+    "kneeL_local": [
+     -1.159,
+     -0.193,
+     0.414
+    ],
+    "ankleL_local": [
+     -1.309,
+     -0.278,
+     0.042
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.223,
+     0.11,
+     0.363
+    ],
+    "ankleR_local": [
+     -1.26,
+     0.22,
+     -0.03
+    ],
+    "handL_residual_mm": 139,
+    "handL_local": [
+     -1.142,
+     -0.292,
+     0.896
+    ],
+    "handR_residual_mm": 158,
+    "handR_local": [
+     -0.935,
+     0.085,
+     0.83
+    ],
+    "hair_rooted": {
+     "drape": 0.45,
+     "gather": 0.35,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.944,
+      0.417,
+      -0.124
+     ],
+     [
+      -1.394,
+      -0.471,
+      1.549
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.058,
+      0.229,
+      1.056
+     ],
+     [
+      -1.427,
+      -0.694,
+      1.602
+     ]
+    ],
+    "head_local": [
+     -1.156,
+     -0.163,
+     1.383
+    ]
+   },
+   "collision": {
+    "label": "u=0.350",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": 276.3,
+      "worst": "garment:Top x InteriorSeatsColor1.003"
+     },
+     "door": {
+      "signed_nearest_mm": 182.9,
+      "worst": "hair x BodyDoorRWindow.003"
+     }
+    },
+    "car_parts_checked": 34
+   },
+   "v70": {
+    "u": 0.35,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.742,
+       0.741,
+       0.576
+      ],
+      "extent_ratio": [
+       0.806,
+       1.026,
+       0.965
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.375,
+   "pose": {
+    "u": 0.375,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.068,
+     -0.101,
+     0.622
+    ],
+    "phi_deg": -45.3,
+    "spine_deg": 50.8,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.228,
+     -0.403,
+     0.419
+    ],
+    "ankleL_local": [
+     -1.328,
+     -0.462,
+     0.027
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.385,
+     -0.125,
+     0.357
+    ],
+    "ankleR_local": [
+     -1.306,
+     0.104,
+     0.027
+    ],
+    "handL_residual_mm": 144,
+    "handL_local": [
+     -1.023,
+     -0.435,
+     0.76
+    ],
+    "handR_residual_mm": 117,
+    "handR_local": [
+     -0.928,
+     0.026,
+     0.709
+    ],
+    "hair_rooted": {
+     "drape": 0.45,
+     "gather": 0.234375,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.945,
+      0.355,
+      -0.104
+     ],
+     [
+      -1.433,
+      -0.683,
+      1.371
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.1,
+      0.173,
+      0.858
+     ],
+     [
+      -1.44,
+      -0.808,
+      1.429
+     ]
+    ],
+    "head_local": [
+     -1.286,
+     -0.27,
+     1.21
+    ]
+   },
+   "collision": {
+    "label": "u=0.375",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": 277.3,
+      "worst": "garment:Top x InteriorSeatsColor1.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": 116.5,
+      "worst": "garment:Top x InteriorCage.003"
+     }
+    },
+    "car_parts_checked": 35
+   },
+   "v70": {
+    "u": 0.375,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.738,
+       0.81,
+       0.603
+      ],
+      "extent_ratio": [
+       0.801,
+       1.12,
+       1.01
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.4,
+   "pose": {
+    "u": 0.4,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.02,
+     -0.15,
+     0.54
+    ],
+    "phi_deg": -59.0,
+    "spine_deg": 68.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.243,
+     -0.515,
+     0.454
+    ],
+    "ankleL_local": [
+     -1.28,
+     -0.6,
+     0.055
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.442,
+     -0.129,
+     0.417
+    ],
+    "ankleR_local": [
+     -1.3,
+     -0.0,
+     0.055
+    ],
+    "handL_residual_mm": 201,
+    "handL_local": [
+     -0.928,
+     -0.537,
+     0.682
+    ],
+    "handR_residual_mm": 77,
+    "handR_local": [
+     -0.919,
+     -0.017,
+     0.601
+    ],
+    "hair_rooted": {
+     "drape": 0.45,
+     "gather": 0.15,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.928,
+      0.259,
+      -0.078
+     ],
+     [
+      -1.389,
+      -0.829,
+      1.197
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.23,
+      0.194,
+      0.684
+     ],
+     [
+      -1.45,
+      -0.796,
+      1.289
+     ]
+    ],
+    "head_local": [
+     -1.336,
+     -0.292,
+     1.044
+    ]
+   },
+   "collision": {
+    "label": "u=0.400",
+    "overlap_pairs_total": 27,
+    "overlaps": {
+     "hair x InteriorDoorR01.003": 22,
+     "hair x InteriorDoorR02.003": 5
+    },
+    "penetrating_car_parts": [
+     "InteriorDoorR01.003",
+     "InteriorDoorR02.003"
+    ],
+    "max_signed_depth_mm_estimate": 299.8,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": 198.9,
+      "worst": "garment:Bottom.001 x InteriorSeatsColor1.003"
+     },
+     "door": {
+      "signed_nearest_mm": -298.0,
+      "worst": "hair x BodyDoorRWindow.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -289.1,
+      "worst": "garment:Top x BodyPillars.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": -299.8,
+      "worst": "body x InteriorFloor.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -294.7,
+      "worst": "body x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 35
+   },
+   "v70": {
+    "u": 0.4,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.625,
+       0.869,
+       0.639
+      ],
+      "extent_ratio": [
+       0.679,
+       1.202,
+       1.07
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.425,
+   "pose": {
+    "u": 0.425,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.74,
+     -0.27,
+     0.37
+    ],
+    "phi_deg": -86.0,
+    "spine_deg": 86.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.098,
+     -0.533,
+     0.585
+    ],
+    "ankleL_local": [
+     -0.8,
+     -0.76,
+     0.42
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.107,
+     -0.005,
+     0.597
+    ],
+    "ankleR_local": [
+     -0.84,
+     -0.26,
+     0.42
+    ],
+    "handL_residual_mm": 85,
+    "handL_local": [
+     -0.885,
+     -0.659,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.9,
+     -0.02,
+     0.48
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.711,
+      0.208,
+      0.317
+     ],
+     [
+      -0.964,
+      -0.994,
+      0.953
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.185,
+      0.211,
+      0.409
+     ],
+     [
+      -1.45,
+      -0.674,
+      0.979
+     ]
+    ],
+    "head_local": [
+     -1.131,
+     -0.206,
+     0.755
+    ]
+   },
+   "collision": {
+    "label": "u=0.425",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "dash": {
+      "signed_nearest_mm": 80.5,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 134.7,
+      "worst": "body x InteriorFloor.003"
+     }
+    },
+    "car_parts_checked": 43
+   },
+   "v70": {
+    "u": 0.425,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.625,
+       0.748,
+       0.601
+      ],
+      "extent_ratio": [
+       0.678,
+       1.035,
+       1.007
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.45,
+   "pose": {
+    "u": 0.45,
+    "door_deg": 50.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.55,
+     -0.58,
+     0.33
+    ],
+    "phi_deg": -46.0,
+    "spine_deg": -48.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -0.333,
+     -0.905,
+     0.729
+    ],
+    "ankleL_local": [
+     -0.62,
+     -0.86,
+     0.44
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.007,
+     -0.61,
+     0.545
+    ],
+    "ankleR_local": [
+     -0.7,
+     -0.36,
+     0.44
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     -0.6,
+     -0.86,
+     0.5
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.84,
+     -0.28,
+     0.5
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.429,
+      -0.024,
+      0.289
+     ],
+     [
+      -0.799,
+      -1.169,
+      1.02
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -0.401,
+      0.064,
+      0.513
+     ],
+     [
+      -0.626,
+      -0.809,
+      1.133
+     ]
+    ],
+    "head_local": [
+     -0.44,
+     -0.258,
+     0.859
+    ]
+   },
+   "collision": {
+    "label": "u=0.450",
+    "overlap_pairs_total": 285,
+    "overlaps": {
+     "body x InteriorSeatsColor2.003": 23,
+     "garment:Bottom.001 x InteriorSeatsColor2.003": 37,
+     "hair x BodyWindshield.003": 79,
+     "hair x InteriorPillar.003": 146
+    },
+    "penetrating_car_parts": [
+     "BodyWindshield.003",
+     "InteriorPillar.003",
+     "InteriorSeatsColor2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -299.0,
+      "worst": "garment:Bottom.001 x InteriorSeatsColor1.003"
+     },
+     "door": {
+      "signed_nearest_mm": 124.1,
+      "worst": "body x InteriorDoorR01.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": -294.0,
+      "worst": "body x InteriorSteeringWheel03.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 60.9,
+      "worst": "garment:Top x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -300.0,
+      "worst": "body x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 132.4,
+      "worst": "garment:Top x InteriorFloor.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -300.0,
+      "worst": "garment:Top x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 53
+   },
+   "v70": {
+    "u": 0.45,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.582,
+       0.753,
+       0.654
+      ],
+      "extent_ratio": [
+       0.631,
+       1.042,
+       1.096
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.475,
+   "pose": {
+    "u": 0.475,
+    "door_deg": 38.4,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.467,
+     -0.626,
+     0.34
+    ],
+    "phi_deg": -42.8,
+    "spine_deg": -54.2,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -0.304,
+     -1.072,
+     0.598
+    ],
+    "ankleL_local": [
+     -0.637,
+     -0.903,
+     0.428
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.931,
+     -0.693,
+     0.512
+    ],
+    "ankleR_local": [
+     -0.714,
+     -0.352,
+     0.442
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     -0.568,
+     -0.883,
+     0.52
+    ],
+    "handR_residual_mm": 2,
+    "handR_local": [
+     -0.813,
+     -0.33,
+     0.502
+    ],
+    "hair_rooted": {
+     "drape": 0.8,
+     "gather": 0.55,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.341,
+      -0.018,
+      0.29
+     ],
+     [
+      -0.709,
+      -1.293,
+      1.008
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -0.274,
+      0.057,
+      0.499
+     ],
+     [
+      -0.51,
+      -0.797,
+      1.055
+     ]
+    ],
+    "head_local": [
+     -0.341,
+     -0.293,
+     0.847
+    ]
+   },
+   "collision": {
+    "label": "u=0.475",
+    "overlap_pairs_total": 10,
+    "overlaps": {
+     "hair x InteriorPillar.003": 10
+    },
+    "penetrating_car_parts": [
+     "InteriorPillar.003"
+    ],
+    "max_signed_depth_mm_estimate": 299.9,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -299.3,
+      "worst": "garment:Bottom.001 x InteriorSeatsFrame2.003"
+     },
+     "door": {
+      "signed_nearest_mm": 64.9,
+      "worst": "body x InteriorDoorR01.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": -294.5,
+      "worst": "garment:Top x InteriorSteeringWheel04.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 70.6,
+      "worst": "garment:Top x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -299.9,
+      "worst": "hair x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 141.7,
+      "worst": "garment:Top x InteriorFloor.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -299.9,
+      "worst": "garment:Top x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 54
+   },
+   "v70": {
+    "u": 0.475,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.584,
+       0.73,
+       0.587
+      ],
+      "extent_ratio": [
+       0.634,
+       1.011,
+       0.984
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.5,
+   "pose": {
+    "u": 0.5,
+    "door_deg": 25.1,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.351,
+     -0.672,
+     0.34
+    ],
+    "phi_deg": -32.4,
+    "spine_deg": -55.6,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -0.31,
+     -1.12,
+     0.566
+    ],
+    "ankleL_local": [
+     -0.632,
+     -0.908,
+     0.429
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.791,
+     -0.766,
+     0.597
+    ],
+    "ankleR_local": [
+     -0.68,
+     -0.42,
+     0.409
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     -0.451,
+     -0.9,
+     0.52
+    ],
+    "handR_residual_mm": 15,
+    "handR_local": [
+     -0.747,
+     -0.42,
+     0.511
+    ],
+    "hair_rooted": {
+     "drape": 0.8,
+     "gather": 0.55,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.277,
+      -0.071,
+      0.3
+     ],
+     [
+      -0.61,
+      -1.295,
+      1.003
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -0.225,
+      0.011,
+      0.498
+     ],
+     [
+      -0.45,
+      -0.81,
+      1.05
+     ]
+    ],
+    "head_local": [
+     -0.281,
+     -0.319,
+     0.841
+    ]
+   },
+   "collision": {
+    "label": "u=0.500",
+    "overlap_pairs_total": 36,
+    "overlaps": {
+     "hair x InteriorPillar.003": 6,
+     "hair x InteriorSeatsColor2.003": 23,
+     "hair x InteriorSeatsFrame2.003": 7
+    },
+    "penetrating_car_parts": [
+     "InteriorPillar.003",
+     "InteriorSeatsColor2.003",
+     "InteriorSeatsFrame2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -300.0,
+      "worst": "hair x InteriorSeatsFrame2.003"
+     },
+     "door": {
+      "signed_nearest_mm": 112.8,
+      "worst": "body x InteriorDoorR01.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": -294.7,
+      "worst": "body x InteriorSteeringWheel04.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 83.0,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -300.0,
+      "worst": "body x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 158.1,
+      "worst": "body x InteriorFloor.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -300.0,
+      "worst": "body x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 55
+   },
+   "v70": {
+    "u": 0.5,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.56,
+       0.703,
+       0.582
+      ],
+      "extent_ratio": [
+       0.608,
+       0.972,
+       0.975
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.525,
+   "pose": {
+    "u": 0.525,
+    "door_deg": 16.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.04,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": -5.5,
+    "spine_deg": -55.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.327,
+     -1.076,
+     0.458
+    ],
+    "ankleL_local": [
+     0.025,
+     -1.2,
+     0.21
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.446,
+     -1.024,
+     0.401
+    ],
+    "ankleR_local": [
+     -0.155,
+     -1.24,
+     0.21
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.13,
+     -0.62,
+     0.525
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.24,
+     -0.6,
+     0.525
+    ],
+    "hair_rooted": {
+     "drape": 0.8,
+     "gather": 0.55,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.087,
+      -0.154,
+      0.129
+     ],
+     [
+      -0.319,
+      -1.465,
+      0.994
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.044,
+      -0.089,
+      0.488
+     ],
+     [
+      -0.397,
+      -0.845,
+      1.041
+     ]
+    ],
+    "head_local": [
+     -0.14,
+     -0.395,
+     0.833
+    ]
+   },
+   "collision": {
+    "label": "u=0.525",
+    "overlap_pairs_total": 189,
+    "overlaps": {
+     "hair x InteriorSeatsColor1.003": 84,
+     "hair x InteriorSeatsColor2.003": 105
+    },
+    "penetrating_car_parts": [
+     "InteriorSeatsColor1.003",
+     "InteriorSeatsColor2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -299.9,
+      "worst": "garment:Top x InteriorSeatsFrame1.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": 7.1,
+      "worst": "garment:Bottom.001 x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 93.5,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -300.0,
+      "worst": "hair x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 37.9,
+      "worst": "body x InteriorFloormats.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -299.7,
+      "worst": "garment:Bottom.001 x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 59
+   },
+   "v70": {
+    "u": 0.525,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.742,
+       0.55,
+       0.584
+      ],
+      "extent_ratio": [
+       0.806,
+       0.761,
+       0.978
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.55,
+   "pose": {
+    "u": 0.55,
+    "door_deg": 8.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.18,
+     -0.58,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.18,
+     -0.58,
+     0.54
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.138,
+      -0.148,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.124,
+      -0.098,
+      0.531
+     ],
+     [
+      -0.413,
+      -0.905,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.550",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "wheel": {
+      "signed_nearest_mm": 18.5,
+      "worst": "body x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 61
+   },
+   "v70": {
+    "u": 0.55,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.856,
+       0.56,
+       0.541
+      ],
+      "extent_ratio": [
+       0.929,
+       0.775,
+       0.906
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.575,
+   "pose": {
+    "u": 0.575,
+    "door_deg": 4.3,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.18,
+     -0.58,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.18,
+     -0.58,
+     0.54
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.138,
+      -0.148,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.124,
+      -0.098,
+      0.531
+     ],
+     [
+      -0.413,
+      -0.905,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.575",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "wheel": {
+      "signed_nearest_mm": 18.5,
+      "worst": "body x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 62
+   },
+   "v70": {
+    "u": 0.575,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.856,
+       0.56,
+       0.541
+      ],
+      "extent_ratio": [
+       0.929,
+       0.775,
+       0.906
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.6,
+   "pose": {
+    "u": 0.6,
+    "door_deg": 3.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.18,
+     -0.58,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.18,
+     -0.58,
+     0.54
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.138,
+      -0.148,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.124,
+      -0.098,
+      0.531
+     ],
+     [
+      -0.413,
+      -0.905,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.600",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "wheel": {
+      "signed_nearest_mm": 18.5,
+      "worst": "body x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 62
+   },
+   "v70": {
+    "u": 0.6,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.856,
+       0.56,
+       0.541
+      ],
+      "extent_ratio": [
+       0.929,
+       0.775,
+       0.906
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.625,
+   "pose": {
+    "u": 0.625,
+    "door_deg": 0.6,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.18,
+     -0.58,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.18,
+     -0.58,
+     0.54
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.138,
+      -0.148,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.124,
+      -0.098,
+      0.531
+     ],
+     [
+      -0.413,
+      -0.905,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.625",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "wheel": {
+      "signed_nearest_mm": 18.5,
+      "worst": "body x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 62
+   },
+   "v70": {
+    "u": 0.625,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.856,
+       0.56,
+       0.541
+      ],
+      "extent_ratio": [
+       0.929,
+       0.775,
+       0.906
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.65,
+   "pose": {
+    "u": 0.65,
+    "door_deg": 0.0,
+    "steer_deg": -1.4,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.178,
+     -0.583,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.18,
+     -0.58,
+     0.547
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.138,
+      -0.148,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.082,
+      -0.116,
+      0.532
+     ],
+     [
+      -0.41,
+      -0.909,
+      1.045
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.650",
+    "overlap_pairs_total": 4,
+    "overlaps": {
+     "hair x InteriorSeatsColor2.003": 4
+    },
+    "penetrating_car_parts": [
+     "InteriorSeatsColor2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -300.0,
+      "worst": "body x InteriorSeatsFrame2.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": 19.5,
+      "worst": "body x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -299.9,
+      "worst": "body x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": -176.2,
+      "worst": "body x InteriorPedalBrake.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -299.7,
+      "worst": "garment:Bottom.001 x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 61
+   },
+   "v70": {
+    "u": 0.65,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.807,
+       0.565,
+       0.542
+      ],
+      "extent_ratio": [
+       0.876,
+       0.782,
+       0.908
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.675,
+   "pose": {
+    "u": 0.675,
+    "door_deg": 0.0,
+    "steer_deg": -13.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.158,
+     -0.609,
+     0.536
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.179,
+     -0.576,
+     0.606
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.136,
+      -0.149,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.109,
+      -0.104,
+      0.547
+     ],
+     [
+      -0.394,
+      -0.92,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.675",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "wheel": {
+      "signed_nearest_mm": 15.8,
+      "worst": "garment:Bottom.001 x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 61
+   },
+   "v70": {
+    "u": 0.675,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.827,
+       0.582,
+       0.524
+      ],
+      "extent_ratio": [
+       0.897,
+       0.806,
+       0.877
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.7,
+   "pose": {
+    "u": 0.7,
+    "door_deg": 0.0,
+    "steer_deg": -27.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.135,
+     -0.64,
+     0.532
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.177,
+     -0.573,
+     0.678
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.129,
+      -0.152,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.128,
+      -0.096,
+      0.557
+     ],
+     [
+      -0.384,
+      -0.899,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.700",
+    "overlap_pairs_total": 2,
+    "overlaps": {
+     "hair x InteriorSeatsColor2.003": 2
+    },
+    "penetrating_car_parts": [
+     "InteriorSeatsColor2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -300.0,
+      "worst": "body x InteriorSeatsFrame2.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": -299.4,
+      "worst": "garment:Top x InteriorSteeringWheel04.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -299.9,
+      "worst": "body x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": -176.2,
+      "worst": "body x InteriorPedalBrake.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -299.7,
+      "worst": "garment:Bottom.001 x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 62
+   },
+   "v70": {
+    "u": 0.7,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.831,
+       0.566,
+       0.513
+      ],
+      "extent_ratio": [
+       0.902,
+       0.783,
+       0.859
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.725,
+   "pose": {
+    "u": 0.725,
+    "door_deg": 0.1,
+    "steer_deg": -31.4,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.127,
+     -0.649,
+     0.531
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.177,
+     -0.571,
+     0.7
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.126,
+      -0.153,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.093,
+      -0.111,
+      0.562
+     ],
+     [
+      -0.372,
+      -0.915,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.725",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 61
+   },
+   "v70": {
+    "u": 0.725,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.786,
+       0.587,
+       0.508
+      ],
+      "extent_ratio": [
+       0.853,
+       0.811,
+       0.85
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.75,
+   "pose": {
+    "u": 0.75,
+    "door_deg": 3.0,
+    "steer_deg": -16.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.153,
+     -0.615,
+     0.535
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.178,
+     -0.576,
+     0.622
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.135,
+      -0.149,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.076,
+      -0.118,
+      0.559
+     ],
+     [
+      -0.385,
+      -0.928,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.750",
+    "overlap_pairs_total": 2,
+    "overlaps": {
+     "hair x InteriorSeatsColor2.003": 2
+    },
+    "penetrating_car_parts": [
+     "InteriorSeatsColor2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -300.0,
+      "worst": "body x InteriorSeatsFrame2.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": 17.2,
+      "worst": "garment:Bottom.001 x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -299.9,
+      "worst": "body x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": -176.2,
+      "worst": "body x InteriorPedalBrake.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -299.7,
+      "worst": "garment:Bottom.001 x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 61
+   },
+   "v70": {
+    "u": 0.75,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.784,
+       0.594,
+       0.511
+      ],
+      "extent_ratio": [
+       0.851,
+       0.822,
+       0.855
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.775,
+   "pose": {
+    "u": 0.775,
+    "door_deg": 5.9,
+    "steer_deg": -0.6,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.37,
+     -1.062,
+     0.465
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.393,
+     -1.047,
+     0.397
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.179,
+     -0.581,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.18,
+     -0.58,
+     0.543
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.138,
+      -0.148,
+      0.119
+     ],
+     [
+      -0.272,
+      -1.472,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.082,
+      -0.116,
+      0.518
+     ],
+     [
+      -0.407,
+      -0.917,
+      1.058
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.775",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "wheel": {
+      "signed_nearest_mm": 18.9,
+      "worst": "body x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 129.6,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 60
+   },
+   "v70": {
+    "u": 0.775,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.807,
+       0.575,
+       0.57
+      ],
+      "extent_ratio": [
+       0.876,
+       0.795,
+       0.955
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.8,
+   "pose": {
+    "u": 0.8,
+    "door_deg": 47.5,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     0.0,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": 0.0,
+    "spine_deg": -54.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.413,
+     -1.028,
+     0.403
+    ],
+    "ankleL_local": [
+     0.09,
+     -1.2,
+     0.217
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.415,
+     -1.012,
+     0.318
+    ],
+    "ankleR_local": [
+     -0.09,
+     -1.24,
+     0.217
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.18,
+     -0.58,
+     0.54
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.18,
+     -0.58,
+     0.54
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.138,
+      -0.148,
+      0.141
+     ],
+     [
+      -0.289,
+      -1.446,
+      0.996
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.088,
+      -0.113,
+      0.538
+     ],
+     [
+      -0.408,
+      -0.916,
+      1.043
+     ]
+    ],
+    "head_local": [
+     -0.139,
+     -0.411,
+     0.836
+    ]
+   },
+   "collision": {
+    "label": "u=0.800",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "wheel": {
+      "signed_nearest_mm": 18.5,
+      "worst": "body x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 112.9,
+      "worst": "body x InteriorDashSides.003"
+     }
+    },
+    "car_parts_checked": 48
+   },
+   "v70": {
+    "u": 0.8,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.815,
+       0.573,
+       0.533
+      ],
+      "extent_ratio": [
+       0.885,
+       0.793,
+       0.892
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.825,
+   "pose": {
+    "u": 0.825,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.051,
+     -0.74,
+     0.33
+    ],
+    "phi_deg": -6.7,
+    "spine_deg": -54.8,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     0.307,
+     -1.087,
+     0.442
+    ],
+    "ankleL_local": [
+     -0.003,
+     -1.2,
+     0.2
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.464,
+     -1.013,
+     0.392
+    ],
+    "ankleR_local": [
+     -0.183,
+     -1.24,
+     0.2
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     0.113,
+     -0.631,
+     0.523
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.264,
+     -0.597,
+     0.523
+    ],
+    "hair_rooted": {
+     "drape": 0.8078125000000002,
+     "gather": 0.6046875000000006,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      0.072,
+      -0.157,
+      0.119
+     ],
+     [
+      -0.335,
+      -1.463,
+      0.994
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      0.063,
+      -0.08,
+      0.512
+     ],
+     [
+      -0.403,
+      -0.858,
+      1.041
+     ]
+    ],
+    "head_local": [
+     -0.144,
+     -0.394,
+     0.833
+    ]
+   },
+   "collision": {
+    "label": "u=0.825",
+    "overlap_pairs_total": 188,
+    "overlaps": {
+     "hair x InteriorSeatsColor1.003": 88,
+     "hair x InteriorSeatsColor2.003": 100
+    },
+    "penetrating_car_parts": [
+     "InteriorSeatsColor1.003",
+     "InteriorSeatsColor2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -300.0,
+      "worst": "garment:Bottom.001 x InteriorSeatsFrame1.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": 5.1,
+      "worst": "garment:Bottom.001 x InteriorSteeringWheel02.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 75.4,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -300.0,
+      "worst": "garment:Top x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": -243.2,
+      "worst": "body x InteriorPedalAccel.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -300.0,
+      "worst": "garment:Bottom.001 x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 49
+   },
+   "v70": {
+    "u": 0.825,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.775,
+       0.561,
+       0.559
+      ],
+      "extent_ratio": [
+       0.841,
+       0.776,
+       0.936
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.85,
+   "pose": {
+    "u": 0.85,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.32,
+     -0.68,
+     0.32
+    ],
+    "phi_deg": -30.0,
+    "spine_deg": -56.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -0.324,
+     -1.116,
+     0.546
+    ],
+    "ankleL_local": [
+     -0.64,
+     -0.9,
+     0.4
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -0.758,
+     -0.755,
+     0.602
+    ],
+    "ankleR_local": [
+     -0.68,
+     -0.42,
+     0.38
+    ],
+    "handL_residual_mm": 0,
+    "handL_local": [
+     -0.42,
+     -0.9,
+     0.52
+    ],
+    "handR_residual_mm": 4,
+    "handR_local": [
+     -0.738,
+     -0.441,
+     0.503
+    ],
+    "hair_rooted": {
+     "drape": 0.8,
+     "gather": 0.55,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.298,
+      -0.07,
+      0.277
+     ],
+     [
+      -0.584,
+      -1.277,
+      0.945
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -0.272,
+      0.006,
+      0.434
+     ],
+     [
+      -0.502,
+      -0.764,
+      1.039
+     ]
+    ],
+    "head_local": [
+     -0.305,
+     -0.304,
+     0.793
+    ]
+   },
+   "collision": {
+    "label": "u=0.850",
+    "overlap_pairs_total": 15,
+    "overlaps": {
+     "hair x InteriorSeatsColor2.003": 15
+    },
+    "penetrating_car_parts": [
+     "InteriorSeatsColor2.003"
+    ],
+    "max_signed_depth_mm_estimate": 300.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": -299.9,
+      "worst": "garment:Bottom.001 x InteriorSeatsFrame2.003"
+     },
+     "door": {
+      "signed_nearest_mm": 262.7,
+      "worst": "body x InteriorDoorR01.003"
+     },
+     "wheel": {
+      "signed_nearest_mm": -291.0,
+      "worst": "body x InteriorSteeringWheel04.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 81.5,
+      "worst": "body x InteriorDashSides.003"
+     },
+     "roof_pillars_glass": {
+      "signed_nearest_mm": -299.9,
+      "worst": "body x BodyWindshield.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 147.7,
+      "worst": "body x InteriorFloor.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": -300.0,
+      "worst": "garment:Bottom.001 x BodyUnderside.003"
+     }
+    },
+    "car_parts_checked": 47
+   },
+   "v70": {
+    "u": 0.85,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.543,
+       0.651,
+       0.638
+      ],
+      "extent_ratio": [
+       0.59,
+       0.901,
+       1.069
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.875,
+   "pose": {
+    "u": 0.875,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -0.66,
+     -0.36,
+     0.35
+    ],
+    "phi_deg": -76.0,
+    "spine_deg": 48.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -0.967,
+     -0.607,
+     0.648
+    ],
+    "ankleL_local": [
+     -0.66,
+     -0.82,
+     0.48
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.033,
+     -0.077,
+     0.583
+    ],
+    "ankleR_local": [
+     -0.72,
+     -0.32,
+     0.48
+    ],
+    "handL_residual_mm": 51,
+    "handL_local": [
+     -0.688,
+     -0.809,
+     0.534
+    ],
+    "handR_residual_mm": 0,
+    "handR_local": [
+     -0.9,
+     -0.22,
+     0.5
+    ],
+    "hair_rooted": {
+     "drape": 0.8,
+     "gather": 0.55,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -0.636,
+      0.114,
+      0.317
+     ],
+     [
+      -0.839,
+      -1.03,
+      1.01
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -0.878,
+      0.194,
+      0.437
+     ],
+     [
+      -1.207,
+      -0.615,
+      1.121
+     ]
+    ],
+    "head_local": [
+     -0.955,
+     -0.204,
+     0.875
+    ]
+   },
+   "collision": {
+    "label": "u=0.875",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "door": {
+      "signed_nearest_mm": 176.8,
+      "worst": "body x InteriorDoorR01.003"
+     },
+     "dash": {
+      "signed_nearest_mm": 55.5,
+      "worst": "garment:Top x InteriorDashSides.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 123.7,
+      "worst": "garment:Top x InteriorFloor.003"
+     }
+    },
+    "car_parts_checked": 50
+   },
+   "v70": {
+    "u": 0.875,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.655,
+       0.648,
+       0.722
+      ],
+      "extent_ratio": [
+       0.711,
+       0.896,
+       1.209
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.9,
+   "pose": {
+    "u": 0.9,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.253,
+     0.1,
+     0.607
+    ],
+    "phi_deg": -30.7,
+    "spine_deg": 56.7,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.352,
+     -0.128,
+     0.333
+    ],
+    "ankleL_local": [
+     -1.5,
+     -0.247,
+     -0.03
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.53,
+     0.057,
+     0.305
+    ],
+    "ankleR_local": [
+     -1.473,
+     0.287,
+     -0.03
+    ],
+    "handL_residual_mm": 144,
+    "handL_local": [
+     -1.162,
+     -0.218,
+     0.754
+    ],
+    "handR_residual_mm": 51,
+    "handR_local": [
+     -1.159,
+     0.275,
+     0.691
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.13,
+      0.505,
+      -0.172
+     ],
+     [
+      -1.572,
+      -0.476,
+      1.326
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.312,
+      0.147,
+      0.891
+     ],
+     [
+      -1.63,
+      -0.74,
+      1.385
+     ]
+    ],
+    "head_local": [
+     -1.437,
+     -0.14,
+     1.169
+    ]
+   },
+   "collision": {
+    "label": "u=0.900",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "seat": {
+      "signed_nearest_mm": 280.1,
+      "worst": "garment:Top x InteriorSeatsColor1.003"
+     },
+     "floor_pedals": {
+      "signed_nearest_mm": 255.5,
+      "worst": "body x InteriorFloor.003"
+     }
+    },
+    "car_parts_checked": 36
+   },
+   "v70": {
+    "u": 0.9,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.677,
+       0.729,
+       0.522
+      ],
+      "extent_ratio": [
+       0.735,
+       1.008,
+       0.875
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.925,
+   "pose": {
+    "u": 0.925,
+    "door_deg": 62.0,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -1.96,
+     0.48,
+     0.73
+    ],
+    "phi_deg": 47.0,
+    "spine_deg": 17.0,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -1.858,
+     0.356,
+     0.416
+    ],
+    "ankleL_local": [
+     -2.03,
+     0.29,
+     0.05
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -1.881,
+     0.444,
+     0.391
+    ],
+    "ankleR_local": [
+     -1.9,
+     0.67,
+     0.05
+    ],
+    "handL_residual_mm": 119,
+    "handL_local": [
+     -1.99,
+     0.279,
+     0.928
+    ],
+    "handR_residual_mm": 171,
+    "handR_local": [
+     -1.897,
+     0.742,
+     0.961
+    ],
+    "hair_rooted": {
+     "drape": 0.85,
+     "gather": 0.9,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -1.836,
+      0.902,
+      -0.087
+     ],
+     [
+      -2.059,
+      0.086,
+      1.589
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.629,
+      0.748,
+      1.154
+     ],
+     [
+      -2.049,
+      -0.119,
+      1.639
+     ]
+    ],
+    "head_local": [
+     -1.901,
+     0.425,
+     1.418
+    ]
+   },
+   "collision": {
+    "label": "u=0.925",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "door": {
+      "signed_nearest_mm": 245.7,
+      "worst": "hair x BodyDoorRWindow.003"
+     }
+    },
+    "car_parts_checked": 22
+   },
+   "v70": {
+    "u": 0.925,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.769,
+       0.666,
+       0.512
+      ],
+      "extent_ratio": [
+       0.834,
+       0.921,
+       0.858
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.95,
+   "pose": {
+    "u": 0.95,
+    "door_deg": 53.2,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -2.172,
+     0.402,
+     0.74
+    ],
+    "phi_deg": 71.0,
+    "spine_deg": 7.7,
+    "ankleL_residual_mm": 0,
+    "kneeL_local": [
+     -2.165,
+     0.341,
+     0.4
+    ],
+    "ankleL_local": [
+     -2.247,
+     0.207,
+     0.022
+    ],
+    "ankleR_residual_mm": 0,
+    "kneeR_local": [
+     -2.111,
+     0.428,
+     0.399
+    ],
+    "ankleR_local": [
+     -2.112,
+     0.587,
+     0.022
+    ],
+    "handL_residual_mm": 112,
+    "handL_local": [
+     -2.199,
+     0.188,
+     0.952
+    ],
+    "handR_residual_mm": 214,
+    "handR_local": [
+     -2.182,
+     0.668,
+     0.981
+    ],
+    "hair_rooted": {
+     "drape": 0.6944444444444444,
+     "gather": 0.6666666666666667,
+     "max_joint_deg": 43.0
+    },
+    "body_bbox_local": [
+     [
+      -2.071,
+      0.87,
+      -0.083
+     ],
+     [
+      -2.286,
+      0.018,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.904,
+      0.752,
+      1.144
+     ],
+     [
+      -2.199,
+      -0.128,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -2.152,
+     0.395,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.950",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "door": {
+      "signed_nearest_mm": 99.3,
+      "worst": "garment:Top x InteriorDoorR01.003"
+     }
+    },
+    "car_parts_checked": 18
+   },
+   "v70": {
+    "u": 0.95,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.653,
+       0.731,
+       0.54
+      ],
+      "extent_ratio": [
+       0.709,
+       1.011,
+       0.905
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 0.975,
+   "pose": {
+    "u": 0.975,
+    "door_deg": 25.9,
+    "steer_deg": 0.0,
+    "pelvis_local": [
+     -2.268,
+     0.57,
+     0.74
+    ],
+    "phi_deg": 73.6,
+    "spine_deg": 7.0,
+    "ankleL_residual_mm": 44,
+    "kneeL_local": [
+     -2.264,
+     0.497,
+     0.405
+    ],
+    "ankleL_local": [
+     -2.321,
+     0.347,
+     0.028
+    ],
+    "ankleR_residual_mm": 28,
+    "kneeR_local": [
+     -2.236,
+     0.613,
+     0.398
+    ],
+    "ankleR_local": [
+     -2.211,
+     0.757,
+     0.015
+    ],
+    "handL_residual_mm": 312,
+    "handL_local": [
+     -1.923,
+     0.437,
+     1.104
+    ],
+    "handR_residual_mm": 79,
+    "handR_local": [
+     -2.381,
+     0.782,
+     0.915
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 37.1
+    },
+    "body_bbox_local": [
+     [
+      -2.111,
+      1.051,
+      -0.081
+     ],
+     [
+      -2.345,
+      0.097,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -2.07,
+      1.106,
+      1.096
+     ],
+     [
+      -2.495,
+      0.064,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -2.253,
+     0.565,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=0.975",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {},
+    "car_parts_checked": 17
+   },
+   "v70": {
+    "u": 0.975,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.845,
+       0.835,
+       0.591
+      ],
+      "extent_ratio": [
+       0.918,
+       1.156,
+       0.99
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  },
+  {
+   "u": 1.0,
+   "pose": {
+    "u": 1.0,
+    "door_deg": 0,
+    "steer_deg": 0,
+    "pelvis_local": [
+     -1.62,
+     0.44,
+     0.74
+    ],
+    "phi_deg": 68,
+    "spine_deg": 7,
+    "ankleL_residual_mm": 54,
+    "kneeL_local": [
+     -1.584,
+     0.376,
+     0.402
+    ],
+    "ankleL_local": [
+     -1.619,
+     0.238,
+     0.018
+    ],
+    "ankleR_residual_mm": 31,
+    "kneeR_local": [
+     -1.593,
+     0.456,
+     0.39
+    ],
+    "ankleR_local": [
+     -1.564,
+     0.573,
+     -0.002
+    ],
+    "handL_residual_mm": 114,
+    "handL_local": [
+     -1.194,
+     0.501,
+     1.05
+    ],
+    "handR_residual_mm": 101,
+    "handR_local": [
+     -1.688,
+     0.673,
+     0.928
+    ],
+    "hair_rooted": {
+     "drape": 0.25,
+     "gather": 0.0,
+     "max_joint_deg": 35.0
+    },
+    "body_bbox_local": [
+     [
+      -1.275,
+      1.003,
+      -0.095
+     ],
+     [
+      -1.727,
+      0.034,
+      1.609
+     ]
+    ],
+    "hair_bbox_local": [
+     [
+      -1.434,
+      0.972,
+      1.094
+     ],
+     [
+      -1.859,
+      -0.027,
+      1.655
+     ]
+    ],
+    "head_local": [
+     -1.605,
+     0.434,
+     1.437
+    ]
+   },
+   "collision": {
+    "label": "u=1.000",
+    "overlap_pairs_total": 0,
+    "overlaps": {},
+    "penetrating_car_parts": [],
+    "max_signed_depth_mm_estimate": 0.0,
+    "group_signed_nearest": {
+     "roof_pillars_glass": {
+      "signed_nearest_mm": 180.4,
+      "worst": "body x InteriorCage.003"
+     },
+     "body_shell": {
+      "signed_nearest_mm": 101.2,
+      "worst": "garment:Top x BodyRearPanelsColor1.003"
+     }
+    },
+    "car_parts_checked": 30
+   },
+   "v70": {
+    "u": 1.0,
+    "rows": {
+     "hair_rooted": {
+      "root_err_mm": 0.0,
+      "seg0_err_deg": 0.08,
+      "extent_m": [
+       0.827,
+       0.793,
+       0.592
+      ],
+      "extent_ratio": [
+       0.898,
+       1.097,
+       0.992
+      ],
+      "fail": []
+     }
+    },
+    "fail": []
+   },
+   "gate70full": null
+  }
+ ],
+ "worst_overlap_pairs": 285,
+ "worst_u": 0.45,
+ "max_depth_est_mm": 300.0,
+ "v70_fail_samples": 0,
+ "traffic_bvh": {
+  "0": 0,
+  "1": 0,
+  "2": 0
+ },
+ "signed": "Muse Fringe"
+}
