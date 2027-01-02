@@ -1,0 +1,203 @@
+{
+ "version": "v72",
+ "base_main": "0a3d851 v71",
+ "date": "2027-01-01",
+ "decomp_verdict": "No matching/full GTA VI decompilation found in exhaustive search. Closest: The6ScriptHelper/OpenVI-CE script notes, GTAVI Native Database, awesome-gta6-reverse-engineering index. Decomp held 0, never claimed.",
+ "new_finds": [
+  {
+   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+   "cat": "index",
+   "stars": 1445,
+   "slot": "registry source index"
+  },
+  {
+   "repo": "letilav0/VISE",
+   "cat": "script-extender",
+   "stars": 829,
+   "slot": "mod API reference C/C++/Luau"
+  },
+  {
+   "repo": "0x000NULL/vicehook",
+   "cat": "script-hook",
+   "stars": 297,
+   "slot": "plugin API Lua natives spawner SDK"
+  },
+  {
+   "repo": "holdmysocks/SixNG",
+   "cat": "extractor",
+   "stars": 235,
+   "slot": "own-copy RPF9 to glTF/textures"
+  },
+  {
+   "repo": "rpatty-dev/PercyStar",
+   "cat": "extractor",
+   "stars": 135,
+   "slot": "RPF9 explorer ADAT Opus audio"
+  },
+  {
+   "repo": "breadbbbb/rpf9-explorer",
+   "cat": "extractor",
+   "stars": 130,
+   "slot": "RPF9 preview export"
+  },
+  {
+   "repo": "TheoBIET/OpenVI",
+   "cat": "extractor",
+   "stars": 109,
+   "slot": "RPF9 browse data-mine"
+  },
+  {
+   "repo": "Atlantic1929/LeonidaWalker",
+   "cat": "map-viewer",
+   "stars": 3,
+   "slot": "whole-map vehicle character viewer"
+  },
+  {
+   "repo": "RAGEngineer/GTAVI-Native-Database",
+   "cat": "natives",
+   "stars": 7,
+   "slot": "native hashes signatures"
+  },
+  {
+   "repo": "SuriMax2/The6ScriptHelper",
+   "cat": "decomp-notes",
+   "stars": 2,
+   "slot": "hash-to-name script explorer"
+  },
+  {
+   "repo": "Ahmet-Dedeler/bcpack-rs",
+   "cat": "texture",
+   "stars": 29,
+   "slot": "BCPack BC1/3/4/5/7 decode"
+  },
+  {
+   "repo": "paryzius/ttpf-viewer",
+   "cat": "texture",
+   "stars": 28,
+   "slot": "TTPF browse extract"
+  },
+  {
+   "repo": "woreksami/ttpf-studio",
+   "cat": "texture",
+   "stars": 27,
+   "slot": "TTPF view export replace"
+  },
+  {
+   "repo": "dimouch-design/Leonida-Map-Tracker",
+   "cat": "mapping",
+   "stars": 84,
+   "slot": "collectibles progress pins"
+  },
+  {
+   "repo": "ShikoMT/leonida-map-gtavi",
+   "cat": "mapping",
+   "stars": 15,
+   "slot": "9046 locations GPS"
+  },
+  {
+   "repo": "duanhesen/gta6-leonida-map-data",
+   "cat": "mapping",
+   "stars": 2,
+   "slot": "798 pins CC BY 4.0"
+  },
+  {
+   "repo": "rolux/gtadb.org",
+   "cat": "mapping",
+   "stars": 30,
+   "slot": "GTADB tiles landmarks"
+  },
+  {
+   "repo": "lmdatech/gta6-leonida-atlas",
+   "cat": "mapping",
+   "stars": 38,
+   "slot": "Leonida atlas"
+  },
+  {
+   "repo": "CrumbleCode/home-invasions",
+   "cat": "interiors-mod",
+   "stars": 24,
+   "slot": "VI Interiors behaviour"
+  },
+  {
+   "repo": "sjackp/leonida-motels",
+   "cat": "interiors-mod",
+   "stars": 24,
+   "slot": "13 rentable motel rooms"
+  },
+  {
+   "repo": "NoseeMods/nosee-ink",
+   "cat": "clothing-mod",
+   "stars": 15,
+   "slot": "2393 tattoos catalog"
+  },
+  {
+   "repo": "kGierek/dynamic-weather-seasons",
+   "cat": "weather-mod",
+   "stars": 21,
+   "slot": "weather seasons system"
+  },
+  {
+   "repo": "affifuddin-hazam/persistent-cars",
+   "cat": "vehicle-mod",
+   "stars": 12,
+   "slot": "persistent kept cars"
+  },
+  {
+   "repo": "LPDFRMOD/LPDFR",
+   "cat": "traffic-mod",
+   "stars": 11,
+   "slot": "police traffic behaviour"
+  },
+  {
+   "repo": "eeoonf/ViceCarSleep",
+   "cat": "life-mod",
+   "stars": 11,
+   "slot": "sleep-in-car interaction"
+  },
+  {
+   "repo": "utachiwana/gta6-load-where-saved",
+   "cat": "life-mod",
+   "stars": 13,
+   "slot": "save-anywhere state"
+  },
+  {
+   "repo": "VI-MP/VI-MP",
+   "cat": "multiplayer",
+   "stars": 87,
+   "slot": "FiveM-model Lua bridge"
+  },
+  {
+   "repo": "NotHGM/save-garage",
+   "cat": "save-editor",
+   "stars": 1100,
+   "slot": "save structure reference"
+  },
+  {
+   "repo": "Sollumz/Sollumz",
+   "cat": "fivem-bridge",
+   "stars": 717,
+   "slot": "Blender FiveM models maps interiors anims"
+  },
+  {
+   "repo": "HSgod/ViceTuner",
+   "cat": "perf-mod",
+   "stars": 1073,
+   "slot": "FPS/FrameGen reference"
+  }
+ ],
+ "held": {
+  "prior_registry_repos": 157,
+  "new_finds": 30,
+  "extracted_gta6_meshes": 0,
+  "extracted_gta6_clips": 0,
+  "readable_rpf": 0,
+  "decomp": 0
+ },
+ "not_pulled": [
+  "leaked packs",
+  "keys",
+  "full copies",
+  "6M/SixM unsigned malware-flagged",
+  "PC-port game builds"
+ ]
+}
