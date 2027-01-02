@@ -1,0 +1,40 @@
+{
+ "routes": {
+  "extractor": "extractor-slot",
+  "texture": "texture-slot",
+  "mapping": "world-map",
+  "natives": "animation-interaction-names",
+  "decomp-notes": "animation-interaction-names",
+  "interiors-mod": "interiors",
+  "clothing-mod": "wardrobe",
+  "weather-mod": "weather",
+  "vehicle-mod": "vehicles",
+  "traffic-mod": "traffic",
+  "life-mod": "life-sim",
+  "multiplayer": "fivem-bridge",
+  "fivem-bridge": "fivem-bridge",
+  "script-extender": "mod-api",
+  "script-hook": "mod-api",
+  "index": "registry",
+  "map-viewer": "world-map",
+  "save-editor": "save-state",
+  "perf-mod": "render-perf"
+ },
+ "counts": {
+  "registry": 1,
+  "mod-api": 2,
+  "extractor-slot": 4,
+  "world-map": 6,
+  "animation-interaction-names": 2,
+  "texture-slot": 3,
+  "interiors": 2,
+  "wardrobe": 1,
+  "weather": 1,
+  "vehicles": 1,
+  "traffic": 1,
+  "life-sim": 2,
+  "fivem-bridge": 2,
+  "save-state": 1,
+  "render-perf": 1
+ }
+}
