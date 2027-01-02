@@ -1,0 +1,148 @@
+{
+ "districts": [
+  {
+   "id": "viceBeach",
+   "name": "Vice Beach",
+   "rect": [
+    500,
+    -650,
+    900,
+    650
+   ],
+   "style": "artDeco"
+  },
+  {
+   "id": "downtown",
+   "name": "Downtown",
+   "rect": [
+    -200,
+    -400,
+    400,
+    300
+   ],
+   "style": "highRise"
+  },
+  {
+   "id": "littleHabana",
+   "name": "Little Habana",
+   "rect": [
+    -700,
+    -400,
+    -200,
+    300
+   ],
+   "style": "mixedUse"
+  },
+  {
+   "id": "portGellhorn",
+   "name": "Port Gellhorn",
+   "rect": [
+    -700,
+    -900,
+    350,
+    -450
+   ],
+   "style": "suburban"
+  },
+  {
+   "id": "docks",
+   "name": "The Docks",
+   "rect": [
+    -700,
+    400,
+    0,
+    900
+   ],
+   "style": "industrial"
+  },
+  {
+   "id": "grassrivers",
+   "name": "Grassrivers",
+   "rect": [
+    -1000,
+    -900,
+    -800,
+    900
+   ],
+   "style": "swamp"
+  }
+ ],
+ "gps_viceBeach_to_grassrivers": {
+  "path": [
+   "viceBeach",
+   "littleHabana",
+   "grassrivers"
+  ],
+  "metres": 1604
+ },
+ "neon_schedule": {
+  "on_at_21h": true,
+  "on_at_12h": false
+ },
+ "cc0_props": [
+  {
+   "name": "fire_hydrant",
+   "meshes": 10,
+   "materials": 2,
+   "files_on_disk": 3,
+   "license": "CC0 (Poly Haven)",
+   "placement": "hero street sidewalk/curb"
+  },
+  {
+   "name": "metal_trash_can",
+   "meshes": 8,
+   "materials": 3,
+   "files_on_disk": 3,
+   "license": "CC0 (Poly Haven)",
+   "placement": "hero street sidewalk/curb"
+  },
+  {
+   "name": "concrete_road_barrier",
+   "meshes": 1,
+   "materials": 1,
+   "files_on_disk": 3,
+   "license": "CC0 (Poly Haven)",
+   "placement": "hero street sidewalk/curb"
+  }
+ ],
+ "landmarks_pulled": [
+  "Safehouse",
+  "Vice General Hospital",
+  "VCPD Downtown",
+  "VCPD Port Gellhorn",
+  "Leonida Penitentiary",
+  "Leonida Palms",
+  "Bullet Barn",
+  "24/7 Little Habana",
+  "24/7 Port Gellhorn",
+  "24/7 Downtown",
+  "24/7 Vice Beach",
+  "Gellhorn Gas",
+  "Waffle Hut",
+  "Vice Rocks Jewelers",
+  "Leonida Trust Bank",
+  "Vice Sprays",
+  "Gellhorn Salvage (Chop Shop)",
+  "Vice Marina",
+  "Gator Pit Mud Club"
+ ],
+ "catalog_only": [
+  {
+   "name": "lmdatech/gta6-leonida-atlas",
+   "license": "AGPL-3.0",
+   "use": "catalog/reference, 5862 places claimed upstream, not vendored"
+  },
+  {
+   "name": "LeonidaMP/multimap",
+   "license": "AGPL-3.0",
+   "use": "catalog: FiveM/GTA map -> LeonidaMP converter, 76 files inspected"
+  },
+  {
+   "name": "Project Vice (Dark Space)",
+   "license": "none / removed Mar 2025 after Take-Two claim",
+   "use": "NOT pulled - downloads removed by author"
+  }
+ ],
+ "extracted_gta6_meshes": 0,
+ "extracted_gta6_clips": 0
+}
