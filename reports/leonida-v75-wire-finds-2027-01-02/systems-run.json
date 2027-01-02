@@ -1,0 +1,101 @@
+{
+ "registry": [
+  {
+   "name": "Kerosene",
+   "repo": "ACDevkit/Kerosene",
+   "license": "MIT",
+   "files_inspected": 722,
+   "head": "e53517a",
+   "system": "trainer_menu"
+  },
+  {
+   "name": "ViceHook",
+   "repo": "0x000NULL/vicehook",
+   "license": "MIT",
+   "files_inspected": 1300,
+   "head": "b7bd1d3",
+   "system": "script_hook"
+  },
+  {
+   "name": "LeonidaSub",
+   "repo": "Rakanrkk/LeonidaSub",
+   "license": "MIT",
+   "files_inspected": 228,
+   "head": "195d921",
+   "system": "subtitles_hud"
+  },
+  {
+   "name": "Leonida-Map-Tracker",
+   "repo": "dimouch-design/Leonida-Map-Tracker",
+   "license": "MIT",
+   "files_inspected": 457,
+   "head": "12d537c",
+   "system": "map_tracker"
+  },
+  {
+   "name": "OpenLeonidaMenu",
+   "repo": "jamesst20/OpenLeonidaMenu",
+   "license": "MIT",
+   "files_inspected": 616,
+   "head": "ef26851",
+   "system": "menu"
+  },
+  {
+   "name": "leonida-forge",
+   "repo": "leonidaforge/leonida-forge",
+   "license": "GPL-3.0",
+   "files_inspected": 0,
+   "head": "",
+   "system": "catalog_only"
+  },
+  {
+   "name": "home-invasion/jewelry/smart-trunk",
+   "repo": "v74-catalog",
+   "license": "MIT-claimed",
+   "files_inspected": 0,
+   "head": "",
+   "system": "life_sim_slots"
+  },
+  {
+   "name": "Vice Nightfall",
+   "repo": "xraygamedev.itch.io/gta6-nightfall",
+   "license": "none-stated",
+   "files_inspected": 0,
+   "head": "",
+   "system": "catalog_only"
+  },
+  {
+   "name": "Sketchfab Jason/Lucia",
+   "repo": "CC-BY download-gated",
+   "license": "CC-BY",
+   "files_inspected": 0,
+   "head": "",
+   "system": "catalog_only"
+  }
+ ],
+ "mit_wired": 5,
+ "catalogued_only": 4,
+ "menu_on": [
+  "vehicle",
+  "wardrobe",
+  "weather"
+ ],
+ "fibers": [
+  3,
+  1
+ ],
+ "subs_at_3": {
+  "radio": "Vice City FM",
+  "ped": "Hey!",
+  "dispatch": "Units respond"
+ },
+ "tracker_pct": 24.0,
+ "trunk": [
+  "duffel",
+  "tools"
+ ],
+ "extracted_meshes": 0,
+ "extracted_clips": 0,
+ "readable_rpf": 0
+}
+V75 SYSTEMS PASS
